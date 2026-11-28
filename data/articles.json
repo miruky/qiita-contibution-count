@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:21:10.514Z",
+  "updated_at": "2026-11-28T22:40:32.914Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -96,7 +96,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 74701,
+      "views": 74702,
       "likes": 69,
       "stocks": 48
     },
@@ -249,7 +249,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4319,
+      "views": 4320,
       "likes": 8,
       "stocks": 12
     },
@@ -312,7 +312,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 119674,
+      "views": 119675,
       "likes": 531,
       "stocks": 463
     },
@@ -438,7 +438,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4726,
+      "views": 4727,
       "likes": 11,
       "stocks": 9
     },
@@ -447,7 +447,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7547,
+      "views": 7548,
       "likes": 8,
       "stocks": 11
     },
@@ -555,7 +555,7 @@
       "title": "Anthropicの研究によれば、「AIコーディングツールは開発者を退化させている」らしい？",
       "url": "https://qiita.com/miruky/items/c4a4928e4d3862e35c7c",
       "created_at": "2026-03-26T09:05:50+09:00",
-      "views": 15456,
+      "views": 15457,
       "likes": 34,
       "stocks": 23
     },
@@ -735,7 +735,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181251,
+      "views": 181252,
       "likes": 555,
       "stocks": 566
     },
@@ -897,7 +897,7 @@
       "title": "【Amazon Connect #1】AIコンタクトセンターを構築できるサービス、Amazon Connectとは？",
       "url": "https://qiita.com/miruky/items/73b021d6ad5c83124665",
       "created_at": "2026-02-24T21:50:13+09:00",
-      "views": 2604,
+      "views": 2605,
       "likes": 2,
       "stocks": 4
     },
@@ -924,7 +924,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 10735,
+      "views": 10739,
       "likes": 9,
       "stocks": 11
     },
