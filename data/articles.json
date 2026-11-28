@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:00:43.354Z",
+  "updated_at": "2026-11-28T22:21:10.514Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -96,7 +96,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 74700,
+      "views": 74701,
       "likes": 69,
       "stocks": 48
     },
@@ -186,7 +186,7 @@
       "title": "今更だけど、DynamoDBの設計の勘所をサクッとまとめてみた",
       "url": "https://qiita.com/miruky/items/c7beb2fbed6492d195d1",
       "created_at": "2026-08-08T17:58:27+09:00",
-      "views": 10459,
+      "views": 10460,
       "likes": 8,
       "stocks": 15
     },
@@ -294,7 +294,7 @@
       "title": "Amazon ConnectフローのJSON差分を、Mermaid図で可視化して確認作業を快適にしましょう",
       "url": "https://qiita.com/miruky/items/3081a948a427ad2b071d",
       "created_at": "2026-05-31T00:20:27+09:00",
-      "views": 1534,
+      "views": 1535,
       "likes": 0,
       "stocks": 0
     },
@@ -411,7 +411,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14213,
+      "views": 14214,
       "likes": 32,
       "stocks": 38
     },
@@ -429,7 +429,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 12844,
+      "views": 12847,
       "likes": 14,
       "stocks": 9
     },
@@ -528,7 +528,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3767,
+      "views": 3768,
       "likes": 6,
       "stocks": 8
     },
@@ -537,7 +537,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6548,
+      "views": 6549,
       "likes": 23,
       "stocks": 16
     },
@@ -555,7 +555,7 @@
       "title": "Anthropicの研究によれば、「AIコーディングツールは開発者を退化させている」らしい？",
       "url": "https://qiita.com/miruky/items/c4a4928e4d3862e35c7c",
       "created_at": "2026-03-26T09:05:50+09:00",
-      "views": 15455,
+      "views": 15456,
       "likes": 34,
       "stocks": 23
     },
@@ -627,7 +627,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44217,
+      "views": 44218,
       "likes": 107,
       "stocks": 93
     },
@@ -735,7 +735,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181250,
+      "views": 181251,
       "likes": 555,
       "stocks": 566
     },
@@ -807,7 +807,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4293,
+      "views": 4294,
       "likes": 1,
       "stocks": 6
     },
@@ -924,7 +924,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 10734,
+      "views": 10735,
       "likes": 9,
       "stocks": 11
     },
