@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:40:34.831Z",
+  "updated_at": "2026-11-29T17:00:42.061Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -276,7 +276,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 125962,
+      "views": 125963,
       "likes": 202,
       "stocks": 150
     },
@@ -348,7 +348,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138153,
+      "views": 138154,
       "likes": 287,
       "stocks": 217
     },
@@ -357,7 +357,7 @@
       "title": "【Amazon Comprehend #2〜#5】組み込み分析からBedrock連携まで一気に整理してみる",
       "url": "https://qiita.com/miruky/items/366ade10cd860a1013ae",
       "created_at": "2026-04-14T00:01:22+09:00",
-      "views": 2224,
+      "views": 2225,
       "likes": 0,
       "stocks": 2
     },
@@ -492,7 +492,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 6893,
+      "views": 6894,
       "likes": 2,
       "stocks": 12
     },
@@ -510,7 +510,7 @@
       "title": "【Amazon Lex #5】Lexの音声認識精度を高めるテクニックを試してみる",
       "url": "https://qiita.com/miruky/items/908a21cad0fbcc2362f4",
       "created_at": "2026-03-30T21:07:56+09:00",
-      "views": 1496,
+      "views": 1497,
       "likes": 1,
       "stocks": 3
     },
@@ -735,7 +735,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181288,
+      "views": 181289,
       "likes": 555,
       "stocks": 566
     },
