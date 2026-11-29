@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29T00:01:14.595Z",
+  "updated_at": "2026-11-29T00:44:45.316Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
       "title": "【Amazon Inspector】脆弱性が見つかったら勝手に直ってほしいので、EC2もLambdaもFargateも自動で直してみた",
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
-      "views": 148,
+      "views": 149,
       "likes": 0,
       "stocks": 0
     },
@@ -96,7 +96,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 74704,
+      "views": 74707,
       "likes": 69,
       "stocks": 48
     },
@@ -186,7 +186,7 @@
       "title": "今更だけど、DynamoDBの設計の勘所をサクッとまとめてみた",
       "url": "https://qiita.com/miruky/items/c7beb2fbed6492d195d1",
       "created_at": "2026-08-08T17:58:27+09:00",
-      "views": 10460,
+      "views": 10461,
       "likes": 8,
       "stocks": 15
     },
@@ -240,7 +240,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57472,
+      "views": 57474,
       "likes": 129,
       "stocks": 140
     },
@@ -393,7 +393,7 @@
       "title": "AWS Strands Agentsの「中身」を理解する！Hooks・Plugin・Steeringで制御可能なエージェントを作ってみよう",
       "url": "https://qiita.com/miruky/items/ed50bfcf5630f2a5fb73",
       "created_at": "2026-04-10T22:41:32+09:00",
-      "views": 2500,
+      "views": 2501,
       "likes": 0,
       "stocks": 3
     },
@@ -420,7 +420,7 @@
       "title": "【Amazon Lex #6】Amazon Connectを活用してLexの文字起こし精度を向上させてみる",
       "url": "https://qiita.com/miruky/items/634cc382e82ac00a65d8",
       "created_at": "2026-04-08T22:43:48+09:00",
-      "views": 2174,
+      "views": 2175,
       "likes": 2,
       "stocks": 2
     },
@@ -528,7 +528,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3769,
+      "views": 3770,
       "likes": 6,
       "stocks": 8
     },
@@ -600,7 +600,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22052,
+      "views": 22055,
       "likes": 67,
       "stocks": 69
     },
@@ -618,7 +618,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 13912,
+      "views": 13913,
       "likes": 12,
       "stocks": 17
     },
@@ -636,7 +636,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21294,
+      "views": 21295,
       "likes": 56,
       "stocks": 72
     },
@@ -681,7 +681,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 77764,
+      "views": 77766,
       "likes": 90,
       "stocks": 95
     },
@@ -753,7 +753,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34304,
+      "views": 34306,
       "likes": 12,
       "stocks": 14
     },
@@ -825,7 +825,7 @@
       "title": "【Amazon Bedrock #4】Bedrock Agentsで業務を自動化するAIエージェントを作ってみる",
       "url": "https://qiita.com/miruky/items/ba487b748831b4f8ae62",
       "created_at": "2026-03-05T19:56:16+09:00",
-      "views": 2333,
+      "views": 2335,
       "likes": 0,
       "stocks": 3
     },
@@ -861,7 +861,7 @@
       "title": "【Amazon Connect #5】2025年のAWS re:Inventで発表されたAWS最新のAIエージェント機能、「オーケストレーションタイプ」を使ってみる",
       "url": "https://qiita.com/miruky/items/1b1666032b961c34068c",
       "created_at": "2026-02-28T15:15:49+09:00",
-      "views": 2809,
+      "views": 2810,
       "likes": 2,
       "stocks": 5
     },
@@ -951,7 +951,7 @@
       "title": "【25卒AWS12冠】新卒1年目が6ヶ月でAWS12冠を達成した話",
       "url": "https://qiita.com/miruky/items/3e9c8ea48085c6e5f978",
       "created_at": "2026-02-22T11:47:45+09:00",
-      "views": 7758,
+      "views": 7759,
       "likes": 32,
       "stocks": 21
     }
