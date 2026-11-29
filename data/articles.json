@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:00:50.988Z",
+  "updated_at": "2026-11-29T16:21:19.833Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -123,7 +123,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 888,
+      "views": 889,
       "likes": 0,
       "stocks": 0
     },
@@ -240,7 +240,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57496,
+      "views": 57497,
       "likes": 129,
       "stocks": 140
     },
@@ -384,7 +384,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 19762,
+      "views": 19763,
       "likes": 21,
       "stocks": 21
     },
@@ -447,7 +447,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7550,
+      "views": 7551,
       "likes": 8,
       "stocks": 11
     },
@@ -483,7 +483,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 4765,
+      "views": 4766,
       "likes": 2,
       "stocks": 8
     },
@@ -537,7 +537,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6550,
+      "views": 6551,
       "likes": 23,
       "stocks": 16
     },
@@ -564,7 +564,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45185,
+      "views": 45193,
       "likes": 169,
       "stocks": 188
     },
@@ -609,7 +609,7 @@
       "title": "シンギュラリティとエンジニア 、我々はどう生きるべきかをネオサイバネティクスから考える",
       "url": "https://qiita.com/miruky/items/2023621da88f643d66e6",
       "created_at": "2026-03-23T00:03:11+09:00",
-      "views": 5960,
+      "views": 5962,
       "likes": 9,
       "stocks": 9
     },
@@ -627,7 +627,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44272,
+      "views": 44273,
       "likes": 107,
       "stocks": 93
     },
