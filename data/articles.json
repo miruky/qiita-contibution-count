@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:40:32.807Z",
+  "updated_at": "2026-11-29T19:00:27.287Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -276,7 +276,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 125964,
+      "views": 125965,
       "likes": 202,
       "stocks": 150
     },
@@ -600,7 +600,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22083,
+      "views": 22084,
       "likes": 67,
       "stocks": 69
     },
@@ -627,7 +627,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44277,
+      "views": 44278,
       "likes": 107,
       "stocks": 93
     },
@@ -654,7 +654,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6130,
+      "views": 6131,
       "likes": 10,
       "stocks": 10
     },
@@ -699,7 +699,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2490,
+      "views": 2491,
       "likes": 9,
       "stocks": 9
     },
