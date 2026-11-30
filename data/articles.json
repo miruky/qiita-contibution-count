@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:00:46.312Z",
+  "updated_at": "2026-11-30T20:21:42.255Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -96,7 +96,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 74843,
+      "views": 74844,
       "likes": 69,
       "stocks": 48
     },
@@ -276,7 +276,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 125984,
+      "views": 125985,
       "likes": 202,
       "stocks": 150
     },
@@ -339,7 +339,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123244,
+      "views": 123245,
       "likes": 259,
       "stocks": 282
     },
@@ -348,7 +348,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138183,
+      "views": 138184,
       "likes": 287,
       "stocks": 217
     },
@@ -555,7 +555,7 @@
       "title": "Anthropicの研究によれば、「AIコーディングツールは開発者を退化させている」らしい？",
       "url": "https://qiita.com/miruky/items/c4a4928e4d3862e35c7c",
       "created_at": "2026-03-26T09:05:50+09:00",
-      "views": 15463,
+      "views": 15464,
       "likes": 34,
       "stocks": 23
     },
@@ -618,7 +618,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 13963,
+      "views": 13964,
       "likes": 12,
       "stocks": 17
     },
@@ -717,7 +717,7 @@
       "title": "AIコーディングエージェントに「rm -rf」を実行させるまでの手法から対策法を考える",
       "url": "https://qiita.com/miruky/items/0aa2c4a7ec05fd1158ba",
       "created_at": "2026-03-15T21:20:23+09:00",
-      "views": 5958,
+      "views": 5959,
       "likes": 12,
       "stocks": 10
     },
@@ -753,7 +753,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34489,
+      "views": 34491,
       "likes": 12,
       "stocks": 14
     },
@@ -762,7 +762,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15239,
+      "views": 15240,
       "likes": 40,
       "stocks": 45
     },
@@ -834,7 +834,7 @@
       "title": "【Amazon Bedrock #3】Knowledge Bases（RAG）で社内データを活用したAIチャットを構築してみる",
       "url": "https://qiita.com/miruky/items/bcb3b01b858959aba8e1",
       "created_at": "2026-03-04T22:44:48+09:00",
-      "views": 4245,
+      "views": 4246,
       "likes": 0,
       "stocks": 4
     },
