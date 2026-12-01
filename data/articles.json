@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:26:00.443Z",
+  "updated_at": "2026-12-01T22:40:56.626Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 22,
+      "views": 28,
       "likes": 0,
       "stocks": 0
     },
@@ -69,7 +69,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 50,
+      "views": 54,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 133,
+      "views": 135,
       "likes": 1,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51648,
+      "views": 51649,
       "likes": 61,
       "stocks": 78
     },
@@ -321,7 +321,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 86811,
+      "views": 86813,
       "likes": 87,
       "stocks": 120
     },
@@ -366,7 +366,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 119821,
+      "views": 119822,
       "likes": 531,
       "stocks": 463
     },
@@ -600,7 +600,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51498,
+      "views": 51499,
       "likes": 145,
       "stocks": 140
     },
@@ -681,7 +681,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44451,
+      "views": 44452,
       "likes": 107,
       "stocks": 93
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34609,
+      "views": 34612,
       "likes": 12,
       "stocks": 14
     },
