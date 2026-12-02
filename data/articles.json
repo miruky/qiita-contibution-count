@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:42:45.617Z",
+  "updated_at": "2026-12-02T18:01:16.099Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -51,7 +51,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1551,
+      "views": 1552,
       "likes": 0,
       "stocks": 1
     },
@@ -69,7 +69,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 204,
+      "views": 205,
       "likes": 0,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 61,
+      "views": 62,
       "likes": 1,
       "stocks": 0
     },
@@ -582,7 +582,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3831,
+      "views": 3832,
       "likes": 6,
       "stocks": 8
     },
@@ -681,7 +681,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44583,
+      "views": 44584,
       "likes": 107,
       "stocks": 93
     },
@@ -762,7 +762,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62707,
+      "views": 62708,
       "likes": 235,
       "stocks": 236
     },
@@ -816,7 +816,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15269,
+      "views": 15270,
       "likes": 40,
       "stocks": 45
     },
