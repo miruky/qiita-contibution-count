@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T21:26:38.959Z",
+  "updated_at": "2026-12-02T21:43:30.014Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
       "title": "【Amazon Inspector】脆弱性が見つかったら勝手に直ってほしいので、EC2もLambdaもFargateも自動で直してみた",
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
-      "views": 210,
+      "views": 211,
       "likes": 0,
       "stocks": 0
     },
@@ -600,7 +600,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51538,
+      "views": 51540,
       "likes": 145,
       "stocks": 140
     },
@@ -645,7 +645,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 4769,
+      "views": 4770,
       "likes": 22,
       "stocks": 15
     },
@@ -654,7 +654,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22159,
+      "views": 22160,
       "likes": 67,
       "stocks": 69
     },
