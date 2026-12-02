@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:43:30.014Z",
+  "updated_at": "2026-12-02T22:01:01.887Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -60,7 +60,7 @@
       "title": "【やさしく】CORSについて理解する",
       "url": "https://qiita.com/miruky/items/09cdd3d53bc9e96e92ce",
       "created_at": "2026-11-09T23:04:54+09:00",
-      "views": 449,
+      "views": 450,
       "likes": 0,
       "stocks": 0
     },
@@ -321,7 +321,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 86864,
+      "views": 86865,
       "likes": 87,
       "stocks": 120
     },
@@ -357,7 +357,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8581,
+      "views": 8582,
       "likes": 17,
       "stocks": 11
     },
@@ -465,8 +465,8 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14319,
-      "likes": 32,
+      "views": 14322,
+      "likes": 33,
       "stocks": 38
     },
     {
@@ -780,7 +780,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 11928,
+      "views": 11929,
       "likes": 19,
       "stocks": 22
     },
@@ -915,7 +915,7 @@
       "title": "【Amazon Connect #5】2025年のAWS re:Inventで発表されたAWS最新のAIエージェント機能、「オーケストレーションタイプ」を使ってみる",
       "url": "https://qiita.com/miruky/items/1b1666032b961c34068c",
       "created_at": "2026-02-28T15:15:49+09:00",
-      "views": 2826,
+      "views": 2827,
       "likes": 2,
       "stocks": 5
     },
