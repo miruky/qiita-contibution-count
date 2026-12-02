@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T11:27:30.862Z",
+  "updated_at": "2026-12-02T11:43:47.715Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
       "title": "【Amazon Inspector】脆弱性が見つかったら勝手に直ってほしいので、EC2もLambdaもFargateも自動で直してみた",
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
-      "views": 192,
+      "views": 200,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 160,
+      "views": 161,
       "likes": 1,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 46,
+      "views": 54,
       "likes": 1,
       "stocks": 0
     },
@@ -168,7 +168,7 @@
       "title": "Pythonの環境構築に出てくるpipとかvenvとか、最初は名前と役割が一致しない名脇役をまとめてみた",
       "url": "https://qiita.com/miruky/items/c4a7ffd2ecfa93b16dfe",
       "created_at": "2026-09-19T18:58:18+09:00",
-      "views": 521,
+      "views": 523,
       "likes": 0,
       "stocks": 4
     },
@@ -339,7 +339,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46452,
+      "views": 46453,
       "likes": 59,
       "stocks": 68
     },
@@ -366,7 +366,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 119879,
+      "views": 119880,
       "likes": 531,
       "stocks": 463
     },
@@ -393,7 +393,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123326,
+      "views": 123327,
       "likes": 259,
       "stocks": 282
     },
@@ -591,7 +591,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6575,
+      "views": 6576,
       "likes": 23,
       "stocks": 16
     },
@@ -672,7 +672,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14021,
+      "views": 14022,
       "likes": 12,
       "stocks": 17
     },
@@ -681,7 +681,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44558,
+      "views": 44561,
       "likes": 107,
       "stocks": 93
     },
@@ -726,7 +726,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8270,
+      "views": 8271,
       "likes": 20,
       "stocks": 23
     },
@@ -816,7 +816,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15267,
+      "views": 15268,
       "likes": 40,
       "stocks": 45
     },
@@ -1005,7 +1005,7 @@
       "title": "【25卒AWS12冠】新卒1年目が6ヶ月でAWS12冠を達成した話",
       "url": "https://qiita.com/miruky/items/3e9c8ea48085c6e5f978",
       "created_at": "2026-02-22T11:47:45+09:00",
-      "views": 7786,
+      "views": 7787,
       "likes": 32,
       "stocks": 21
     }
