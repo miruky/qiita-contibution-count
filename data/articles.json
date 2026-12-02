@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:01:21.159Z",
+  "updated_at": "2026-12-02T21:26:38.959Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -42,7 +42,7 @@
       "title": "【これ1本でわかる】AIが動くハーネスの整え方と育て方を、実物のリポジトリでまとめてみた",
       "url": "https://qiita.com/miruky/items/0e16e9ddc811e13d6b04",
       "created_at": "2026-11-16T01:13:39+09:00",
-      "views": 682,
+      "views": 683,
       "likes": 2,
       "stocks": 0
     },
@@ -69,7 +69,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 207,
+      "views": 208,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 171,
+      "views": 172,
       "likes": 1,
       "stocks": 0
     },
@@ -393,7 +393,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123334,
+      "views": 123335,
       "likes": 259,
       "stocks": 282
     },
@@ -519,7 +519,7 @@
       "title": "【コマンド集】LPIC-3 303 Security 試験対策まとめ！全トピック解説（V3.0対応）",
       "url": "https://qiita.com/miruky/items/ee4286cb7d9d79a321e0",
       "created_at": "2026-04-04T00:06:11+09:00",
-      "views": 2770,
+      "views": 2771,
       "likes": 2,
       "stocks": 7
     },
@@ -582,7 +582,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3834,
+      "views": 3836,
       "likes": 6,
       "stocks": 8
     },
@@ -636,7 +636,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 7846,
+      "views": 7847,
       "likes": 10,
       "stocks": 13
     },
@@ -681,7 +681,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44590,
+      "views": 44591,
       "likes": 107,
       "stocks": 93
     },
@@ -708,7 +708,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6157,
+      "views": 6158,
       "likes": 10,
       "stocks": 10
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34714,
+      "views": 34715,
       "likes": 12,
       "stocks": 14
     },
@@ -834,7 +834,7 @@
       "title": "【Amazon Lex #2】Lexボットでインテント・スロット・発話を設計してみよう",
       "url": "https://qiita.com/miruky/items/8ba48610f8c26b53ad14",
       "created_at": "2026-03-10T22:20:01+09:00",
-      "views": 1310,
+      "views": 1311,
       "likes": 0,
       "stocks": 4
     },
