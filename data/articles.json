@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:51:29.363Z",
+  "updated_at": "2026-12-03T03:01:08.318Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 82,
+      "views": 83,
       "likes": 0,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 134,
+      "views": 135,
       "likes": 0,
       "stocks": 0
     },
@@ -60,7 +60,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1570,
+      "views": 1572,
       "likes": 0,
       "stocks": 1
     },
@@ -87,7 +87,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 183,
+      "views": 184,
       "likes": 1,
       "stocks": 0
     },
@@ -96,7 +96,7 @@
       "title": "Amazon VPCで自分専用のネットワーク作りをやってみましょう（初心者向けAWSハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/95c46d7b0b99b28fde5d",
       "created_at": "2026-11-04T00:23:13+09:00",
-      "views": 30,
+      "views": 34,
       "likes": 0,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104736,
+      "views": 104737,
       "likes": 158,
       "stocks": 194
     },
@@ -483,7 +483,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14335,
+      "views": 14336,
       "likes": 33,
       "stocks": 38
     },
@@ -546,7 +546,7 @@
       "title": "【コマンド集】LPIC-3 300 Mixed Environments 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/2a033c5632753719f8af",
       "created_at": "2026-04-04T00:05:51+09:00",
-      "views": 2604,
+      "views": 2605,
       "likes": 1,
       "stocks": 7
     },
@@ -564,7 +564,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7009,
+      "views": 7010,
       "likes": 2,
       "stocks": 12
     },
@@ -654,7 +654,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 7854,
+      "views": 7855,
       "likes": 10,
       "stocks": 13
     },
@@ -699,7 +699,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44614,
+      "views": 44615,
       "likes": 107,
       "stocks": 93
     },
@@ -744,7 +744,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8279,
+      "views": 8280,
       "likes": 20,
       "stocks": 23
     },
@@ -780,7 +780,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62713,
+      "views": 62715,
       "likes": 235,
       "stocks": 236
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181515,
+      "views": 181516,
       "likes": 555,
       "stocks": 566
     },
@@ -825,7 +825,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34742,
+      "views": 34743,
       "likes": 12,
       "stocks": 14
     },
