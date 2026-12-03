@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:53:36.429Z",
+  "updated_at": "2026-12-03T13:01:44.795Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -384,7 +384,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 119936,
+      "views": 119937,
       "likes": 531,
       "stocks": 463
     },
@@ -447,7 +447,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104751,
+      "views": 104752,
       "likes": 158,
       "stocks": 194
     },
@@ -825,7 +825,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34801,
+      "views": 34804,
       "likes": 12,
       "stocks": 14
     },
@@ -861,7 +861,7 @@
       "title": "【Amazon Lex #1】AWSの会話型AIサービス「Amazon Lex」とは？",
       "url": "https://qiita.com/miruky/items/0caa7543789126603792",
       "created_at": "2026-03-09T20:43:00+09:00",
-      "views": 2799,
+      "views": 2800,
       "likes": 0,
       "stocks": 3
     },
