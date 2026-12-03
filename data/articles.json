@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:00:57.586Z",
+  "updated_at": "2026-12-03T17:26:23.934Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 114,
+      "views": 115,
       "likes": 0,
       "stocks": 0
     },
@@ -51,7 +51,7 @@
       "title": "【これ1本でわかる】AIが動くハーネスの整え方と育て方を、実物のリポジトリでまとめてみた",
       "url": "https://qiita.com/miruky/items/0e16e9ddc811e13d6b04",
       "created_at": "2026-11-16T01:13:39+09:00",
-      "views": 695,
+      "views": 696,
       "likes": 2,
       "stocks": 0
     },
@@ -384,7 +384,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 119939,
+      "views": 119942,
       "likes": 531,
       "stocks": 463
     },
@@ -402,7 +402,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98055,
+      "views": 98059,
       "likes": 216,
       "stocks": 234
     },
@@ -519,7 +519,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7573,
+      "views": 7574,
       "likes": 8,
       "stocks": 11
     },
@@ -582,7 +582,7 @@
       "title": "【Amazon Lex #5】Lexの音声認識精度を高めるテクニックを試してみる",
       "url": "https://qiita.com/miruky/items/908a21cad0fbcc2362f4",
       "created_at": "2026-03-30T21:07:56+09:00",
-      "views": 1515,
+      "views": 1516,
       "likes": 1,
       "stocks": 3
     },
@@ -618,7 +618,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51581,
+      "views": 51582,
       "likes": 145,
       "stocks": 140
     },
@@ -636,7 +636,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45342,
+      "views": 45345,
       "likes": 169,
       "stocks": 188
     },
@@ -663,7 +663,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 4781,
+      "views": 4782,
       "likes": 22,
       "stocks": 15
     },
@@ -690,7 +690,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14046,
+      "views": 14047,
       "likes": 12,
       "stocks": 17
     },
@@ -699,7 +699,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44701,
+      "views": 44702,
       "likes": 107,
       "stocks": 93
     },
@@ -798,7 +798,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 11931,
+      "views": 11932,
       "likes": 19,
       "stocks": 22
     },
@@ -825,7 +825,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34814,
+      "views": 34815,
       "likes": 12,
       "stocks": 14
     },
@@ -843,7 +843,7 @@
       "title": "【Amazon Lex #3】Lambda連携で動的な応答を返せるようにしてみよう",
       "url": "https://qiita.com/miruky/items/fcf460a267ed40c173a4",
       "created_at": "2026-03-11T21:52:31+09:00",
-      "views": 1250,
+      "views": 1251,
       "likes": 0,
       "stocks": 3
     },
