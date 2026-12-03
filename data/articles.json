@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:31:12.741Z",
+  "updated_at": "2026-12-03T16:45:19.152Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -96,7 +96,7 @@
       "title": "Amazon VPCで自分専用のネットワーク作りをやってみましょう（初心者向けAWSハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/95c46d7b0b99b28fde5d",
       "created_at": "2026-11-04T00:23:13+09:00",
-      "views": 68,
+      "views": 69,
       "likes": 0,
       "stocks": 0
     },
@@ -312,7 +312,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57586,
+      "views": 57587,
       "likes": 129,
       "stocks": 140
     },
@@ -420,7 +420,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138273,
+      "views": 138274,
       "likes": 287,
       "stocks": 217
     },
@@ -528,7 +528,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 29968,
+      "views": 29969,
       "likes": 58,
       "stocks": 55
     },
@@ -591,7 +591,7 @@
       "title": "【Amazon Lex #4】Amazon ConnectとLexを統合して音声ボットを構築してみる",
       "url": "https://qiita.com/miruky/items/1422e6dd8068a9ec6d82",
       "created_at": "2026-03-28T12:26:54+09:00",
-      "views": 1525,
+      "views": 1526,
       "likes": 0,
       "stocks": 4
     },
@@ -600,7 +600,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3856,
+      "views": 3857,
       "likes": 6,
       "stocks": 8
     },
@@ -654,7 +654,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 7868,
+      "views": 7869,
       "likes": 10,
       "stocks": 13
     },
@@ -699,7 +699,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44699,
+      "views": 44701,
       "likes": 107,
       "stocks": 93
     },
@@ -780,7 +780,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62735,
+      "views": 62736,
       "likes": 235,
       "stocks": 236
     },
@@ -843,7 +843,7 @@
       "title": "【Amazon Lex #3】Lambda連携で動的な応答を返せるようにしてみよう",
       "url": "https://qiita.com/miruky/items/fcf460a267ed40c173a4",
       "created_at": "2026-03-11T21:52:31+09:00",
-      "views": 1249,
+      "views": 1250,
       "likes": 0,
       "stocks": 3
     },
