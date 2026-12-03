@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:26:28.204Z",
+  "updated_at": "2026-12-03T20:44:21.590Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -141,7 +141,7 @@
       "title": "AWS Lambda Durable Functionsで、15分の壁を超えてCloudWatch LogsのS3エクスポート完了を待ちぼうけ",
       "url": "https://qiita.com/miruky/items/633d3a1bbef54372c78a",
       "created_at": "2026-10-24T15:19:17+09:00",
-      "views": 378,
+      "views": 379,
       "likes": 0,
       "stocks": 0
     },
@@ -600,7 +600,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3860,
+      "views": 3861,
       "likes": 6,
       "stocks": 8
     },
@@ -726,7 +726,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6173,
+      "views": 6174,
       "likes": 10,
       "stocks": 10
     },
