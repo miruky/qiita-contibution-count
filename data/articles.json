@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:21:51.636Z",
+  "updated_at": "2026-12-04T22:40:25.601Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "stocks": 0
     },
@@ -114,7 +114,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 18,
+      "views": 20,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "Amazon EC2でLinuxサーバーの起動をやってみましょう（初心者向けAWSハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/9fe13dc8562f88145652",
       "created_at": "2026-11-04T00:23:14+09:00",
-      "views": 74,
+      "views": 75,
       "likes": 0,
       "stocks": 0
     },
@@ -330,7 +330,7 @@
       "title": "【Ansible】有名だが意外と詳しく知らないIaCツール、Ansibleとは？ハンズオンもしてみよう",
       "url": "https://qiita.com/miruky/items/13e3ae235d9a97b99710",
       "created_at": "2026-07-10T20:28:23+09:00",
-      "views": 1576,
+      "views": 1577,
       "likes": 2,
       "stocks": 2
     },
@@ -438,7 +438,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98093,
+      "views": 98094,
       "likes": 216,
       "stocks": 234
     },
@@ -447,7 +447,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123417,
+      "views": 123418,
       "likes": 259,
       "stocks": 282
     },
@@ -546,7 +546,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4770,
+      "views": 4771,
       "likes": 11,
       "stocks": 9
     },
@@ -582,7 +582,7 @@
       "title": "【コマンド集】LPIC-3 300 Mixed Environments 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/2a033c5632753719f8af",
       "created_at": "2026-04-04T00:05:51+09:00",
-      "views": 2618,
+      "views": 2619,
       "likes": 1,
       "stocks": 7
     },
