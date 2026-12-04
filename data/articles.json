@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:00:59.191Z",
+  "updated_at": "2026-12-04T20:22:21.875Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -213,7 +213,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 977,
+      "views": 978,
       "likes": 0,
       "stocks": 0
     },
@@ -672,7 +672,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 7887,
+      "views": 7888,
       "likes": 10,
       "stocks": 13
     },
@@ -690,7 +690,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22201,
+      "views": 22202,
       "likes": 67,
       "stocks": 69
     },
@@ -726,7 +726,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21479,
+      "views": 21480,
       "likes": 56,
       "stocks": 72
     },
@@ -771,7 +771,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 78861,
+      "views": 78862,
       "likes": 90,
       "stocks": 97
     },
