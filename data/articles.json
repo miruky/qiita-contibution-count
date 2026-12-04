@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:21:13.322Z",
+  "updated_at": "2026-12-04T23:40:34.999Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 26,
+      "views": 27,
       "likes": 0,
       "stocks": 0
     },
@@ -114,7 +114,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "Amazon EC2でLinuxサーバーの起動をやってみましょう（初心者向けAWSハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/9fe13dc8562f88145652",
       "created_at": "2026-11-04T00:23:14+09:00",
-      "views": 75,
+      "views": 76,
       "likes": 0,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57610,
+      "views": 57611,
       "likes": 129,
       "stocks": 140
     },
@@ -591,7 +591,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 4852,
+      "views": 4853,
       "likes": 2,
       "stocks": 8
     },
@@ -636,7 +636,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3868,
+      "views": 3869,
       "likes": 6,
       "stocks": 8
     },
@@ -816,7 +816,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62769,
+      "views": 62770,
       "likes": 235,
       "stocks": 236
     },
@@ -861,7 +861,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34942,
+      "views": 34945,
       "likes": 12,
       "stocks": 14
     },
@@ -915,7 +915,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4368,
+      "views": 4369,
       "likes": 1,
       "stocks": 6
     },
