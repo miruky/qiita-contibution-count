@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:24:21.359Z",
+  "updated_at": "2026-12-04T09:40:29.293Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -69,7 +69,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1609,
+      "views": 1610,
       "likes": 0,
       "stocks": 1
     },
@@ -96,7 +96,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 244,
+      "views": 245,
       "likes": 1,
       "stocks": 0
     },
@@ -276,7 +276,7 @@
       "title": "今更だけど、DynamoDBの設計の勘所をサクッとまとめてみた",
       "url": "https://qiita.com/miruky/items/c7beb2fbed6492d195d1",
       "created_at": "2026-08-08T17:58:27+09:00",
-      "views": 10507,
+      "views": 10508,
       "likes": 8,
       "stocks": 15
     },
@@ -303,7 +303,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51696,
+      "views": 51697,
       "likes": 61,
       "stocks": 78
     },
@@ -357,7 +357,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 86936,
+      "views": 86937,
       "likes": 87,
       "stocks": 120
     },
@@ -420,7 +420,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98076,
+      "views": 98077,
       "likes": 216,
       "stocks": 234
     },
@@ -429,7 +429,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123411,
+      "views": 123412,
       "likes": 259,
       "stocks": 282
     },
@@ -690,7 +690,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22193,
+      "views": 22194,
       "likes": 67,
       "stocks": 69
     },
@@ -717,7 +717,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44803,
+      "views": 44805,
       "likes": 107,
       "stocks": 93
     },
@@ -753,7 +753,7 @@
       "title": "Claude Codeで自作プラグインを開発する方法をまとめた",
       "url": "https://qiita.com/miruky/items/753395f62397c5ca6cbd",
       "created_at": "2026-03-18T13:55:57+09:00",
-      "views": 3863,
+      "views": 3864,
       "likes": 10,
       "stocks": 11
     },
@@ -771,7 +771,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 78807,
+      "views": 78808,
       "likes": 90,
       "stocks": 97
     },
@@ -843,7 +843,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34871,
+      "views": 34872,
       "likes": 12,
       "stocks": 14
     },
@@ -879,7 +879,7 @@
       "title": "【Amazon Lex #1】AWSの会話型AIサービス「Amazon Lex」とは？",
       "url": "https://qiita.com/miruky/items/0caa7543789126603792",
       "created_at": "2026-03-09T20:43:00+09:00",
-      "views": 2806,
+      "views": 2807,
       "likes": 0,
       "stocks": 3
     },
@@ -978,7 +978,7 @@
       "title": "【Amazon Connect #2】コンタクトフローを作成してみよう",
       "url": "https://qiita.com/miruky/items/df75f9a506c2feba34e0",
       "created_at": "2026-02-25T19:22:27+09:00",
-      "views": 2097,
+      "views": 2100,
       "likes": 2,
       "stocks": 5
     },
