@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:01:02.336Z",
+  "updated_at": "2026-12-04T19:21:27.513Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -159,7 +159,7 @@
       "title": "AWS Lambda Durable Functionsで、15分の壁を超えてCloudWatch LogsのS3エクスポート完了を待ちぼうけ",
       "url": "https://qiita.com/miruky/items/633d3a1bbef54372c78a",
       "created_at": "2026-10-24T15:19:17+09:00",
-      "views": 380,
+      "views": 381,
       "likes": 0,
       "stocks": 0
     },
@@ -438,7 +438,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138300,
+      "views": 138301,
       "likes": 287,
       "stocks": 217
     },
@@ -465,7 +465,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104778,
+      "views": 104779,
       "likes": 158,
       "stocks": 194
     },
@@ -681,7 +681,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 4795,
+      "views": 4796,
       "likes": 22,
       "stocks": 15
     },
@@ -717,7 +717,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44826,
+      "views": 44828,
       "likes": 107,
       "stocks": 93
     },
@@ -744,7 +744,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6182,
+      "views": 6183,
       "likes": 10,
       "stocks": 10
     },
@@ -843,7 +843,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 34936,
+      "views": 34938,
       "likes": 12,
       "stocks": 14
     },
@@ -897,7 +897,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4367,
+      "views": 4368,
       "likes": 1,
       "stocks": 6
     },
