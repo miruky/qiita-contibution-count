@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:21:06.175Z",
+  "updated_at": "2026-12-05T22:40:30.094Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -123,7 +123,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 14,
+      "views": 21,
       "likes": 0,
       "stocks": 0
     },
@@ -132,7 +132,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 45,
+      "views": 46,
       "likes": 0,
       "stocks": 0
     },
@@ -366,7 +366,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57634,
+      "views": 57635,
       "likes": 129,
       "stocks": 140
     },
@@ -411,7 +411,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46535,
+      "views": 46536,
       "likes": 59,
       "stocks": 68
     },
@@ -429,7 +429,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8621,
+      "views": 8623,
       "likes": 17,
       "stocks": 11
     },
@@ -564,7 +564,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4773,
+      "views": 4774,
       "likes": 11,
       "stocks": 9
     },
@@ -672,7 +672,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51638,
+      "views": 51639,
       "likes": 145,
       "stocks": 140
     },
@@ -780,7 +780,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6187,
+      "views": 6188,
       "likes": 10,
       "stocks": 10
     },
