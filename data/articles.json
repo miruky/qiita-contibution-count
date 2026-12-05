@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:26:00.873Z",
+  "updated_at": "2026-12-05T12:40:36.939Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -348,7 +348,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57628,
+      "views": 57629,
       "likes": 129,
       "stocks": 140
     },
@@ -375,7 +375,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 86955,
+      "views": 86956,
       "likes": 87,
       "stocks": 120
     },
@@ -420,7 +420,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120010,
+      "views": 120011,
       "likes": 531,
       "stocks": 463
     },
@@ -483,7 +483,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104785,
+      "views": 104786,
       "likes": 158,
       "stocks": 194
     },
@@ -843,7 +843,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181689,
+      "views": 181690,
       "likes": 555,
       "stocks": 566
     },
