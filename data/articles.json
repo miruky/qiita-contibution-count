@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:40:28.151Z",
+  "updated_at": "2026-12-05T22:00:37.263Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -420,7 +420,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120024,
+      "views": 120025,
       "likes": 531,
       "stocks": 463
     },
@@ -735,7 +735,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44924,
+      "views": 44925,
       "likes": 107,
       "stocks": 93
     },
@@ -825,7 +825,7 @@
       "title": "AIコーディングエージェントに「rm -rf」を実行させるまでの手法から対策法を考える",
       "url": "https://qiita.com/miruky/items/0aa2c4a7ec05fd1158ba",
       "created_at": "2026-03-15T21:20:23+09:00",
-      "views": 5993,
+      "views": 5994,
       "likes": 12,
       "stocks": 11
     },
@@ -870,7 +870,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15299,
+      "views": 15300,
       "likes": 40,
       "stocks": 45
     },
