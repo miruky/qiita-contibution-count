@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:21:19.920Z",
+  "updated_at": "2026-12-05T19:40:36.819Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -42,7 +42,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 135,
+      "views": 136,
       "likes": 0,
       "stocks": 0
     },
@@ -438,7 +438,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98115,
+      "views": 98116,
       "likes": 216,
       "stocks": 234
     },
@@ -654,7 +654,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51636,
+      "views": 51637,
       "likes": 145,
       "stocks": 140
     },
@@ -816,7 +816,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62781,
+      "views": 62782,
       "likes": 235,
       "stocks": 236
     },
@@ -852,7 +852,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 34940,
+      "views": 34941,
       "likes": 59,
       "stocks": 55
     },
@@ -861,7 +861,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35020,
+      "views": 35021,
       "likes": 12,
       "stocks": 14
     },
@@ -942,7 +942,7 @@
       "title": "【Amazon Bedrock #3】Knowledge Bases（RAG）で社内データを活用したAIチャットを構築してみる",
       "url": "https://qiita.com/miruky/items/bcb3b01b858959aba8e1",
       "created_at": "2026-03-04T22:44:48+09:00",
-      "views": 4282,
+      "views": 4283,
       "likes": 0,
       "stocks": 4
     },
