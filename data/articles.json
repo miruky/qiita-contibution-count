@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:21:19.178Z",
+  "updated_at": "2026-12-05T21:40:28.151Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -411,7 +411,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8620,
+      "views": 8621,
       "likes": 17,
       "stocks": 11
     },
@@ -537,7 +537,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 12889,
+      "views": 12890,
       "likes": 14,
       "stocks": 9
     },
@@ -609,7 +609,7 @@
       "title": "Amazon S3 が20周年を迎えたので、歴史と全ストレージクラスと他サービス連携を徹底解説する",
       "url": "https://qiita.com/miruky/items/6ceb0d54610bc10f1313",
       "created_at": "2026-04-02T22:07:55+09:00",
-      "views": 2946,
+      "views": 2947,
       "likes": 8,
       "stocks": 8
     },
@@ -636,7 +636,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3875,
+      "views": 3876,
       "likes": 6,
       "stocks": 8
     },
