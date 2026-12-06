@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:26:14.259Z",
+  "updated_at": "2026-12-06T02:40:24.744Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -123,7 +123,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 26,
+      "views": 27,
       "likes": 0,
       "stocks": 0
     },
@@ -366,7 +366,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57638,
+      "views": 57639,
       "likes": 129,
       "stocks": 140
     },
@@ -438,7 +438,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120030,
+      "views": 120031,
       "likes": 531,
       "stocks": 463
     },
@@ -690,7 +690,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45430,
+      "views": 45433,
       "likes": 169,
       "stocks": 188
     },
@@ -753,7 +753,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44942,
+      "views": 44945,
       "likes": 107,
       "stocks": 93
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 79008,
+      "views": 79010,
       "likes": 90,
       "stocks": 97
     },
@@ -834,7 +834,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62783,
+      "views": 62784,
       "likes": 235,
       "stocks": 236
     },
@@ -861,7 +861,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181705,
+      "views": 181707,
       "likes": 555,
       "stocks": 566
     },
@@ -879,7 +879,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35036,
+      "views": 35038,
       "likes": 12,
       "stocks": 14
     },
@@ -978,7 +978,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3562,
+      "views": 3563,
       "likes": 1,
       "stocks": 3
     },
