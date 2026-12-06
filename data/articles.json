@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:40:42.617Z",
+  "updated_at": "2026-12-06T05:01:02.829Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -87,7 +87,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1627,
+      "views": 1628,
       "likes": 0,
       "stocks": 1
     },
@@ -366,7 +366,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57639,
+      "views": 57644,
       "likes": 129,
       "stocks": 140
     },
@@ -384,7 +384,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135553,
+      "views": 135554,
       "likes": 499,
       "stocks": 401
     },
@@ -402,7 +402,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126111,
+      "views": 126117,
       "likes": 202,
       "stocks": 150
     },
@@ -456,7 +456,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98117,
+      "views": 98119,
       "likes": 216,
       "stocks": 234
     },
@@ -465,7 +465,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123454,
+      "views": 123457,
       "likes": 259,
       "stocks": 282
     },
@@ -591,7 +591,7 @@
       "title": "【コマンド集】LPIC-3 303 Security 試験対策まとめ！全トピック解説（V3.0対応）",
       "url": "https://qiita.com/miruky/items/ee4286cb7d9d79a321e0",
       "created_at": "2026-04-04T00:06:11+09:00",
-      "views": 2784,
+      "views": 2788,
       "likes": 2,
       "stocks": 7
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 79028,
+      "views": 79032,
       "likes": 90,
       "stocks": 97
     },
@@ -879,7 +879,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35052,
+      "views": 35053,
       "likes": 12,
       "stocks": 14
     },
