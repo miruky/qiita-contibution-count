@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:21:54.520Z",
+  "updated_at": "2026-12-06T10:40:38.439Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -222,7 +222,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 75230,
+      "views": 75231,
       "likes": 70,
       "stocks": 48
     },
@@ -465,7 +465,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123470,
+      "views": 123471,
       "likes": 259,
       "stocks": 282
     },
@@ -564,7 +564,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4775,
+      "views": 4776,
       "likes": 11,
       "stocks": 9
     },
@@ -663,7 +663,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6596,
+      "views": 6598,
       "likes": 23,
       "stocks": 16
     },
@@ -726,7 +726,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22229,
+      "views": 22230,
       "likes": 67,
       "stocks": 69
     },
@@ -735,7 +735,7 @@
       "title": "シンギュラリティとエンジニア 、我々はどう生きるべきかをネオサイバネティクスから考える",
       "url": "https://qiita.com/miruky/items/2023621da88f643d66e6",
       "created_at": "2026-03-23T00:03:11+09:00",
-      "views": 6013,
+      "views": 6014,
       "likes": 9,
       "stocks": 9
     },
@@ -744,7 +744,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14106,
+      "views": 14107,
       "likes": 12,
       "stocks": 17
     },
@@ -753,7 +753,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44964,
+      "views": 44966,
       "likes": 107,
       "stocks": 93
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 79075,
+      "views": 79077,
       "likes": 90,
       "stocks": 97
     },
