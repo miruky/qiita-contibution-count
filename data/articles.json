@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:00:42.742Z",
+  "updated_at": "2026-12-06T01:21:10.649Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -42,7 +42,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 138,
+      "views": 141,
       "likes": 0,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1622,
+      "views": 1623,
       "likes": 0,
       "stocks": 1
     },
@@ -123,7 +123,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 24,
+      "views": 25,
       "likes": 0,
       "stocks": 0
     },
@@ -465,7 +465,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123448,
+      "views": 123449,
       "likes": 259,
       "stocks": 282
     },
@@ -492,7 +492,7 @@
       "title": "【Amazon Comprehend #1】Comprehendって何？自然言語処理サービスの全体像をつかんでみる",
       "url": "https://qiita.com/miruky/items/ca38f86cf1f0011936d3",
       "created_at": "2026-04-13T18:47:07+09:00",
-      "views": 3131,
+      "views": 3132,
       "likes": 1,
       "stocks": 3
     },
@@ -618,7 +618,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7098,
+      "views": 7100,
       "likes": 2,
       "stocks": 12
     },
@@ -726,7 +726,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22221,
+      "views": 22223,
       "likes": 67,
       "stocks": 69
     },
@@ -753,7 +753,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44936,
+      "views": 44939,
       "likes": 107,
       "stocks": 93
     },
@@ -762,7 +762,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21507,
+      "views": 21508,
       "likes": 56,
       "stocks": 72
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 78996,
+      "views": 78997,
       "likes": 90,
       "stocks": 97
     },
