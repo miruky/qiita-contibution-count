@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:42:58.877Z",
+  "updated_at": "2026-12-06T07:00:53.256Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -33,7 +33,7 @@
       "title": "指示文をコードに埋め込まずに済む？Amazon BedrockのPrompt Managementとプロンプトキャッシュ（Bedrockハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/7c9f42e130bc1cd30138",
       "created_at": "2026-11-23T17:56:04+09:00",
-      "views": 78,
+      "views": 79,
       "likes": 0,
       "stocks": 0
     },
@@ -60,7 +60,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 182,
+      "views": 183,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "stocks": 0
     },
@@ -132,7 +132,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 50,
+      "views": 51,
       "likes": 0,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51723,
+      "views": 51724,
       "likes": 61,
       "stocks": 78
     },
@@ -429,7 +429,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8628,
+      "views": 8629,
       "likes": 17,
       "stocks": 11
     },
@@ -438,7 +438,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120036,
+      "views": 120039,
       "likes": 531,
       "stocks": 463
     },
@@ -465,7 +465,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123463,
+      "views": 123465,
       "likes": 259,
       "stocks": 282
     },
@@ -564,7 +564,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4774,
+      "views": 4775,
       "likes": 11,
       "stocks": 9
     },
@@ -753,7 +753,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 44953,
+      "views": 44955,
       "likes": 107,
       "stocks": 93
     },
@@ -762,7 +762,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21513,
+      "views": 21514,
       "likes": 56,
       "stocks": 72
     },
@@ -807,7 +807,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 79045,
+      "views": 79048,
       "likes": 90,
       "stocks": 97
     },
@@ -879,7 +879,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35061,
+      "views": 35063,
       "likes": 12,
       "stocks": 14
     },
