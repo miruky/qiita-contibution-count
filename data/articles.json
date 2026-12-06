@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:21:07.748Z",
+  "updated_at": "2026-12-06T19:40:38.107Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -222,7 +222,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 75242,
+      "views": 75243,
       "likes": 70,
       "stocks": 48
     },
@@ -366,7 +366,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57655,
+      "views": 57656,
       "likes": 129,
       "stocks": 140
     },
@@ -429,7 +429,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8632,
+      "views": 8633,
       "likes": 17,
       "stocks": 11
     },
@@ -906,7 +906,7 @@
       "title": "【Amazon Lex #2】Lexボットでインテント・スロット・発話を設計してみよう",
       "url": "https://qiita.com/miruky/items/8ba48610f8c26b53ad14",
       "created_at": "2026-03-10T22:20:01+09:00",
-      "views": 1319,
+      "views": 1320,
       "likes": 0,
       "stocks": 4
     },
@@ -915,7 +915,7 @@
       "title": "【Amazon Lex #1】AWSの会話型AIサービス「Amazon Lex」とは？",
       "url": "https://qiita.com/miruky/items/0caa7543789126603792",
       "created_at": "2026-03-09T20:43:00+09:00",
-      "views": 2812,
+      "views": 2813,
       "likes": 0,
       "stocks": 3
     },
@@ -924,7 +924,7 @@
       "title": "【Amazon Bedrock #7】AgentCore応用編！Stateful Runtimeとメモリ機能で高度なエージェントを実現する",
       "url": "https://qiita.com/miruky/items/739be976519c97b17500",
       "created_at": "2026-03-09T09:54:05+09:00",
-      "views": 2813,
+      "views": 2819,
       "likes": 1,
       "stocks": 5
     },
@@ -933,7 +933,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4385,
+      "views": 4393,
       "likes": 1,
       "stocks": 6
     },
@@ -942,7 +942,7 @@
       "title": "【Amazon Bedrock #5】生成AIの安全性を担保するガードレール設計とは",
       "url": "https://qiita.com/miruky/items/a8e0d38e393f79e53d27",
       "created_at": "2026-03-08T11:46:22+09:00",
-      "views": 2217,
+      "views": 2228,
       "likes": 2,
       "stocks": 8
     },
@@ -951,7 +951,7 @@
       "title": "【Amazon Bedrock #4】Bedrock Agentsで業務を自動化するAIエージェントを作ってみる",
       "url": "https://qiita.com/miruky/items/ba487b748831b4f8ae62",
       "created_at": "2026-03-05T19:56:16+09:00",
-      "views": 2374,
+      "views": 2382,
       "likes": 0,
       "stocks": 3
     },
@@ -960,7 +960,7 @@
       "title": "【Amazon Bedrock #3】Knowledge Bases（RAG）で社内データを活用したAIチャットを構築してみる",
       "url": "https://qiita.com/miruky/items/bcb3b01b858959aba8e1",
       "created_at": "2026-03-04T22:44:48+09:00",
-      "views": 4285,
+      "views": 4295,
       "likes": 0,
       "stocks": 4
     },
@@ -969,7 +969,7 @@
       "title": "【Amazon Bedrock #2】Claudeをプレイグラウンドで試してみよう",
       "url": "https://qiita.com/miruky/items/eafdc2ea5b9738f9152a",
       "created_at": "2026-03-03T21:32:27+09:00",
-      "views": 3173,
+      "views": 3182,
       "likes": 0,
       "stocks": 4
     },
@@ -978,7 +978,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3569,
+      "views": 3572,
       "likes": 1,
       "stocks": 3
     },
