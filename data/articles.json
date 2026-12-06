@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:40:38.107Z",
+  "updated_at": "2026-12-06T20:00:59.583Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -375,7 +375,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4447,
+      "views": 4448,
       "likes": 8,
       "stocks": 12
     },
@@ -429,7 +429,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8633,
+      "views": 8634,
       "likes": 17,
       "stocks": 11
     },
@@ -510,7 +510,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 19850,
+      "views": 19851,
       "likes": 21,
       "stocks": 21
     },
@@ -906,7 +906,7 @@
       "title": "【Amazon Lex #2】Lexボットでインテント・スロット・発話を設計してみよう",
       "url": "https://qiita.com/miruky/items/8ba48610f8c26b53ad14",
       "created_at": "2026-03-10T22:20:01+09:00",
-      "views": 1320,
+      "views": 1321,
       "likes": 0,
       "stocks": 4
     },
@@ -915,7 +915,7 @@
       "title": "【Amazon Lex #1】AWSの会話型AIサービス「Amazon Lex」とは？",
       "url": "https://qiita.com/miruky/items/0caa7543789126603792",
       "created_at": "2026-03-09T20:43:00+09:00",
-      "views": 2813,
+      "views": 2814,
       "likes": 0,
       "stocks": 3
     },
@@ -933,7 +933,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4393,
+      "views": 4394,
       "likes": 1,
       "stocks": 6
     },
@@ -960,7 +960,7 @@
       "title": "【Amazon Bedrock #3】Knowledge Bases（RAG）で社内データを活用したAIチャットを構築してみる",
       "url": "https://qiita.com/miruky/items/bcb3b01b858959aba8e1",
       "created_at": "2026-03-04T22:44:48+09:00",
-      "views": 4295,
+      "views": 4296,
       "likes": 0,
       "stocks": 4
     },
@@ -969,7 +969,7 @@
       "title": "【Amazon Bedrock #2】Claudeをプレイグラウンドで試してみよう",
       "url": "https://qiita.com/miruky/items/eafdc2ea5b9738f9152a",
       "created_at": "2026-03-03T21:32:27+09:00",
-      "views": 3182,
+      "views": 3185,
       "likes": 0,
       "stocks": 4
     },
@@ -1014,7 +1014,7 @@
       "title": "【Amazon Connect #2】コンタクトフローを作成してみよう",
       "url": "https://qiita.com/miruky/items/df75f9a506c2feba34e0",
       "created_at": "2026-02-25T19:22:27+09:00",
-      "views": 2105,
+      "views": 2106,
       "likes": 2,
       "stocks": 5
     },
