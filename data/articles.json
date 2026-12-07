@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:40:36.255Z",
+  "updated_at": "2026-12-07T12:00:40.535Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -231,7 +231,7 @@
       "title": "【AWS】ぼくのかんがえた集計の障害と復旧に備えたサーバレス注文受付システム",
       "url": "https://qiita.com/miruky/items/8d4904e11be0be4a56f1",
       "created_at": "2026-10-07T23:47:32+09:00",
-      "views": 314,
+      "views": 315,
       "likes": 0,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 995,
+      "views": 996,
       "likes": 0,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "【Amazon S3】タグともメタデータとも違うS3 Annotationsを試してみる",
       "url": "https://qiita.com/miruky/items/3827190f928ed08c4b46",
       "created_at": "2026-08-01T17:40:00+09:00",
-      "views": 823,
+      "views": 824,
       "likes": 0,
       "stocks": 1
     },
@@ -402,7 +402,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135590,
+      "views": 135592,
       "likes": 499,
       "stocks": 401
     },
@@ -528,7 +528,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 19862,
+      "views": 19863,
       "likes": 21,
       "stocks": 21
     },
@@ -744,7 +744,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22249,
+      "views": 22251,
       "likes": 67,
       "stocks": 69
     },
@@ -771,7 +771,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45154,
+      "views": 45155,
       "likes": 108,
       "stocks": 94
     },
@@ -780,7 +780,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21554,
+      "views": 21555,
       "likes": 56,
       "stocks": 72
     },
@@ -807,7 +807,7 @@
       "title": "Claude Codeで自作プラグインを開発する方法をまとめた",
       "url": "https://qiita.com/miruky/items/753395f62397c5ca6cbd",
       "created_at": "2026-03-18T13:55:57+09:00",
-      "views": 3888,
+      "views": 3889,
       "likes": 10,
       "stocks": 11
     },
@@ -825,7 +825,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 79314,
+      "views": 79318,
       "likes": 90,
       "stocks": 97
     },
@@ -852,7 +852,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62817,
+      "views": 62818,
       "likes": 235,
       "stocks": 236
     },
@@ -897,7 +897,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35175,
+      "views": 35176,
       "likes": 12,
       "stocks": 14
     },
@@ -1068,7 +1068,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 10879,
+      "views": 10880,
       "likes": 9,
       "stocks": 11
     },
