@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:40:40.101Z",
+  "updated_at": "2026-12-07T22:00:52.543Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "自分の学習ノートをAIに調べさせたい。Amazon Bedrock Knowledge BasesとS3 Vectorsで作って、答えの出どころまで確かめてみた（Bedrockハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/6576d8026c09e5a54501",
       "created_at": "2026-11-23T21:44:47+09:00",
-      "views": 60,
+      "views": 62,
       "likes": 0,
       "stocks": 0
     },
@@ -240,7 +240,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 75338,
+      "views": 75339,
       "likes": 70,
       "stocks": 48
     },
@@ -870,7 +870,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 11957,
+      "views": 11958,
       "likes": 19,
       "stocks": 22
     },
@@ -897,7 +897,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35202,
+      "views": 35203,
       "likes": 12,
       "stocks": 14
     },
