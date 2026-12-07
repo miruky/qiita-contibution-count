@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:21:25.614Z",
+  "updated_at": "2026-12-07T20:40:25.963Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -357,7 +357,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51761,
+      "views": 51767,
       "likes": 61,
       "stocks": 78
     },
@@ -420,7 +420,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126143,
+      "views": 126144,
       "likes": 202,
       "stocks": 150
     },
@@ -744,7 +744,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22258,
+      "views": 22259,
       "likes": 67,
       "stocks": 69
     },
