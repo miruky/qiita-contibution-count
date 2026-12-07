@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:45:33.203Z",
+  "updated_at": "2026-12-07T20:00:39.334Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -357,7 +357,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51760,
+      "views": 51761,
       "likes": 61,
       "stocks": 78
     },
@@ -564,7 +564,7 @@
       "title": "【Amazon Lex #6】Amazon Connectを活用してLexの文字起こし精度を向上させてみる",
       "url": "https://qiita.com/miruky/items/634cc382e82ac00a65d8",
       "created_at": "2026-04-08T22:43:48+09:00",
-      "views": 2209,
+      "views": 2210,
       "likes": 2,
       "stocks": 2
     },
@@ -636,7 +636,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7140,
+      "views": 7141,
       "likes": 2,
       "stocks": 12
     },
@@ -879,7 +879,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181824,
+      "views": 181825,
       "likes": 555,
       "stocks": 566
     },
@@ -897,7 +897,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35199,
+      "views": 35200,
       "likes": 12,
       "stocks": 14
     },
@@ -1005,7 +1005,7 @@
       "title": "【Amazon Connect #5】2025年のAWS re:Inventで発表されたAWS最新のAIエージェント機能、「オーケストレーションタイプ」を使ってみる",
       "url": "https://qiita.com/miruky/items/1b1666032b961c34068c",
       "created_at": "2026-02-28T15:15:49+09:00",
-      "views": 2858,
+      "views": 2859,
       "likes": 2,
       "stocks": 5
     },
