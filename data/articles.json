@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:42:17.199Z",
+  "updated_at": "2026-12-07T13:00:43.744Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -231,7 +231,7 @@
       "title": "【AWS】ぼくのかんがえた集計の障害と復旧に備えたサーバレス注文受付システム",
       "url": "https://qiita.com/miruky/items/8d4904e11be0be4a56f1",
       "created_at": "2026-10-07T23:47:32+09:00",
-      "views": 315,
+      "views": 316,
       "likes": 0,
       "stocks": 0
     },
@@ -249,7 +249,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 8932,
+      "views": 8933,
       "likes": 6,
       "stocks": 7
     },
@@ -456,7 +456,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120103,
+      "views": 120105,
       "likes": 531,
       "stocks": 463
     },
@@ -465,7 +465,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 144779,
+      "views": 144780,
       "likes": 348,
       "stocks": 447
     },
@@ -483,7 +483,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123505,
+      "views": 123507,
       "likes": 259,
       "stocks": 282
     },
@@ -555,7 +555,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14453,
+      "views": 14455,
       "likes": 33,
       "stocks": 38
     },
@@ -618,7 +618,7 @@
       "title": "【コマンド集】LPIC-3 300 Mixed Environments 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/2a033c5632753719f8af",
       "created_at": "2026-04-04T00:05:51+09:00",
-      "views": 2638,
+      "views": 2639,
       "likes": 1,
       "stocks": 7
     },
@@ -744,7 +744,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22252,
+      "views": 22253,
       "likes": 67,
       "stocks": 69
     },
@@ -798,7 +798,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6194,
+      "views": 6195,
       "likes": 10,
       "stocks": 10
     },
@@ -825,7 +825,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 79324,
+      "views": 79327,
       "likes": 90,
       "stocks": 97
     },
@@ -897,7 +897,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35179,
+      "views": 35181,
       "likes": 12,
       "stocks": 14
     },
@@ -906,7 +906,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15316,
+      "views": 15317,
       "likes": 40,
       "stocks": 45
     },
