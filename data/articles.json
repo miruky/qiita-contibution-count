@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:23:29.271Z",
+  "updated_at": "2026-12-08T16:40:26.839Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -447,7 +447,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46607,
+      "views": 46608,
       "likes": 59,
       "stocks": 68
     },
@@ -474,7 +474,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120163,
+      "views": 120164,
       "likes": 533,
       "stocks": 463
     },
@@ -573,7 +573,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14489,
+      "views": 14490,
       "likes": 33,
       "stocks": 38
     },
@@ -618,7 +618,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30113,
+      "views": 30114,
       "likes": 59,
       "stocks": 55
     },
@@ -789,7 +789,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45348,
+      "views": 45350,
       "likes": 108,
       "stocks": 95
     },
@@ -915,7 +915,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35285,
+      "views": 35286,
       "likes": 12,
       "stocks": 14
     },
@@ -924,7 +924,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15334,
+      "views": 15335,
       "likes": 40,
       "stocks": 45
     },
@@ -987,7 +987,7 @@
       "title": "【Amazon Bedrock #4】Bedrock Agentsで業務を自動化するAIエージェントを作ってみる",
       "url": "https://qiita.com/miruky/items/ba487b748831b4f8ae62",
       "created_at": "2026-03-05T19:56:16+09:00",
-      "views": 2394,
+      "views": 2395,
       "likes": 0,
       "stocks": 3
     },
