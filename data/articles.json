@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:21:06.503Z",
+  "updated_at": "2026-12-08T19:40:24.319Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -123,7 +123,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 380,
+      "views": 381,
       "likes": 1,
       "stocks": 0
     },
@@ -258,7 +258,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 75399,
+      "views": 75400,
       "likes": 70,
       "stocks": 48
     },
@@ -438,7 +438,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126165,
+      "views": 126166,
       "likes": 202,
       "stocks": 150
     },
@@ -537,7 +537,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104844,
+      "views": 104845,
       "likes": 158,
       "stocks": 194
     },
@@ -591,7 +591,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 12894,
+      "views": 12895,
       "likes": 14,
       "stocks": 9
     },
@@ -969,7 +969,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4415,
+      "views": 4416,
       "likes": 1,
       "stocks": 6
     },
