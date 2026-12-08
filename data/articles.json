@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:00:50.030Z",
+  "updated_at": "2026-12-08T17:21:42.821Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -375,7 +375,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51779,
+      "views": 51780,
       "likes": 61,
       "stocks": 78
     },
@@ -474,7 +474,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120164,
+      "views": 120165,
       "likes": 533,
       "stocks": 463
     },
@@ -573,7 +573,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14491,
+      "views": 14492,
       "likes": 33,
       "stocks": 38
     },
@@ -654,7 +654,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7167,
+      "views": 7168,
       "likes": 2,
       "stocks": 12
     },
@@ -726,7 +726,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45509,
+      "views": 45511,
       "likes": 169,
       "stocks": 188
     },
@@ -771,7 +771,7 @@
       "title": "シンギュラリティとエンジニア 、我々はどう生きるべきかをネオサイバネティクスから考える",
       "url": "https://qiita.com/miruky/items/2023621da88f643d66e6",
       "created_at": "2026-03-23T00:03:11+09:00",
-      "views": 6032,
+      "views": 6033,
       "likes": 9,
       "stocks": 9
     },
@@ -789,7 +789,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45350,
+      "views": 45352,
       "likes": 108,
       "stocks": 95
     },
@@ -816,7 +816,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6212,
+      "views": 6213,
       "likes": 10,
       "stocks": 10
     },
@@ -915,7 +915,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35288,
+      "views": 35289,
       "likes": 12,
       "stocks": 14
     },
