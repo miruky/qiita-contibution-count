@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:40:40.012Z",
+  "updated_at": "2026-12-08T12:01:02.282Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -510,7 +510,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138376,
+      "views": 138379,
       "likes": 287,
       "stocks": 217
     },
@@ -537,7 +537,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104840,
+      "views": 104842,
       "likes": 158,
       "stocks": 194
     },
@@ -618,7 +618,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30108,
+      "views": 30109,
       "likes": 59,
       "stocks": 55
     },
@@ -636,7 +636,7 @@
       "title": "【コマンド集】LPIC-3 300 Mixed Environments 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/2a033c5632753719f8af",
       "created_at": "2026-04-04T00:05:51+09:00",
-      "views": 2646,
+      "views": 2647,
       "likes": 1,
       "stocks": 7
     },
@@ -780,7 +780,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14156,
+      "views": 14157,
       "likes": 13,
       "stocks": 17
     },
@@ -789,7 +789,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45329,
+      "views": 45335,
       "likes": 108,
       "stocks": 95
     },
@@ -897,7 +897,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181871,
+      "views": 181874,
       "likes": 555,
       "stocks": 566
     },
