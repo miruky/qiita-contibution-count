@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:22:05.876Z",
+  "updated_at": "2026-12-08T20:40:30.294Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -546,7 +546,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 19885,
+      "views": 19886,
       "likes": 21,
       "stocks": 21
     },
@@ -771,7 +771,7 @@
       "title": "シンギュラリティとエンジニア 、我々はどう生きるべきかをネオサイバネティクスから考える",
       "url": "https://qiita.com/miruky/items/2023621da88f643d66e6",
       "created_at": "2026-03-23T00:03:11+09:00",
-      "views": 6033,
+      "views": 6034,
       "likes": 9,
       "stocks": 9
     },
@@ -1113,7 +1113,7 @@
       "title": "【25卒AWS12冠】新卒1年目が6ヶ月でAWS12冠を達成した話",
       "url": "https://qiita.com/miruky/items/3e9c8ea48085c6e5f978",
       "created_at": "2026-02-22T11:47:45+09:00",
-      "views": 7820,
+      "views": 7821,
       "likes": 32,
       "stocks": 21
     }
