@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08T14:22:39.303Z",
+  "updated_at": "2026-12-08T14:40:32.175Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
       "title": "【Amazon Inspector】脆弱性が見つかったら勝手に直ってほしいので、EC2もLambdaもFargateも自動で直してみた",
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
-      "views": 276,
+      "views": 277,
       "likes": 0,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "自分の学習ノートをAIに調べさせたい。Amazon Bedrock Knowledge BasesとS3 Vectorsで作って、答えの出どころまで確かめてみた（Bedrockハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/6576d8026c09e5a54501",
       "created_at": "2026-11-23T21:44:47+09:00",
-      "views": 69,
+      "views": 70,
       "likes": 0,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "それっぽいけど根拠のない答えを、Amazon Bedrock Guardrailsのコンテキストグラウンディングチェックで止めてみた（Bedrockハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/f9e7dcc091f3f610b80d",
       "created_at": "2026-11-23T17:56:06+09:00",
-      "views": 57,
+      "views": 58,
       "likes": 0,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 76,
+      "views": 77,
       "likes": 0,
       "stocks": 0
     },
@@ -60,7 +60,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 159,
+      "views": 160,
       "likes": 0,
       "stocks": 0
     },
@@ -69,7 +69,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 160,
+      "views": 161,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 209,
+      "views": 210,
       "likes": 0,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "【Amazon Bedrock】プロンプトルーターで、問い合わせごとに答えるモデルを選ぶ仕組みを実装してみた",
       "url": "https://qiita.com/miruky/items/ad2d3afac7c0eba7a653",
       "created_at": "2026-11-23T11:05:55+09:00",
-      "views": 442,
+      "views": 443,
       "likes": 0,
       "stocks": 1
     },
@@ -123,7 +123,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 377,
+      "views": 378,
       "likes": 1,
       "stocks": 0
     },
@@ -132,7 +132,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 351,
+      "views": 352,
       "likes": 1,
       "stocks": 0
     },
@@ -141,7 +141,7 @@
       "title": "Amazon CloudWatch LogsでLambdaのエラー調査をやってみましょう（初心者向けAWSハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/89f38a3fcb9a3c7dda32",
       "created_at": "2026-11-04T00:23:19+09:00",
-      "views": 74,
+      "views": 76,
       "likes": 0,
       "stocks": 0
     },
@@ -159,7 +159,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 82,
+      "views": 83,
       "likes": 0,
       "stocks": 0
     },
@@ -168,7 +168,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 77,
+      "views": 78,
       "likes": 0,
       "stocks": 0
     },
@@ -186,7 +186,7 @@
       "title": "Amazon VPCで自分専用のネットワーク作りをやってみましょう（初心者向けAWSハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/95c46d7b0b99b28fde5d",
       "created_at": "2026-11-04T00:23:13+09:00",
-      "views": 110,
+      "views": 111,
       "likes": 0,
       "stocks": 0
     },
@@ -195,7 +195,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 131,
+      "views": 132,
       "likes": 1,
       "stocks": 0
     },
@@ -204,7 +204,7 @@
       "title": "Amazon S3でファイルの保存とダウンロードをやってみましょう（初心者向けAWSハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e6c54b274f62e12e86ed",
       "created_at": "2026-11-04T00:22:31+09:00",
-      "views": 164,
+      "views": 165,
       "likes": 0,
       "stocks": 0
     },
@@ -384,7 +384,7 @@
       "title": "【Ansible】有名だが意外と詳しく知らないIaCツール、Ansibleとは？ハンズオンもしてみよう",
       "url": "https://qiita.com/miruky/items/13e3ae235d9a97b99710",
       "created_at": "2026-07-10T20:28:23+09:00",
-      "views": 1601,
+      "views": 1602,
       "likes": 2,
       "stocks": 2
     },
@@ -447,7 +447,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46605,
+      "views": 46606,
       "likes": 59,
       "stocks": 68
     },
@@ -465,7 +465,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8661,
+      "views": 8662,
       "likes": 17,
       "stocks": 11
     },
@@ -474,7 +474,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120159,
+      "views": 120160,
       "likes": 533,
       "stocks": 463
     },
@@ -501,7 +501,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123555,
+      "views": 123556,
       "likes": 259,
       "stocks": 282
     },
@@ -546,7 +546,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 19882,
+      "views": 19883,
       "likes": 21,
       "stocks": 21
     },
@@ -1032,7 +1032,7 @@
       "title": "【Amazon Connect #4】Bedrock Converse API（Claude Sonnet 4.6使用）で通話をAIがリアルタイム分析するシステムを構築してみる",
       "url": "https://qiita.com/miruky/items/8d0a72a36d8d3cda7233",
       "created_at": "2026-02-27T19:50:38+09:00",
-      "views": 2058,
+      "views": 2059,
       "likes": 0,
       "stocks": 4
     },
