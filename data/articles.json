@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:00:47.406Z",
+  "updated_at": "2026-12-08T20:22:05.876Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -195,7 +195,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 134,
+      "views": 135,
       "likes": 1,
       "stocks": 0
     },
@@ -510,7 +510,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138387,
+      "views": 138388,
       "likes": 287,
       "stocks": 217
     },
@@ -699,7 +699,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6613,
+      "views": 6614,
       "likes": 23,
       "stocks": 16
     },
@@ -789,7 +789,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45354,
+      "views": 45356,
       "likes": 108,
       "stocks": 95
     },
@@ -915,7 +915,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35293,
+      "views": 35296,
       "likes": 12,
       "stocks": 14
     },
@@ -1014,7 +1014,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3590,
+      "views": 3591,
       "likes": 1,
       "stocks": 3
     },
