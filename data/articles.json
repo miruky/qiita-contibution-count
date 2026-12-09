@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:43:06.487Z",
+  "updated_at": "2026-12-09T17:00:52.291Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -501,7 +501,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120210,
+      "views": 120211,
       "likes": 533,
       "stocks": 463
     },
@@ -600,7 +600,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14531,
+      "views": 14532,
       "likes": 33,
       "stocks": 38
     },
@@ -681,7 +681,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7205,
+      "views": 7207,
       "likes": 2,
       "stocks": 12
     },
@@ -708,7 +708,7 @@
       "title": "【Amazon Lex #4】Amazon ConnectとLexを統合して音声ボットを構築してみる",
       "url": "https://qiita.com/miruky/items/1422e6dd8068a9ec6d82",
       "created_at": "2026-03-28T12:26:54+09:00",
-      "views": 1544,
+      "views": 1546,
       "likes": 0,
       "stocks": 4
     },
@@ -897,7 +897,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 62855,
+      "views": 62856,
       "likes": 235,
       "stocks": 236
     },
@@ -933,7 +933,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 34985,
+      "views": 34986,
       "likes": 59,
       "stocks": 55
     },
@@ -1068,7 +1068,7 @@
       "title": "【Amazon Connect #3】自然言語×Bedrockナレッジベース（RAG）を用いた本格的なAIコンタクトセンターを構築してみる",
       "url": "https://qiita.com/miruky/items/63bf639c3f1e1356bccb",
       "created_at": "2026-02-26T18:38:56+09:00",
-      "views": 2385,
+      "views": 2386,
       "likes": 0,
       "stocks": 3
     },
