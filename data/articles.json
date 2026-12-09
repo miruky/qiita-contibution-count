@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:42:14.713Z",
+  "updated_at": "2026-12-09T11:00:48.949Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "「LambdaとIAMはどう関係する？」に強くなる？Amazon Neptune AnalyticsのGraphRAGをナレッジベースに入れてみた（Bedrockハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/06c540463cfe32bd4647",
       "created_at": "2026-11-23T21:44:49+09:00",
-      "views": 54,
+      "views": 55,
       "likes": 0,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "欲しいノートが上位に来ないので、次世代のAmazon OpenSearch Serverlessでハイブリッド検索とリランクを足してみた（Bedrockハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/02a5696a06b11e4c0329",
       "created_at": "2026-11-23T21:44:48+09:00",
-      "views": 72,
+      "views": 73,
       "likes": 0,
       "stocks": 0
     },
@@ -51,7 +51,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 84,
+      "views": 85,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 167,
+      "views": 168,
       "likes": 0,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 218,
+      "views": 219,
       "likes": 0,
       "stocks": 0
     },
@@ -141,7 +141,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 193,
+      "views": 194,
       "likes": 0,
       "stocks": 1
     },
@@ -447,7 +447,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135638,
+      "views": 135639,
       "likes": 499,
       "stocks": 402
     },
@@ -474,7 +474,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46622,
+      "views": 46623,
       "likes": 59,
       "stocks": 68
     },
@@ -564,7 +564,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104860,
+      "views": 104861,
       "likes": 158,
       "stocks": 194
     },
@@ -645,7 +645,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30125,
+      "views": 30126,
       "likes": 59,
       "stocks": 55
     },
@@ -672,7 +672,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 4916,
+      "views": 4919,
       "likes": 2,
       "stocks": 8
     },
@@ -789,7 +789,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22295,
+      "views": 22296,
       "likes": 67,
       "stocks": 69
     },
@@ -807,7 +807,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14174,
+      "views": 14177,
       "likes": 13,
       "stocks": 17
     },
@@ -816,7 +816,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45490,
+      "views": 45491,
       "likes": 108,
       "stocks": 95
     },
@@ -843,7 +843,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6226,
+      "views": 6227,
       "likes": 10,
       "stocks": 10
     },
@@ -870,7 +870,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 79735,
+      "views": 79737,
       "likes": 90,
       "stocks": 97
     },
@@ -924,7 +924,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 181936,
+      "views": 181938,
       "likes": 554,
       "stocks": 566
     },
@@ -942,7 +942,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35371,
+      "views": 35373,
       "likes": 12,
       "stocks": 14
     },
@@ -978,7 +978,7 @@
       "title": "【Amazon Lex #1】AWSの会話型AIサービス「Amazon Lex」とは？",
       "url": "https://qiita.com/miruky/items/0caa7543789126603792",
       "created_at": "2026-03-09T20:43:00+09:00",
-      "views": 2827,
+      "views": 2828,
       "likes": 0,
       "stocks": 3
     },
@@ -996,7 +996,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4431,
+      "views": 4432,
       "likes": 1,
       "stocks": 6
     },
@@ -1041,7 +1041,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3594,
+      "views": 3595,
       "likes": 1,
       "stocks": 3
     },
@@ -1113,7 +1113,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 10914,
+      "views": 10916,
       "likes": 9,
       "stocks": 11
     },
@@ -1131,7 +1131,7 @@
       "title": "【AWS End User Messaging SMS #1】SMS送信の新たな選択肢、AWS End User Messaging SMSとは？",
       "url": "https://qiita.com/miruky/items/9c38108e61062301630c",
       "created_at": "2026-02-22T18:10:25+09:00",
-      "views": 4553,
+      "views": 4554,
       "likes": 2,
       "stocks": 4
     },
