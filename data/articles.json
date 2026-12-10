@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:00:54.936Z",
+  "updated_at": "2026-12-10T20:23:51.143Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -78,7 +78,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 167,
+      "views": 168,
       "likes": 0,
       "stocks": 0
     },
@@ -168,7 +168,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 90,
+      "views": 91,
       "likes": 0,
       "stocks": 0
     },
@@ -177,7 +177,7 @@
       "title": "Amazon DynamoDBで学習記録の保存と検索をやってみましょう（初心者向けAWSハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/edfdc7350071fa802df1",
       "created_at": "2026-11-04T00:23:20+09:00",
-      "views": 94,
+      "views": 95,
       "likes": 0,
       "stocks": 0
     },
@@ -492,7 +492,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46645,
+      "views": 46646,
       "likes": 59,
       "stocks": 68
     },
@@ -654,7 +654,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7630,
+      "views": 7631,
       "likes": 8,
       "stocks": 11
     },
@@ -699,7 +699,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7249,
+      "views": 7252,
       "likes": 2,
       "stocks": 12
     },
@@ -717,7 +717,7 @@
       "title": "【Amazon Lex #5】Lexの音声認識精度を高めるテクニックを試してみる",
       "url": "https://qiita.com/miruky/items/908a21cad0fbcc2362f4",
       "created_at": "2026-03-30T21:07:56+09:00",
-      "views": 1548,
+      "views": 1549,
       "likes": 1,
       "stocks": 3
     },
@@ -753,7 +753,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51780,
+      "views": 51781,
       "likes": 145,
       "stocks": 140
     },
@@ -789,7 +789,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 7962,
+      "views": 7963,
       "likes": 10,
       "stocks": 13
     },
