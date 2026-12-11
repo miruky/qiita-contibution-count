@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:42:47.814Z",
+  "updated_at": "2026-12-11T10:00:50.260Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -132,7 +132,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1846,
+      "views": 1847,
       "likes": 0,
       "stocks": 1
     },
@@ -150,7 +150,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 433,
+      "views": 434,
       "likes": 1,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "【Ansible】有名だが意外と詳しく知らないIaCツール、Ansibleとは？ハンズオンもしてみよう",
       "url": "https://qiita.com/miruky/items/13e3ae235d9a97b99710",
       "created_at": "2026-07-10T20:28:23+09:00",
-      "views": 1635,
+      "views": 1636,
       "likes": 2,
       "stocks": 2
     },
@@ -465,7 +465,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57802,
+      "views": 57803,
       "likes": 129,
       "stocks": 140
     },
@@ -879,7 +879,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6243,
+      "views": 6244,
       "likes": 10,
       "stocks": 10
     },
@@ -906,7 +906,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 80073,
+      "views": 80075,
       "likes": 90,
       "stocks": 97
     },
@@ -960,7 +960,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182069,
+      "views": 182070,
       "likes": 554,
       "stocks": 566
     },
@@ -978,7 +978,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35542,
+      "views": 35543,
       "likes": 12,
       "stocks": 14
     },
