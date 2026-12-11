@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:40:31.452Z",
+  "updated_at": "2026-12-11T20:00:57.825Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -132,7 +132,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1852,
+      "views": 1853,
       "likes": 0,
       "stocks": 1
     },
@@ -168,7 +168,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 432,
+      "views": 434,
       "likes": 1,
       "stocks": 0
     },
@@ -456,7 +456,7 @@
       "title": "【AWS CloudFormation】IaCの基礎から本番運用まで、AWS CloudFormationを0から学びましょう",
       "url": "https://qiita.com/miruky/items/2f97d20d801a45d0bc90",
       "created_at": "2026-07-06T10:04:36+09:00",
-      "views": 2417,
+      "views": 2418,
       "likes": 0,
       "stocks": 1
     },
@@ -582,7 +582,7 @@
       "title": "【Amazon Comprehend #2〜#5】組み込み分析からBedrock連携まで一気に整理してみる",
       "url": "https://qiita.com/miruky/items/366ade10cd860a1013ae",
       "created_at": "2026-04-14T00:01:22+09:00",
-      "views": 2242,
+      "views": 2243,
       "likes": 0,
       "stocks": 2
     },
