@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:43:26.830Z",
+  "updated_at": "2026-12-11T17:00:54.522Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -132,7 +132,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1850,
+      "views": 1851,
       "likes": 0,
       "stocks": 1
     },
@@ -150,7 +150,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 436,
+      "views": 438,
       "likes": 1,
       "stocks": 0
     },
@@ -177,7 +177,7 @@
       "title": "Amazon API Gatewayで学習記録を返すAPI作りをやってみましょう（初心者向けAWSハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/d9727cbb6b16e7f95868",
       "created_at": "2026-11-04T00:29:09+09:00",
-      "views": 74,
+      "views": 75,
       "likes": 0,
       "stocks": 0
     },
@@ -537,7 +537,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120311,
+      "views": 120312,
       "likes": 533,
       "stocks": 463
     },
@@ -645,7 +645,7 @@
       "title": "【Amazon Lex #6】Amazon Connectを活用してLexの文字起こし精度を向上させてみる",
       "url": "https://qiita.com/miruky/items/634cc382e82ac00a65d8",
       "created_at": "2026-04-08T22:43:48+09:00",
-      "views": 2225,
+      "views": 2226,
       "likes": 2,
       "stocks": 2
     },
@@ -744,7 +744,7 @@
       "title": "【Amazon Lex #4】Amazon ConnectとLexを統合して音声ボットを構築してみる",
       "url": "https://qiita.com/miruky/items/1422e6dd8068a9ec6d82",
       "created_at": "2026-03-28T12:26:54+09:00",
-      "views": 1556,
+      "views": 1557,
       "likes": 0,
       "stocks": 4
     },
@@ -1122,7 +1122,7 @@
       "title": "【Amazon Connect #1】AIコンタクトセンターを構築できるサービス、Amazon Connectとは？",
       "url": "https://qiita.com/miruky/items/73b021d6ad5c83124665",
       "created_at": "2026-02-24T21:50:13+09:00",
-      "views": 2670,
+      "views": 2671,
       "likes": 2,
       "stocks": 4
     },
