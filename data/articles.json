@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:00:54.944Z",
+  "updated_at": "2026-12-11T23:23:25.856Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -33,7 +33,7 @@
       "title": "「先月いちばん勉強したのは？」に表から答えさせる。Amazon Bedrock Knowledge BasesとRedshift Serverlessの構造化データの検索（Bedrockハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/a5aa3eae3fb520eb26c9",
       "created_at": "2026-11-23T21:44:50+09:00",
-      "views": 75,
+      "views": 76,
       "likes": 0,
       "stocks": 0
     },
@@ -168,7 +168,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 306,
+      "views": 307,
       "likes": 0,
       "stocks": 1
     },
@@ -339,7 +339,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 75635,
+      "views": 75636,
       "likes": 70,
       "stocks": 48
     },
@@ -483,7 +483,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57814,
+      "views": 57815,
       "likes": 129,
       "stocks": 140
     },
@@ -510,7 +510,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87163,
+      "views": 87166,
       "likes": 87,
       "stocks": 120
     },
@@ -816,7 +816,7 @@
       "title": "「Deploy to AWS」の一言でAIがAWSインフラ構築からデプロイまで完了する時代が来た",
       "url": "https://qiita.com/miruky/items/74af8cae780f50f1a7f8",
       "created_at": "2026-03-25T18:50:55+09:00",
-      "views": 5341,
+      "views": 5342,
       "likes": 12,
       "stocks": 11
     },
@@ -978,7 +978,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182091,
+      "views": 182094,
       "likes": 554,
       "stocks": 566
     },
@@ -996,7 +996,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35564,
+      "views": 35565,
       "likes": 12,
       "stocks": 14
     },
@@ -1086,7 +1086,7 @@
       "title": "【Amazon Bedrock #2】Claudeをプレイグラウンドで試してみよう",
       "url": "https://qiita.com/miruky/items/eafdc2ea5b9738f9152a",
       "created_at": "2026-03-03T21:32:27+09:00",
-      "views": 3216,
+      "views": 3217,
       "likes": 0,
       "stocks": 4
     },
@@ -1176,7 +1176,7 @@
       "title": "【AWS End User Messaging SMS #2】AWSマネジメントコンソール or Lambdaで手軽にSMS送信テストをする方法",
       "url": "https://qiita.com/miruky/items/307b2c740a38ebf970f0",
       "created_at": "2026-02-23T11:13:56+09:00",
-      "views": 1422,
+      "views": 1423,
       "likes": 0,
       "stocks": 4
     },
