@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:00:43.789Z",
+  "updated_at": "2026-12-12T22:22:55.391Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -16,6 +16,15 @@
       "url": "https://qiita.com/miruky/items/90656f3f2c660b4cc4be",
       "created_at": "2026-11-24T00:02:33+09:00",
       "views": 77,
+      "likes": 0,
+      "stocks": 0
+    },
+    {
+      "id": "4608b65d18f4bf777297",
+      "title": "Bedrock Agentsが新しく始められなくなっていたので、Strands Agentsで学習ノートを調べるエージェントを作ってみた（Bedrockハンズオン13日目）",
+      "url": "https://qiita.com/miruky/items/4608b65d18f4bf777297",
+      "created_at": "2026-11-23T21:44:52+09:00",
+      "views": 11,
       "likes": 0,
       "stocks": 0
     },
@@ -155,6 +164,24 @@
       "stocks": 1
     },
     {
+      "id": "a7c99a7c3cfd1e6af98f",
+      "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
+      "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
+      "created_at": "2026-11-08T23:51:06+09:00",
+      "views": 39,
+      "likes": 0,
+      "stocks": 0
+    },
+    {
+      "id": "e1be0f31dc298765f5b4",
+      "title": "「キャッシュを消してください」と言われて、私はブラウザの何を消していたのか",
+      "url": "https://qiita.com/miruky/items/e1be0f31dc298765f5b4",
+      "created_at": "2026-11-06T20:48:12+09:00",
+      "views": 32,
+      "likes": 0,
+      "stocks": 0
+    },
+    {
       "id": "6b81690a0b0e1dd3d8e9",
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
@@ -179,6 +206,15 @@
       "created_at": "2026-11-05T10:09:13+09:00",
       "views": 439,
       "likes": 1,
+      "stocks": 0
+    },
+    {
+      "id": "f9a20b184b7b92509baa",
+      "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
+      "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
+      "created_at": "2026-11-04T00:41:43+09:00",
+      "views": 20,
+      "likes": 0,
       "stocks": 0
     },
     {
@@ -582,7 +618,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123674,
+      "views": 123675,
       "likes": 259,
       "stocks": 282
     },
@@ -789,7 +825,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51827,
+      "views": 51829,
       "likes": 145,
       "stocks": 140
     },
@@ -942,7 +978,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2594,
+      "views": 2597,
       "likes": 9,
       "stocks": 9
     },
@@ -996,7 +1032,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35628,
+      "views": 35629,
       "likes": 12,
       "stocks": 14
     },
