@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:23:41.867Z",
+  "updated_at": "2026-12-12T20:40:25.227Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "手書きのノートもスライドのPDFもナレッジベースへ。Amazon Bedrock Data AutomationとClaudeのパーサーで文字起こしを比べてみた（Bedrockハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/90656f3f2c660b4cc4be",
       "created_at": "2026-11-24T00:02:33+09:00",
-      "views": 76,
+      "views": 77,
       "likes": 0,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "「LambdaとIAMはどう関係する？」に強くなる？Amazon Neptune AnalyticsのGraphRAGをナレッジベースに入れてみた（Bedrockハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/06c540463cfe32bd4647",
       "created_at": "2026-11-23T21:44:49+09:00",
-      "views": 88,
+      "views": 89,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 106,
+      "views": 107,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "【Amazon Bedrock】プロンプトルーターで、問い合わせごとに答えるモデルを選ぶ仕組みを実装してみた",
       "url": "https://qiita.com/miruky/items/ad2d3afac7c0eba7a653",
       "created_at": "2026-11-23T11:05:55+09:00",
-      "views": 460,
+      "views": 462,
       "likes": 0,
       "stocks": 1
     },
@@ -177,7 +177,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 436,
+      "views": 438,
       "likes": 1,
       "stocks": 0
     },
@@ -321,7 +321,7 @@
       "title": "【徹底解説】API設計入門！仕組みやOpenAPI、リクエストとレスポンスまで確かめつつ学びましょう",
       "url": "https://qiita.com/miruky/items/6811f43accb10f41c97c",
       "created_at": "2026-10-12T17:35:37+09:00",
-      "views": 532,
+      "views": 533,
       "likes": 0,
       "stocks": 2
     },
@@ -339,7 +339,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 75669,
+      "views": 75670,
       "likes": 70,
       "stocks": 48
     },
@@ -492,7 +492,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4557,
+      "views": 4558,
       "likes": 8,
       "stocks": 12
     },
@@ -699,7 +699,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30204,
+      "views": 30205,
       "likes": 59,
       "stocks": 55
     },
@@ -807,7 +807,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45654,
+      "views": 45655,
       "likes": 169,
       "stocks": 188
     },
@@ -915,7 +915,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8447,
+      "views": 8448,
       "likes": 20,
       "stocks": 23
     },
@@ -978,7 +978,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182165,
+      "views": 182166,
       "likes": 555,
       "stocks": 566
     },
