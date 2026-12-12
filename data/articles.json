@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:27:33.973Z",
+  "updated_at": "2026-12-12T01:45:56.708Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -24,7 +24,7 @@
       "title": "ベクトルストアのことは考えたくない。Amazon Bedrock Managed Knowledge Baseに丸ごと任せたらどこまで楽になる？（Bedrockハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/10aff7fc20a1414a8d9a",
       "created_at": "2026-11-23T21:44:51+09:00",
-      "views": 21,
+      "views": 23,
       "likes": 0,
       "stocks": 0
     },
@@ -132,7 +132,7 @@
       "title": "【これ1本でわかる】AIが動くハーネスの整え方と育て方を、実物のリポジトリでまとめてみた",
       "url": "https://qiita.com/miruky/items/0e16e9ddc811e13d6b04",
       "created_at": "2026-11-16T01:13:39+09:00",
-      "views": 778,
+      "views": 779,
       "likes": 2,
       "stocks": 0
     },
@@ -186,7 +186,7 @@
       "title": "Amazon SNSとAWS Lambdaで処理結果のメール通知をやってみましょう（初心者向けAWSハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/13d32d6a4ce4a79104fe",
       "created_at": "2026-11-04T00:41:41+09:00",
-      "views": 26,
+      "views": 28,
       "likes": 0,
       "stocks": 0
     },
@@ -555,7 +555,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120319,
+      "views": 120320,
       "likes": 533,
       "stocks": 463
     },
@@ -564,7 +564,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 144973,
+      "views": 144976,
       "likes": 349,
       "stocks": 448
     },
@@ -582,7 +582,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123650,
+      "views": 123651,
       "likes": 259,
       "stocks": 282
     },
@@ -843,7 +843,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22341,
+      "views": 22343,
       "likes": 67,
       "stocks": 69
     },
@@ -870,7 +870,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45844,
+      "views": 45847,
       "likes": 108,
       "stocks": 95
     },
@@ -978,7 +978,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182104,
+      "views": 182106,
       "likes": 554,
       "stocks": 566
     },
@@ -996,7 +996,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35567,
+      "views": 35569,
       "likes": 12,
       "stocks": 14
     },
