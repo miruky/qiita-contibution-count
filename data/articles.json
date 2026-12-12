@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:40:25.227Z",
+  "updated_at": "2026-12-12T21:00:42.581Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -438,7 +438,7 @@
       "title": "【Amazon S3】タグともメタデータとも違うS3 Annotationsを試してみる",
       "url": "https://qiita.com/miruky/items/3827190f928ed08c4b46",
       "created_at": "2026-08-01T17:40:00+09:00",
-      "views": 832,
+      "views": 834,
       "likes": 0,
       "stocks": 1
     },
@@ -483,7 +483,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57838,
+      "views": 57839,
       "likes": 129,
       "stocks": 140
     },
@@ -519,7 +519,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126236,
+      "views": 126238,
       "likes": 202,
       "stocks": 150
     },
@@ -618,7 +618,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104915,
+      "views": 104916,
       "likes": 157,
       "stocks": 193
     },
@@ -681,7 +681,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4809,
+      "views": 4810,
       "likes": 11,
       "stocks": 9
     },
@@ -717,7 +717,7 @@
       "title": "【コマンド集】LPIC-3 300 Mixed Environments 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/2a033c5632753719f8af",
       "created_at": "2026-04-04T00:05:51+09:00",
-      "views": 2657,
+      "views": 2658,
       "likes": 1,
       "stocks": 7
     },
@@ -978,7 +978,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182166,
+      "views": 182167,
       "likes": 555,
       "stocks": 566
     },
@@ -1050,7 +1050,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4469,
+      "views": 4470,
       "likes": 1,
       "stocks": 6
     },
