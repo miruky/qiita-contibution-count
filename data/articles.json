@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:00:41.750Z",
+  "updated_at": "2026-12-13T16:24:41.703Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -96,7 +96,7 @@
       "title": "指示文をコードに埋め込まずに済む？Amazon BedrockのPrompt Managementとプロンプトキャッシュ（Bedrockハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/7c9f42e130bc1cd30138",
       "created_at": "2026-11-23T17:56:04+09:00",
-      "views": 108,
+      "views": 109,
       "likes": 0,
       "stocks": 0
     },
@@ -285,7 +285,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 105,
+      "views": 106,
       "likes": 0,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57848,
+      "views": 57849,
       "likes": 129,
       "stocks": 140
     },
@@ -735,7 +735,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30229,
+      "views": 30230,
       "likes": 59,
       "stocks": 55
     },
@@ -825,7 +825,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51841,
+      "views": 51842,
       "likes": 145,
       "stocks": 140
     },
@@ -960,7 +960,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 80367,
+      "views": 80369,
       "likes": 91,
       "stocks": 98
     },
@@ -1014,7 +1014,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182209,
+      "views": 182210,
       "likes": 555,
       "stocks": 566
     },
@@ -1032,7 +1032,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35702,
+      "views": 35703,
       "likes": 12,
       "stocks": 14
     },
