@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:30:43.435Z",
+  "updated_at": "2026-12-13T02:44:36.216Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -24,7 +24,7 @@
       "title": "Bedrock Agentsが新しく始められなくなっていたので、Strands Agentsで学習ノートを調べるエージェントを作ってみた（Bedrockハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/4608b65d18f4bf777297",
       "created_at": "2026-11-23T21:44:52+09:00",
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "stocks": 0
     },
@@ -168,7 +168,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 60,
+      "views": 61,
       "likes": 0,
       "stocks": 0
     },
@@ -213,7 +213,7 @@
       "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
       "created_at": "2026-11-04T00:41:43+09:00",
-      "views": 26,
+      "views": 28,
       "likes": 0,
       "stocks": 0
     },
@@ -456,7 +456,7 @@
       "title": "【CloudWatch Logs】ログへ混ざった個人情報を自動でマスクしてみましょうか",
       "url": "https://qiita.com/miruky/items/74323221d4cdba7e7f63",
       "created_at": "2026-08-11T16:23:18+09:00",
-      "views": 1208,
+      "views": 1209,
       "likes": 1,
       "stocks": 1
     },
@@ -699,7 +699,7 @@
       "title": "【Amazon Lex #6】Amazon Connectを活用してLexの文字起こし精度を向上させてみる",
       "url": "https://qiita.com/miruky/items/634cc382e82ac00a65d8",
       "created_at": "2026-04-08T22:43:48+09:00",
-      "views": 2228,
+      "views": 2229,
       "likes": 2,
       "stocks": 2
     },
@@ -735,7 +735,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30208,
+      "views": 30209,
       "likes": 59,
       "stocks": 55
     },
@@ -771,7 +771,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7303,
+      "views": 7304,
       "likes": 2,
       "stocks": 12
     },
@@ -906,7 +906,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 45925,
+      "views": 45929,
       "likes": 108,
       "stocks": 96
     },
@@ -1032,7 +1032,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35639,
+      "views": 35640,
       "likes": 12,
       "stocks": 14
     },
@@ -1050,7 +1050,7 @@
       "title": "【Amazon Lex #3】Lambda連携で動的な応答を返せるようにしてみよう",
       "url": "https://qiita.com/miruky/items/fcf460a267ed40c173a4",
       "created_at": "2026-03-11T21:52:31+09:00",
-      "views": 1264,
+      "views": 1265,
       "likes": 0,
       "stocks": 3
     },
