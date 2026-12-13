@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:42:42.920Z",
+  "updated_at": "2026-12-13T19:00:37.856Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -195,7 +195,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 320,
+      "views": 321,
       "likes": 0,
       "stocks": 1
     },
@@ -492,7 +492,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51879,
+      "views": 51880,
       "likes": 61,
       "stocks": 78
     },
@@ -654,7 +654,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 104922,
+      "views": 104923,
       "likes": 157,
       "stocks": 193
     },
@@ -1014,7 +1014,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182213,
+      "views": 182214,
       "likes": 555,
       "stocks": 566
     },
