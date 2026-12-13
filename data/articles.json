@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:40:38.503Z",
+  "updated_at": "2026-12-13T20:00:43.707Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -168,7 +168,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 79,
+      "views": 80,
       "likes": 0,
       "stocks": 0
     },
@@ -213,7 +213,7 @@
       "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
       "created_at": "2026-11-04T00:41:43+09:00",
-      "views": 52,
+      "views": 53,
       "likes": 0,
       "stocks": 0
     },
@@ -591,7 +591,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120364,
+      "views": 120366,
       "likes": 533,
       "stocks": 463
     },
@@ -627,7 +627,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138493,
+      "views": 138494,
       "likes": 287,
       "stocks": 217
     },
@@ -726,7 +726,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7672,
+      "views": 7673,
       "likes": 8,
       "stocks": 11
     },
@@ -1023,7 +1023,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35031,
+      "views": 35032,
       "likes": 59,
       "stocks": 55
     },
