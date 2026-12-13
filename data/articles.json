@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:42:36.623Z",
+  "updated_at": "2026-12-13T09:00:58.949Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -24,7 +24,7 @@
       "title": "Bedrock Agentsが新しく始められなくなっていたので、Strands Agentsで学習ノートを調べるエージェントを作ってみた（Bedrockハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/4608b65d18f4bf777297",
       "created_at": "2026-11-23T21:44:52+09:00",
-      "views": 42,
+      "views": 43,
       "likes": 0,
       "stocks": 0
     },
@@ -213,7 +213,7 @@
       "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
       "created_at": "2026-11-04T00:41:43+09:00",
-      "views": 37,
+      "views": 39,
       "likes": 0,
       "stocks": 0
     },
@@ -222,7 +222,7 @@
       "title": "Amazon SNSとAWS Lambdaで処理結果のメール通知をやってみましょう（初心者向けAWSハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/13d32d6a4ce4a79104fe",
       "created_at": "2026-11-04T00:41:41+09:00",
-      "views": 53,
+      "views": 54,
       "likes": 0,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57842,
+      "views": 57843,
       "likes": 129,
       "stocks": 140
     },
@@ -609,7 +609,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98232,
+      "views": 98233,
       "likes": 216,
       "stocks": 236
     },
@@ -618,7 +618,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123686,
+      "views": 123687,
       "likes": 259,
       "stocks": 282
     },
@@ -915,7 +915,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21691,
+      "views": 21693,
       "likes": 56,
       "stocks": 72
     },
@@ -960,7 +960,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 80314,
+      "views": 80315,
       "likes": 91,
       "stocks": 98
     },
@@ -1023,7 +1023,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35024,
+      "views": 35025,
       "likes": 59,
       "stocks": 55
     },
@@ -1032,7 +1032,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35673,
+      "views": 35676,
       "likes": 12,
       "stocks": 14
     },
@@ -1041,7 +1041,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15390,
+      "views": 15391,
       "likes": 40,
       "stocks": 45
     },
@@ -1203,7 +1203,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 10968,
+      "views": 10969,
       "likes": 9,
       "stocks": 11
     },
