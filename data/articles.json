@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:00:43.707Z",
+  "updated_at": "2026-12-13T20:24:01.649Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -87,7 +87,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 114,
+      "views": 115,
       "likes": 0,
       "stocks": 0
     },
@@ -177,7 +177,7 @@
       "title": "「キャッシュを消してください」と言われて、私はブラウザの何を消していたのか",
       "url": "https://qiita.com/miruky/items/e1be0f31dc298765f5b4",
       "created_at": "2026-11-06T20:48:12+09:00",
-      "views": 69,
+      "views": 71,
       "likes": 1,
       "stocks": 0
     },
@@ -222,7 +222,7 @@
       "title": "Amazon SNSとAWS Lambdaで処理結果のメール通知をやってみましょう（初心者向けAWSハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/13d32d6a4ce4a79104fe",
       "created_at": "2026-11-04T00:41:41+09:00",
-      "views": 56,
+      "views": 57,
       "likes": 0,
       "stocks": 0
     },
@@ -555,7 +555,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126245,
+      "views": 126246,
       "likes": 202,
       "stocks": 150
     },
@@ -564,7 +564,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46693,
+      "views": 46694,
       "likes": 59,
       "stocks": 68
     },
@@ -1032,7 +1032,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35711,
+      "views": 35712,
       "likes": 12,
       "stocks": 14
     },
