@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:27:34.382Z",
+  "updated_at": "2026-12-13T04:43:41.737Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -42,7 +42,7 @@
       "title": "「先月いちばん勉強したのは？」に表から答えさせる。Amazon Bedrock Knowledge BasesとRedshift Serverlessの構造化データの検索（Bedrockハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/a5aa3eae3fb520eb26c9",
       "created_at": "2026-11-23T21:44:50+09:00",
-      "views": 80,
+      "views": 81,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 247,
+      "views": 248,
       "likes": 0,
       "stocks": 0
     },
@@ -150,7 +150,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 1886,
+      "views": 1889,
       "likes": 0,
       "stocks": 1
     },
@@ -393,7 +393,7 @@
       "title": "Pythonの環境構築に出てくるpipとかvenvとか、最初は名前と役割が一致しない名脇役をまとめてみた",
       "url": "https://qiita.com/miruky/items/c4a7ffd2ecfa93b16dfe",
       "created_at": "2026-09-19T18:58:18+09:00",
-      "views": 557,
+      "views": 558,
       "likes": 0,
       "stocks": 4
     },
@@ -537,7 +537,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135711,
+      "views": 135712,
       "likes": 499,
       "stocks": 402
     },
@@ -546,7 +546,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87198,
+      "views": 87199,
       "likes": 87,
       "stocks": 120
     },
@@ -600,7 +600,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145008,
+      "views": 145009,
       "likes": 349,
       "stocks": 448
     },
@@ -627,7 +627,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138478,
+      "views": 138479,
       "likes": 287,
       "stocks": 217
     },
@@ -663,7 +663,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 19924,
+      "views": 19925,
       "likes": 21,
       "stocks": 21
     },
@@ -1014,7 +1014,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182177,
+      "views": 182178,
       "likes": 555,
       "stocks": 566
     },
@@ -1023,7 +1023,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35022,
+      "views": 35023,
       "likes": 59,
       "stocks": 55
     },
