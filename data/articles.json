@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:40:35.869Z",
+  "updated_at": "2026-12-14T22:00:50.453Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -375,7 +375,7 @@
       "title": "AWS Lambda Durable Functionsで、15分の壁を超えてCloudWatch LogsのS3エクスポート完了を待ちぼうけ",
       "url": "https://qiita.com/miruky/items/633d3a1bbef54372c78a",
       "created_at": "2026-10-24T15:19:17+09:00",
-      "views": 404,
+      "views": 405,
       "likes": 0,
       "stocks": 0
     },
@@ -645,7 +645,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123740,
+      "views": 123742,
       "likes": 259,
       "stocks": 282
     },
@@ -843,7 +843,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6637,
+      "views": 6638,
       "likes": 23,
       "stocks": 16
     },
@@ -906,7 +906,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22387,
+      "views": 22388,
       "likes": 67,
       "stocks": 69
     },
@@ -933,7 +933,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46126,
+      "views": 46128,
       "likes": 108,
       "stocks": 96
     },
@@ -960,7 +960,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6266,
+      "views": 6267,
       "likes": 10,
       "stocks": 10
     },
