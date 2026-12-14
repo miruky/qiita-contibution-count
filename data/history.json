@@ -4,7 +4,7 @@
     "id": "miruky",
     "name": "miruky",
     "profile_image_url": "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3637204/profile-images/1793362482",
-    "followers_count": 1500
+    "followers_count": 1501
   },
   "daily": [
     {
@@ -2250,12 +2250,12 @@
     },
     {
       "date": "2026-12-14",
-      "contribution": 7651,
-      "likes": 4964,
+      "contribution": 7652,
+      "likes": 4965,
       "stocks": 5038,
-      "views": 2298375,
+      "views": 2298407,
       "articles": 168,
-      "followers": 1500
+      "followers": 1501
     }
   ]
 }
