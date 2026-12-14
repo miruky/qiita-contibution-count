@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:23:46.743Z",
+  "updated_at": "2026-12-14T17:41:20.263Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -24,7 +24,7 @@
       "title": "出題する係と採点する係。Strands Agentsで2人のエージェントに仕事を任せてみた（Bedrockハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/c4b299129ae281d1d76f",
       "created_at": "2026-11-23T21:44:53+09:00",
-      "views": 74,
+      "views": 75,
       "likes": 0,
       "stocks": 0
     },
@@ -186,7 +186,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 139,
+      "views": 140,
       "likes": 1,
       "stocks": 0
     },
@@ -204,7 +204,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 473,
+      "views": 475,
       "likes": 1,
       "stocks": 0
     },
@@ -231,7 +231,7 @@
       "title": "Amazon S3とAWS LambdaでCSVの自動集計をやってみましょう（初心者向けAWSハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/5968632e8a567090c148",
       "created_at": "2026-11-04T00:41:46+09:00",
-      "views": 77,
+      "views": 78,
       "likes": 0,
       "stocks": 0
     },
@@ -375,7 +375,7 @@
       "title": "AWS Lambda Durable Functionsで、15分の壁を超えてCloudWatch LogsのS3エクスポート完了を待ちぼうけ",
       "url": "https://qiita.com/miruky/items/633d3a1bbef54372c78a",
       "created_at": "2026-10-24T15:19:17+09:00",
-      "views": 402,
+      "views": 403,
       "likes": 0,
       "stocks": 0
     },
@@ -618,7 +618,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120430,
+      "views": 120431,
       "likes": 533,
       "stocks": 463
     },
@@ -690,7 +690,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 19950,
+      "views": 19951,
       "likes": 21,
       "stocks": 21
     },
@@ -753,7 +753,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7681,
+      "views": 7682,
       "likes": 8,
       "stocks": 11
     },
@@ -1230,7 +1230,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 10981,
+      "views": 10982,
       "likes": 9,
       "stocks": 11
     },
