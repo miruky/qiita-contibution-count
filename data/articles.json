@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:27:36.933Z",
+  "updated_at": "2026-12-15T16:44:06.631Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "ノートの要約から出題までを1本の流れに。Amazon Bedrock Flowsのコンソールで組んでみた（Bedrockハンズオン15日目）",
       "url": "https://qiita.com/miruky/items/0e239c2e1663c6990027",
       "created_at": "2026-11-24T00:40:43+09:00",
-      "views": 78,
+      "views": 81,
       "likes": 0,
       "stocks": 0
     },
@@ -240,7 +240,7 @@
       "title": "Amazon SQSとAWS Lambdaでメッセージの非同期処理をやってみましょう（初心者向けAWSハンズオン15日目）",
       "url": "https://qiita.com/miruky/items/312bae26bb18ed874235",
       "created_at": "2026-11-04T00:52:44+09:00",
-      "views": 92,
+      "views": 95,
       "likes": 0,
       "stocks": 0
     },
@@ -582,7 +582,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135771,
+      "views": 135772,
       "likes": 499,
       "stocks": 402
     },
@@ -645,7 +645,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145116,
+      "views": 145117,
       "likes": 349,
       "stocks": 448
     },
@@ -672,7 +672,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138547,
+      "views": 138549,
       "likes": 287,
       "stocks": 217
     },
@@ -780,7 +780,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30288,
+      "views": 30289,
       "likes": 59,
       "stocks": 55
     },
@@ -951,7 +951,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46272,
+      "views": 46274,
       "likes": 108,
       "stocks": 96
     },
@@ -1077,7 +1077,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 35936,
+      "views": 35938,
       "likes": 12,
       "stocks": 14
     },
@@ -1239,7 +1239,7 @@
       "title": "【AWS End User Messaging SMS #3】実務に沿ったアーキテクチャを作成し、実践してみる",
       "url": "https://qiita.com/miruky/items/4703927c6d699d741715",
       "created_at": "2026-02-23T19:42:58+09:00",
-      "views": 4306,
+      "views": 4307,
       "likes": 3,
       "stocks": 5
     },
