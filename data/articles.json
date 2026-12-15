@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:41:48.984Z",
+  "updated_at": "2026-12-15T21:01:00.835Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -303,7 +303,7 @@
       "title": "Amazon CloudWatch LogsでLambdaのエラー調査をやってみましょう（初心者向けAWSハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/89f38a3fcb9a3c7dda32",
       "created_at": "2026-11-04T00:23:19+09:00",
-      "views": 125,
+      "views": 126,
       "likes": 0,
       "stocks": 0
     },
@@ -537,7 +537,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51912,
+      "views": 51913,
       "likes": 61,
       "stocks": 78
     },
@@ -672,7 +672,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138554,
+      "views": 138555,
       "likes": 287,
       "stocks": 217
     },
@@ -888,7 +888,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45730,
+      "views": 45731,
       "likes": 169,
       "stocks": 188
     },
