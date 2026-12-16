@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:21:24.327Z",
+  "updated_at": "2026-12-16T20:40:33.323Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "設定を書くだけでエージェントが動く？Amazon Bedrock AgentCore harnessで学習コーチを作ってみた（Bedrockハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/64e9753a718d962d07c4",
       "created_at": "2026-11-24T00:49:08+09:00",
-      "views": 62,
+      "views": 63,
       "likes": 0,
       "stocks": 0
     },
@@ -213,7 +213,7 @@
       "title": "「キャッシュを消してください」と言われて、私はブラウザの何を消していたのか",
       "url": "https://qiita.com/miruky/items/e1be0f31dc298765f5b4",
       "created_at": "2026-11-06T20:48:12+09:00",
-      "views": 141,
+      "views": 142,
       "likes": 1,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "Amazon SQSとAWS Lambdaでメッセージの非同期処理をやってみましょう（初心者向けAWSハンズオン15日目）",
       "url": "https://qiita.com/miruky/items/312bae26bb18ed874235",
       "created_at": "2026-11-04T00:52:44+09:00",
-      "views": 108,
+      "views": 109,
       "likes": 0,
       "stocks": 0
     },
@@ -699,7 +699,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138591,
+      "views": 138592,
       "likes": 286,
       "stocks": 217
     },
@@ -807,7 +807,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30331,
+      "views": 30334,
       "likes": 59,
       "stocks": 55
     },
@@ -834,7 +834,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5024,
+      "views": 5026,
       "likes": 2,
       "stocks": 8
     },
@@ -897,7 +897,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51956,
+      "views": 51957,
       "likes": 144,
       "stocks": 140
     },
@@ -942,7 +942,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 4966,
+      "views": 4967,
       "likes": 22,
       "stocks": 15
     },
@@ -1032,7 +1032,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 80888,
+      "views": 80889,
       "likes": 92,
       "stocks": 99
     },
@@ -1086,7 +1086,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182415,
+      "views": 182416,
       "likes": 555,
       "stocks": 566
     },
@@ -1248,7 +1248,7 @@
       "title": "【Amazon Connect #1】AIコンタクトセンターを構築できるサービス、Amazon Connectとは？",
       "url": "https://qiita.com/miruky/items/73b021d6ad5c83124665",
       "created_at": "2026-02-24T21:50:13+09:00",
-      "views": 2702,
+      "views": 2703,
       "likes": 2,
       "stocks": 4
     },
