@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:00:49.630Z",
+  "updated_at": "2026-12-16T18:21:42.558Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -600,7 +600,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4604,
+      "views": 4606,
       "likes": 8,
       "stocks": 12
     },
@@ -627,7 +627,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126311,
+      "views": 126313,
       "likes": 202,
       "stocks": 150
     },
@@ -699,7 +699,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138587,
+      "views": 138588,
       "likes": 286,
       "stocks": 217
     },
@@ -897,7 +897,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51952,
+      "views": 51953,
       "likes": 144,
       "stocks": 140
     },
@@ -978,7 +978,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46443,
+      "views": 46444,
       "likes": 108,
       "stocks": 96
     },
@@ -1104,7 +1104,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36073,
+      "views": 36074,
       "likes": 12,
       "stocks": 14
     },
@@ -1176,7 +1176,7 @@
       "title": "【Amazon Bedrock #4】Bedrock Agentsで業務を自動化するAIエージェントを作ってみる",
       "url": "https://qiita.com/miruky/items/ba487b748831b4f8ae62",
       "created_at": "2026-03-05T19:56:16+09:00",
-      "views": 2425,
+      "views": 2426,
       "likes": 0,
       "stocks": 3
     },
