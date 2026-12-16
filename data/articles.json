@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:40:27.835Z",
+  "updated_at": "2026-12-16T17:00:46.546Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -240,7 +240,7 @@
       "title": "noreplyでノーモアクライ。返信もワンクリック解除も受け取れる通知メールをblastengineで作る",
       "url": "https://qiita.com/miruky/items/ac3fc2989ed65ee07989",
       "created_at": "2026-11-05T10:09:15+09:00",
-      "views": 71,
+      "views": 72,
       "likes": 0,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 75880,
+      "views": 75881,
       "likes": 70,
       "stocks": 48
     },
@@ -591,7 +591,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57908,
+      "views": 57909,
       "likes": 128,
       "stocks": 139
     },
@@ -600,7 +600,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4603,
+      "views": 4604,
       "likes": 8,
       "stocks": 12
     },
@@ -762,7 +762,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14696,
+      "views": 14697,
       "likes": 33,
       "stocks": 38
     },
@@ -1158,7 +1158,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4505,
+      "views": 4506,
       "likes": 1,
       "stocks": 6
     },
