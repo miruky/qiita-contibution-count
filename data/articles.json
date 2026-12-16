@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:40:22.250Z",
+  "updated_at": "2026-12-16T20:00:44.282Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -564,7 +564,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51928,
+      "views": 51929,
       "likes": 61,
       "stocks": 78
     },
@@ -609,7 +609,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135793,
+      "views": 135797,
       "likes": 498,
       "stocks": 402
     },
@@ -843,7 +843,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7400,
+      "views": 7401,
       "likes": 2,
       "stocks": 12
     },
@@ -1023,7 +1023,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8526,
+      "views": 8527,
       "likes": 20,
       "stocks": 23
     },
