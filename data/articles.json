@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T11:40:35.604Z",
+  "updated_at": "2026-12-16T12:00:51.347Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
       "title": "【Amazon Inspector】脆弱性が見つかったら勝手に直ってほしいので、EC2もLambdaもFargateも自動で直してみた",
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
-      "views": 345,
+      "views": 346,
       "likes": 0,
       "stocks": 0
     },
@@ -159,7 +159,7 @@
       "title": "【Amazon Bedrock】プロンプトルーターで、問い合わせごとに答えるモデルを選ぶ仕組みを実装してみた",
       "url": "https://qiita.com/miruky/items/ad2d3afac7c0eba7a653",
       "created_at": "2026-11-23T11:05:55+09:00",
-      "views": 473,
+      "views": 474,
       "likes": 0,
       "stocks": 1
     },
@@ -249,7 +249,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 483,
+      "views": 484,
       "likes": 1,
       "stocks": 0
     },
@@ -564,7 +564,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 51927,
+      "views": 51928,
       "likes": 61,
       "stocks": 78
     },
@@ -672,7 +672,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145160,
+      "views": 145162,
       "likes": 349,
       "stocks": 448
     },
@@ -699,7 +699,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138584,
+      "views": 138585,
       "likes": 286,
       "stocks": 217
     },
@@ -771,7 +771,7 @@
       "title": "【Amazon Lex #6】Amazon Connectを活用してLexの文字起こし精度を向上させてみる",
       "url": "https://qiita.com/miruky/items/634cc382e82ac00a65d8",
       "created_at": "2026-04-08T22:43:48+09:00",
-      "views": 2253,
+      "views": 2254,
       "likes": 2,
       "stocks": 2
     },
@@ -843,7 +843,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7394,
+      "views": 7395,
       "likes": 2,
       "stocks": 12
     },
@@ -861,7 +861,7 @@
       "title": "【Amazon Lex #5】Lexの音声認識精度を高めるテクニックを試してみる",
       "url": "https://qiita.com/miruky/items/908a21cad0fbcc2362f4",
       "created_at": "2026-03-30T21:07:56+09:00",
-      "views": 1577,
+      "views": 1578,
       "likes": 1,
       "stocks": 3
     },
@@ -870,7 +870,7 @@
       "title": "【Amazon Lex #4】Amazon ConnectとLexを統合して音声ボットを構築してみる",
       "url": "https://qiita.com/miruky/items/1422e6dd8068a9ec6d82",
       "created_at": "2026-03-28T12:26:54+09:00",
-      "views": 1570,
+      "views": 1571,
       "likes": 0,
       "stocks": 4
     },
@@ -897,7 +897,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 51944,
+      "views": 51945,
       "likes": 144,
       "stocks": 140
     },
@@ -915,7 +915,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45756,
+      "views": 45757,
       "likes": 169,
       "stocks": 188
     },
@@ -951,7 +951,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22429,
+      "views": 22430,
       "likes": 67,
       "stocks": 69
     },
@@ -969,7 +969,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14384,
+      "views": 14385,
       "likes": 13,
       "stocks": 17
     },
@@ -978,7 +978,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46421,
+      "views": 46427,
       "likes": 108,
       "stocks": 96
     },
@@ -1032,7 +1032,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 80865,
+      "views": 80868,
       "likes": 92,
       "stocks": 99
     },
@@ -1077,7 +1077,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 12029,
+      "views": 12030,
       "likes": 19,
       "stocks": 23
     },
@@ -1086,7 +1086,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182400,
+      "views": 182404,
       "likes": 555,
       "stocks": 566
     },
@@ -1104,7 +1104,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36058,
+      "views": 36059,
       "likes": 12,
       "stocks": 14
     },
@@ -1122,7 +1122,7 @@
       "title": "【Amazon Lex #3】Lambda連携で動的な応答を返せるようにしてみよう",
       "url": "https://qiita.com/miruky/items/fcf460a267ed40c173a4",
       "created_at": "2026-03-11T21:52:31+09:00",
-      "views": 1275,
+      "views": 1276,
       "likes": 0,
       "stocks": 3
     },
@@ -1131,7 +1131,7 @@
       "title": "【Amazon Lex #2】Lexボットでインテント・スロット・発話を設計してみよう",
       "url": "https://qiita.com/miruky/items/8ba48610f8c26b53ad14",
       "created_at": "2026-03-10T22:20:01+09:00",
-      "views": 1351,
+      "views": 1352,
       "likes": 0,
       "stocks": 4
     },
@@ -1140,7 +1140,7 @@
       "title": "【Amazon Lex #1】AWSの会話型AIサービス「Amazon Lex」とは？",
       "url": "https://qiita.com/miruky/items/0caa7543789126603792",
       "created_at": "2026-03-09T20:43:00+09:00",
-      "views": 2869,
+      "views": 2874,
       "likes": 0,
       "stocks": 3
     },
@@ -1239,7 +1239,7 @@
       "title": "【Amazon Connect #2】コンタクトフローを作成してみよう",
       "url": "https://qiita.com/miruky/items/df75f9a506c2feba34e0",
       "created_at": "2026-02-25T19:22:27+09:00",
-      "views": 2155,
+      "views": 2156,
       "likes": 2,
       "stocks": 5
     },
