@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:21:17.870Z",
+  "updated_at": "2026-12-17T20:40:27.940Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -402,7 +402,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 168,
+      "views": 169,
       "likes": 1,
       "stocks": 0
     },
@@ -438,7 +438,7 @@
       "title": "AWS Lambda Durable Functionsで、15分の壁を超えてCloudWatch LogsのS3エクスポート完了を待ちぼうけ",
       "url": "https://qiita.com/miruky/items/633d3a1bbef54372c78a",
       "created_at": "2026-10-24T15:19:17+09:00",
-      "views": 409,
+      "views": 410,
       "likes": 0,
       "stocks": 0
     },
@@ -492,7 +492,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 1117,
+      "views": 1118,
       "likes": 0,
       "stocks": 0
     },
@@ -690,7 +690,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145222,
+      "views": 145223,
       "likes": 349,
       "stocks": 448
     },
@@ -843,7 +843,7 @@
       "title": "【コマンド集】LPIC-3 300 Mixed Environments 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/2a033c5632753719f8af",
       "created_at": "2026-04-04T00:05:51+09:00",
-      "views": 2673,
+      "views": 2674,
       "likes": 1,
       "stocks": 7
     },
@@ -906,7 +906,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6666,
+      "views": 6667,
       "likes": 23,
       "stocks": 16
     },
@@ -987,7 +987,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14416,
+      "views": 14417,
       "likes": 13,
       "stocks": 17
     },
@@ -1005,7 +1005,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21812,
+      "views": 21813,
       "likes": 56,
       "stocks": 72
     },
@@ -1041,7 +1041,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8537,
+      "views": 8538,
       "likes": 20,
       "stocks": 23
     },
@@ -1050,7 +1050,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81071,
+      "views": 81072,
       "likes": 92,
       "stocks": 99
     },
@@ -1104,7 +1104,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182471,
+      "views": 182472,
       "likes": 555,
       "stocks": 566
     },
