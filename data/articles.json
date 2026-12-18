@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:00:40.692Z",
+  "updated_at": "2026-12-18T19:21:03.178Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -60,7 +60,7 @@
       "title": "出題する係と採点する係。Strands Agentsで2人のエージェントに仕事を任せてみた（Bedrockハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/c4b299129ae281d1d76f",
       "created_at": "2026-11-23T21:44:53+09:00",
-      "views": 138,
+      "views": 140,
       "likes": 0,
       "stocks": 0
     },
@@ -276,7 +276,7 @@
       "title": "Amazon CloudFrontとAmazon S3でWebページのHTTPS配信をやってみましょう（初心者向けAWSハンズオン18日目）",
       "url": "https://qiita.com/miruky/items/8e5a118c4f95d3cd24c9",
       "created_at": "2026-11-04T01:06:18+09:00",
-      "views": 67,
+      "views": 69,
       "likes": 0,
       "stocks": 0
     },
@@ -429,7 +429,7 @@
       "title": "Amazon S3でファイルの保存とダウンロードをやってみましょう（初心者向けAWSハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e6c54b274f62e12e86ed",
       "created_at": "2026-11-04T00:22:31+09:00",
-      "views": 211,
+      "views": 212,
       "likes": 0,
       "stocks": 0
     },
@@ -537,7 +537,7 @@
       "title": "【Amazon API Gateway】ニッチかな？REST APIのレスポンスを少しずつ返すストリーミングをやってみる",
       "url": "https://qiita.com/miruky/items/cfc83f7774589a3d56c1",
       "created_at": "2026-08-19T23:30:45+09:00",
-      "views": 486,
+      "views": 487,
       "likes": 0,
       "stocks": 0
     },
@@ -645,7 +645,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135846,
+      "views": 135847,
       "likes": 498,
       "stocks": 402
     },
@@ -1005,7 +1005,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14444,
+      "views": 14445,
       "likes": 13,
       "stocks": 17
     },
@@ -1023,7 +1023,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21830,
+      "views": 21831,
       "likes": 56,
       "stocks": 72
     },
@@ -1032,7 +1032,7 @@
       "title": "【AWS】Strands Agents、GitHubスター数5300超のOSSをまとめてみた",
       "url": "https://qiita.com/miruky/items/304f6f49f46b30125889",
       "created_at": "2026-03-20T09:07:33+09:00",
-      "views": 4813,
+      "views": 4814,
       "likes": 10,
       "stocks": 14
     },
@@ -1041,7 +1041,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6298,
+      "views": 6299,
       "likes": 10,
       "stocks": 10
     },
@@ -1122,7 +1122,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182521,
+      "views": 182522,
       "likes": 555,
       "stocks": 566
     },
@@ -1140,7 +1140,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36366,
+      "views": 36368,
       "likes": 12,
       "stocks": 14
     },
