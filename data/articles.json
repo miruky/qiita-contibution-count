@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:00:40.315Z",
+  "updated_at": "2026-12-18T22:20:49.975Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -7,6 +7,15 @@
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
       "views": 359,
+      "likes": 0,
+      "stocks": 0
+    },
+    {
+      "id": "e4ff765d0bc799e698e5",
+      "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
+      "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
+      "created_at": "2026-11-24T01:11:36+09:00",
+      "views": 12,
       "likes": 0,
       "stocks": 0
     },
@@ -114,7 +123,7 @@
       "title": "自分の学習ノートをAIに調べさせたい。Amazon Bedrock Knowledge BasesとS3 Vectorsで作って、答えの出どころまで確かめてみた（Bedrockハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/6576d8026c09e5a54501",
       "created_at": "2026-11-23T21:44:47+09:00",
-      "views": 137,
+      "views": 138,
       "likes": 0,
       "stocks": 0
     },
@@ -281,11 +290,20 @@
       "stocks": 0
     },
     {
+      "id": "e566f6215d72278da78f",
+      "title": "AWS CloudFormationでテンプレートからの構築と更新をやってみましょう（初心者向けAWSハンズオン19日目）",
+      "url": "https://qiita.com/miruky/items/e566f6215d72278da78f",
+      "created_at": "2026-11-04T00:56:19+09:00",
+      "views": 27,
+      "likes": 0,
+      "stocks": 0
+    },
+    {
       "id": "69723aae5232a91e17f7",
       "title": "AWS Step Functionsで条件分岐するワークフロー作りをやってみましょう（初心者向けAWSハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/69723aae5232a91e17f7",
       "created_at": "2026-11-04T00:52:46+09:00",
-      "views": 94,
+      "views": 95,
       "likes": 0,
       "stocks": 0
     },
@@ -879,7 +897,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7478,
+      "views": 7479,
       "likes": 2,
       "stocks": 12
     },
@@ -978,7 +996,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 4999,
+      "views": 5000,
       "likes": 22,
       "stocks": 15
     },
@@ -1005,7 +1023,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14445,
+      "views": 14446,
       "likes": 13,
       "stocks": 17
     },
@@ -1014,7 +1032,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46727,
+      "views": 46728,
       "likes": 108,
       "stocks": 96
     },
@@ -1149,7 +1167,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15479,
+      "views": 15480,
       "likes": 40,
       "stocks": 45
     },
