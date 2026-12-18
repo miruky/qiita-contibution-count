@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:40:36.320Z",
+  "updated_at": "2026-12-18T20:00:59.018Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -213,7 +213,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 173,
+      "views": 175,
       "likes": 1,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 142,
+      "views": 143,
       "likes": 0,
       "stocks": 0
     },
@@ -483,7 +483,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76068,
+      "views": 76069,
       "likes": 70,
       "stocks": 48
     },
@@ -843,7 +843,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30387,
+      "views": 30389,
       "likes": 59,
       "stocks": 55
     },
@@ -852,7 +852,7 @@
       "title": "【コマンド集】LPIC-3 303 Security 試験対策まとめ！全トピック解説（V3.0対応）",
       "url": "https://qiita.com/miruky/items/ee4286cb7d9d79a321e0",
       "created_at": "2026-04-04T00:06:11+09:00",
-      "views": 2869,
+      "views": 2870,
       "likes": 2,
       "stocks": 7
     },
@@ -924,7 +924,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6671,
+      "views": 6672,
       "likes": 23,
       "stocks": 16
     },
@@ -1131,7 +1131,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35098,
+      "views": 35100,
       "likes": 59,
       "stocks": 55
     },
@@ -1212,7 +1212,7 @@
       "title": "【Amazon Bedrock #4】Bedrock Agentsで業務を自動化するAIエージェントを作ってみる",
       "url": "https://qiita.com/miruky/items/ba487b748831b4f8ae62",
       "created_at": "2026-03-05T19:56:16+09:00",
-      "views": 2441,
+      "views": 2442,
       "likes": 0,
       "stocks": 3
     },
@@ -1311,7 +1311,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 11054,
+      "views": 11055,
       "likes": 9,
       "stocks": 11
     },
