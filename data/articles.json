@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:25:53.588Z",
+  "updated_at": "2026-12-18T12:40:35.077Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -24,7 +24,7 @@
       "title": "手元で動いたエージェントをクラウドへ。Amazon Bedrock AgentCore RuntimeにStrandsのエージェントを載せてみた（Bedrockハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/539b7f84fcdaf33b4974",
       "created_at": "2026-11-24T00:57:23+09:00",
-      "views": 89,
+      "views": 90,
       "likes": 0,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 140,
+      "views": 141,
       "likes": 0,
       "stocks": 0
     },
@@ -483,7 +483,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76059,
+      "views": 76060,
       "likes": 70,
       "stocks": 48
     },
@@ -564,7 +564,7 @@
       "title": "【CloudWatch Logs】ログへ混ざった個人情報を自動でマスクしてみましょうか",
       "url": "https://qiita.com/miruky/items/74323221d4cdba7e7f63",
       "created_at": "2026-08-11T16:23:18+09:00",
-      "views": 1246,
+      "views": 1250,
       "likes": 1,
       "stocks": 1
     },
@@ -672,7 +672,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46782,
+      "views": 46783,
       "likes": 59,
       "stocks": 68
     },
@@ -1068,7 +1068,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81215,
+      "views": 81219,
       "likes": 92,
       "stocks": 99
     },
@@ -1122,7 +1122,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182504,
+      "views": 182505,
       "likes": 555,
       "stocks": 566
     },
@@ -1140,7 +1140,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36328,
+      "views": 36335,
       "likes": 12,
       "stocks": 14
     },
@@ -1302,7 +1302,7 @@
       "title": "【AWS End User Messaging SMS #3】実務に沿ったアーキテクチャを作成し、実践してみる",
       "url": "https://qiita.com/miruky/items/4703927c6d699d741715",
       "created_at": "2026-02-23T19:42:58+09:00",
-      "views": 4321,
+      "views": 4322,
       "likes": 3,
       "stocks": 5
     },
@@ -1320,7 +1320,7 @@
       "title": "【AWS End User Messaging SMS #2】AWSマネジメントコンソール or Lambdaで手軽にSMS送信テストをする方法",
       "url": "https://qiita.com/miruky/items/307b2c740a38ebf970f0",
       "created_at": "2026-02-23T11:13:56+09:00",
-      "views": 1431,
+      "views": 1432,
       "likes": 0,
       "stocks": 4
     },
