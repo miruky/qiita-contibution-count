@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:00:48.878Z",
+  "updated_at": "2026-12-19T18:21:56.795Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -627,7 +627,7 @@
       "title": "【Ansible】有名だが意外と詳しく知らないIaCツール、Ansibleとは？ハンズオンもしてみよう",
       "url": "https://qiita.com/miruky/items/13e3ae235d9a97b99710",
       "created_at": "2026-07-10T20:28:23+09:00",
-      "views": 1689,
+      "views": 1690,
       "likes": 2,
       "stocks": 2
     },
@@ -969,7 +969,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45848,
+      "views": 45849,
       "likes": 169,
       "stocks": 188
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36488,
+      "views": 36490,
       "likes": 12,
       "stocks": 14
     },
