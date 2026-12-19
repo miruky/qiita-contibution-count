@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:00:32.245Z",
+  "updated_at": "2026-12-19T07:21:19.998Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -141,7 +141,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 140,
+      "views": 141,
       "likes": 0,
       "stocks": 0
     },
@@ -510,7 +510,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 9048,
+      "views": 9050,
       "likes": 6,
       "stocks": 7
     },
@@ -654,7 +654,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4664,
+      "views": 4665,
       "likes": 8,
       "stocks": 12
     },
@@ -789,7 +789,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 20029,
+      "views": 20030,
       "likes": 21,
       "stocks": 21
     },
@@ -816,7 +816,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14752,
+      "views": 14753,
       "likes": 33,
       "stocks": 37
     },
@@ -861,7 +861,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30392,
+      "views": 30393,
       "likes": 59,
       "stocks": 55
     },
@@ -996,7 +996,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5003,
+      "views": 5005,
       "likes": 22,
       "stocks": 15
     },
@@ -1032,7 +1032,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46757,
+      "views": 46758,
       "likes": 108,
       "stocks": 96
     },
@@ -1086,7 +1086,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81293,
+      "views": 81296,
       "likes": 92,
       "stocks": 99
     },
@@ -1113,7 +1113,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 63054,
+      "views": 63055,
       "likes": 235,
       "stocks": 236
     },
@@ -1140,7 +1140,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182548,
+      "views": 182549,
       "likes": 555,
       "stocks": 566
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36418,
+      "views": 36423,
       "likes": 12,
       "stocks": 14
     },
