@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:21:02.181Z",
+  "updated_at": "2026-12-19T22:40:33.579Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "Lambdaの関数がそのままMCPのツールに。Amazon Bedrock AgentCore GatewayとWeb Searchをエージェントに渡してみた（Bedrockハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/c48cea57a1104f5cda34",
       "created_at": "2026-11-24T01:18:54+09:00",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "stocks": 0
     },
@@ -150,7 +150,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 145,
+      "views": 146,
       "likes": 0,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "stocks": 0
     },
@@ -798,7 +798,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105053,
+      "views": 105054,
       "likes": 157,
       "stocks": 193
     },
@@ -861,7 +861,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4861,
+      "views": 4862,
       "likes": 11,
       "stocks": 9
     },
@@ -915,7 +915,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7507,
+      "views": 7508,
       "likes": 2,
       "stocks": 12
     },
@@ -951,7 +951,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3988,
+      "views": 3989,
       "likes": 6,
       "stocks": 8
     },
