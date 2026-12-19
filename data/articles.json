@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:23:16.853Z",
+  "updated_at": "2026-12-19T12:40:34.279Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -177,7 +177,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 284,
+      "views": 285,
       "likes": 0,
       "stocks": 0
     },
@@ -231,7 +231,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 277,
+      "views": 278,
       "likes": 1,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "Amazon S3でファイルの保存とダウンロードをやってみましょう（初心者向けAWSハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e6c54b274f62e12e86ed",
       "created_at": "2026-11-04T00:22:31+09:00",
-      "views": 223,
+      "views": 225,
       "likes": 0,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "Pythonの環境構築に出てくるpipとかvenvとか、最初は名前と役割が一致しない名脇役をまとめてみた",
       "url": "https://qiita.com/miruky/items/c4a7ffd2ecfa93b16dfe",
       "created_at": "2026-09-19T18:58:18+09:00",
-      "views": 568,
+      "views": 569,
       "likes": 0,
       "stocks": 4
     },
@@ -528,7 +528,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 1128,
+      "views": 1129,
       "likes": 0,
       "stocks": 0
     },
@@ -645,7 +645,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57965,
+      "views": 57966,
       "likes": 128,
       "stocks": 139
     },
@@ -753,7 +753,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138639,
+      "views": 138640,
       "likes": 286,
       "stocks": 217
     },
@@ -969,7 +969,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45835,
+      "views": 45842,
       "likes": 169,
       "stocks": 188
     },
@@ -1023,7 +1023,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14458,
+      "views": 14459,
       "likes": 13,
       "stocks": 17
     },
@@ -1032,7 +1032,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46778,
+      "views": 46780,
       "likes": 108,
       "stocks": 96
     },
@@ -1140,7 +1140,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182559,
+      "views": 182560,
       "likes": 555,
       "stocks": 566
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36456,
+      "views": 36459,
       "likes": 12,
       "stocks": 14
     },
@@ -1275,7 +1275,7 @@
       "title": "【Amazon Connect #4】Bedrock Converse API（Claude Sonnet 4.6使用）で通話をAIがリアルタイム分析するシステムを構築してみる",
       "url": "https://qiita.com/miruky/items/8d0a72a36d8d3cda7233",
       "created_at": "2026-02-27T19:50:38+09:00",
-      "views": 2080,
+      "views": 2081,
       "likes": 0,
       "stocks": 4
     },
