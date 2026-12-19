@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:40:37.753Z",
+  "updated_at": "2026-12-19T17:00:39.317Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -348,7 +348,7 @@
       "title": "Amazon SNSとAWS Lambdaで処理結果のメール通知をやってみましょう（初心者向けAWSハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/13d32d6a4ce4a79104fe",
       "created_at": "2026-11-04T00:41:41+09:00",
-      "views": 103,
+      "views": 104,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126369,
+      "views": 126370,
       "likes": 202,
       "stocks": 150
     },
@@ -726,7 +726,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145306,
+      "views": 145307,
       "likes": 349,
       "stocks": 448
     },
@@ -1140,7 +1140,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182568,
+      "views": 182569,
       "likes": 555,
       "stocks": 566
     },
