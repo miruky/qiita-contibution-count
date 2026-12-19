@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:21:56.795Z",
+  "updated_at": "2026-12-19T18:40:33.931Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -501,7 +501,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76094,
+      "views": 76095,
       "likes": 70,
       "stocks": 48
     },
@@ -933,7 +933,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 3985,
+      "views": 3986,
       "likes": 6,
       "stocks": 8
     },
@@ -960,7 +960,7 @@
       "title": "Anthropicの研究によれば、「AIコーディングツールは開発者を退化させている」らしい？",
       "url": "https://qiita.com/miruky/items/c4a4928e4d3862e35c7c",
       "created_at": "2026-03-26T09:05:50+09:00",
-      "views": 15584,
+      "views": 15585,
       "likes": 34,
       "stocks": 23
     },
@@ -987,7 +987,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 8072,
+      "views": 8073,
       "likes": 10,
       "stocks": 13
     },
@@ -1050,7 +1050,7 @@
       "title": "【AWS】Strands Agents、GitHubスター数5300超のOSSをまとめてみた",
       "url": "https://qiita.com/miruky/items/304f6f49f46b30125889",
       "created_at": "2026-03-20T09:07:33+09:00",
-      "views": 4815,
+      "views": 4816,
       "likes": 10,
       "stocks": 14
     },
@@ -1131,7 +1131,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 12052,
+      "views": 12053,
       "likes": 19,
       "stocks": 23
     },
@@ -1230,7 +1230,7 @@
       "title": "【Amazon Bedrock #4】Bedrock Agentsで業務を自動化するAIエージェントを作ってみる",
       "url": "https://qiita.com/miruky/items/ba487b748831b4f8ae62",
       "created_at": "2026-03-05T19:56:16+09:00",
-      "views": 2442,
+      "views": 2443,
       "likes": 0,
       "stocks": 3
     },
@@ -1248,7 +1248,7 @@
       "title": "【Amazon Bedrock #2】Claudeをプレイグラウンドで試してみよう",
       "url": "https://qiita.com/miruky/items/eafdc2ea5b9738f9152a",
       "created_at": "2026-03-03T21:32:27+09:00",
-      "views": 3260,
+      "views": 3261,
       "likes": 0,
       "stocks": 4
     },
@@ -1257,7 +1257,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3648,
+      "views": 3649,
       "likes": 1,
       "stocks": 3
     },
