@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:40:30.422Z",
+  "updated_at": "2026-12-20T20:00:33.890Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "Lambdaの関数がそのままMCPのツールに。Amazon Bedrock AgentCore GatewayとWeb Searchをエージェントに渡してみた（Bedrockハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/c48cea57a1104f5cda34",
       "created_at": "2026-11-24T01:18:54+09:00",
-      "views": 38,
+      "views": 39,
       "likes": 0,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
       "created_at": "2026-11-24T01:11:36+09:00",
-      "views": 51,
+      "views": 52,
       "likes": 0,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "microVMでは収まらないエージェントは？Amazon Bedrock AgentCore runtime instancesでEC2の上に載せてみた（Bedrockハンズオン18日目）",
       "url": "https://qiita.com/miruky/items/7dc858453f27f7da125f",
       "created_at": "2026-11-24T01:04:37+09:00",
-      "views": 86,
+      "views": 87,
       "likes": 0,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "手元で動いたエージェントをクラウドへ。Amazon Bedrock AgentCore RuntimeにStrandsのエージェントを載せてみた（Bedrockハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/539b7f84fcdaf33b4974",
       "created_at": "2026-11-24T00:57:23+09:00",
-      "views": 105,
+      "views": 106,
       "likes": 0,
       "stocks": 0
     },
@@ -51,7 +51,7 @@
       "title": "設定を書くだけでエージェントが動く？Amazon Bedrock AgentCore harnessで学習コーチを作ってみた（Bedrockハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/64e9753a718d962d07c4",
       "created_at": "2026-11-24T00:49:08+09:00",
-      "views": 90,
+      "views": 91,
       "likes": 0,
       "stocks": 0
     },
@@ -60,7 +60,7 @@
       "title": "ノートの要約から出題までを1本の流れに。Amazon Bedrock Flowsのコンソールで組んでみた（Bedrockハンズオン15日目）",
       "url": "https://qiita.com/miruky/items/0e239c2e1663c6990027",
       "created_at": "2026-11-24T00:40:43+09:00",
-      "views": 120,
+      "views": 121,
       "likes": 0,
       "stocks": 0
     },
@@ -69,7 +69,7 @@
       "title": "手書きのノートもスライドのPDFもナレッジベースへ。Amazon Bedrock Data AutomationとClaudeのパーサーで文字起こしを比べてみた（Bedrockハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/90656f3f2c660b4cc4be",
       "created_at": "2026-11-24T00:02:33+09:00",
-      "views": 112,
+      "views": 113,
       "likes": 1,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "出題する係と採点する係。Strands Agentsで2人のエージェントに仕事を任せてみた（Bedrockハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/c4b299129ae281d1d76f",
       "created_at": "2026-11-23T21:44:53+09:00",
-      "views": 150,
+      "views": 151,
       "likes": 0,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "Bedrock Agentsが新しく始められなくなっていたので、Strands Agentsで学習ノートを調べるエージェントを作ってみた（Bedrockハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/4608b65d18f4bf777297",
       "created_at": "2026-11-23T21:44:52+09:00",
-      "views": 123,
+      "views": 124,
       "likes": 0,
       "stocks": 0
     },
@@ -96,7 +96,7 @@
       "title": "ベクトルストアのことは考えたくない。Amazon Bedrock Managed Knowledge Baseに丸ごと任せたらどこまで楽になる？（Bedrockハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/10aff7fc20a1414a8d9a",
       "created_at": "2026-11-23T21:44:51+09:00",
-      "views": 126,
+      "views": 127,
       "likes": 0,
       "stocks": 0
     },
@@ -105,7 +105,7 @@
       "title": "「先月いちばん勉強したのは？」に表から答えさせる。Amazon Bedrock Knowledge BasesとRedshift Serverlessの構造化データの検索（Bedrockハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/a5aa3eae3fb520eb26c9",
       "created_at": "2026-11-23T21:44:50+09:00",
-      "views": 134,
+      "views": 135,
       "likes": 0,
       "stocks": 0
     },
@@ -114,7 +114,7 @@
       "title": "「LambdaとIAMはどう関係する？」に強くなる？Amazon Neptune AnalyticsのGraphRAGをナレッジベースに入れてみた（Bedrockハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/06c540463cfe32bd4647",
       "created_at": "2026-11-23T21:44:49+09:00",
-      "views": 126,
+      "views": 127,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "欲しいノートが上位に来ないので、次世代のAmazon OpenSearch Serverlessでハイブリッド検索とリランクを足してみた（Bedrockハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/02a5696a06b11e4c0329",
       "created_at": "2026-11-23T21:44:48+09:00",
-      "views": 150,
+      "views": 151,
       "likes": 0,
       "stocks": 0
     },
@@ -132,7 +132,7 @@
       "title": "自分の学習ノートをAIに調べさせたい。Amazon Bedrock Knowledge BasesとS3 Vectorsで作って、答えの出どころまで確かめてみた（Bedrockハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/6576d8026c09e5a54501",
       "created_at": "2026-11-23T21:44:47+09:00",
-      "views": 147,
+      "views": 148,
       "likes": 0,
       "stocks": 0
     },
@@ -141,7 +141,7 @@
       "title": "それっぽいけど根拠のない答えを、Amazon Bedrock Guardrailsのコンテキストグラウンディングチェックで止めてみた（Bedrockハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/f9e7dcc091f3f610b80d",
       "created_at": "2026-11-23T17:56:06+09:00",
-      "views": 118,
+      "views": 119,
       "likes": 0,
       "stocks": 0
     },
@@ -150,7 +150,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 146,
+      "views": 147,
       "likes": 0,
       "stocks": 0
     },
@@ -159,7 +159,7 @@
       "title": "指示文をコードに埋め込まずに済む？Amazon BedrockのPrompt Managementとプロンプトキャッシュ（Bedrockハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/7c9f42e130bc1cd30138",
       "created_at": "2026-11-23T17:56:04+09:00",
-      "views": 130,
+      "views": 131,
       "likes": 0,
       "stocks": 0
     },
@@ -168,7 +168,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 202,
+      "views": 203,
       "likes": 0,
       "stocks": 0
     },
@@ -177,7 +177,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 218,
+      "views": 219,
       "likes": 0,
       "stocks": 0
     },
@@ -186,7 +186,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 289,
+      "views": 290,
       "likes": 0,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 54,
+      "views": 55,
       "likes": 0,
       "stocks": 0
     },
@@ -303,7 +303,7 @@
       "title": "Amazon CloudFrontとAmazon S3でWebページのHTTPS配信をやってみましょう（初心者向けAWSハンズオン18日目）",
       "url": "https://qiita.com/miruky/items/8e5a118c4f95d3cd24c9",
       "created_at": "2026-11-04T01:06:18+09:00",
-      "views": 85,
+      "views": 86,
       "likes": 0,
       "stocks": 0
     },
@@ -312,7 +312,7 @@
       "title": "AWS CloudFormationでテンプレートからの構築と更新をやってみましょう（初心者向けAWSハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e566f6215d72278da78f",
       "created_at": "2026-11-04T00:56:19+09:00",
-      "views": 64,
+      "views": 65,
       "likes": 0,
       "stocks": 0
     },
@@ -321,7 +321,7 @@
       "title": "AWS Step Functionsで条件分岐するワークフロー作りをやってみましょう（初心者向けAWSハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/69723aae5232a91e17f7",
       "created_at": "2026-11-04T00:52:46+09:00",
-      "views": 104,
+      "views": 105,
       "likes": 0,
       "stocks": 0
     },
@@ -330,7 +330,7 @@
       "title": "Amazon SQSで失敗したメッセージの再処理をやってみましょう（初心者向けAWSハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/3e2bdcfccbc3fb2230ee",
       "created_at": "2026-11-04T00:52:45+09:00",
-      "views": 112,
+      "views": 113,
       "likes": 0,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "Amazon SQSとAWS Lambdaでメッセージの非同期処理をやってみましょう（初心者向けAWSハンズオン15日目）",
       "url": "https://qiita.com/miruky/items/312bae26bb18ed874235",
       "created_at": "2026-11-04T00:52:44+09:00",
-      "views": 130,
+      "views": 132,
       "likes": 0,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "Amazon S3とAWS LambdaでCSVの自動集計をやってみましょう（初心者向けAWSハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/5968632e8a567090c148",
       "created_at": "2026-11-04T00:41:46+09:00",
-      "views": 126,
+      "views": 127,
       "likes": 0,
       "stocks": 0
     },
@@ -357,7 +357,7 @@
       "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
       "created_at": "2026-11-04T00:41:43+09:00",
-      "views": 124,
+      "views": 125,
       "likes": 0,
       "stocks": 0
     },
@@ -366,7 +366,7 @@
       "title": "Amazon SNSとAWS Lambdaで処理結果のメール通知をやってみましょう（初心者向けAWSハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/13d32d6a4ce4a79104fe",
       "created_at": "2026-11-04T00:41:41+09:00",
-      "views": 104,
+      "views": 105,
       "likes": 0,
       "stocks": 0
     },
@@ -375,7 +375,7 @@
       "title": "Amazon API Gatewayで学習記録を返すAPI作りをやってみましょう（初心者向けAWSハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/d9727cbb6b16e7f95868",
       "created_at": "2026-11-04T00:29:09+09:00",
-      "views": 133,
+      "views": 134,
       "likes": 0,
       "stocks": 0
     },
@@ -384,7 +384,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 154,
+      "views": 155,
       "likes": 0,
       "stocks": 0
     },
@@ -393,7 +393,7 @@
       "title": "Amazon DynamoDBで学習記録の保存と検索をやってみましょう（初心者向けAWSハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/edfdc7350071fa802df1",
       "created_at": "2026-11-04T00:23:20+09:00",
-      "views": 148,
+      "views": 149,
       "likes": 0,
       "stocks": 0
     },
@@ -402,7 +402,7 @@
       "title": "Amazon CloudWatch LogsでLambdaのエラー調査をやってみましょう（初心者向けAWSハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/89f38a3fcb9a3c7dda32",
       "created_at": "2026-11-04T00:23:19+09:00",
-      "views": 148,
+      "views": 149,
       "likes": 0,
       "stocks": 0
     },
@@ -411,7 +411,7 @@
       "title": "AWS Lambdaで学習時間の計算をやってみましょう（初心者向けAWSハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/0be2e5943b1ef15922bb",
       "created_at": "2026-11-04T00:23:17+09:00",
-      "views": 162,
+      "views": 163,
       "likes": 0,
       "stocks": 0
     },
@@ -420,7 +420,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 139,
+      "views": 140,
       "likes": 0,
       "stocks": 0
     },
@@ -429,7 +429,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 135,
+      "views": 136,
       "likes": 0,
       "stocks": 0
     },
@@ -438,7 +438,7 @@
       "title": "Amazon EC2でLinuxサーバーの起動をやってみましょう（初心者向けAWSハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/9fe13dc8562f88145652",
       "created_at": "2026-11-04T00:23:14+09:00",
-      "views": 168,
+      "views": 169,
       "likes": 0,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "Amazon VPCで自分専用のネットワーク作りをやってみましょう（初心者向けAWSハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/95c46d7b0b99b28fde5d",
       "created_at": "2026-11-04T00:23:13+09:00",
-      "views": 162,
+      "views": 163,
       "likes": 0,
       "stocks": 0
     },
@@ -456,7 +456,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 181,
+      "views": 182,
       "likes": 1,
       "stocks": 0
     },
@@ -465,7 +465,7 @@
       "title": "Amazon S3でファイルの保存とダウンロードをやってみましょう（初心者向けAWSハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e6c54b274f62e12e86ed",
       "created_at": "2026-11-04T00:22:31+09:00",
-      "views": 229,
+      "views": 230,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135885,
+      "views": 135886,
       "likes": 498,
       "stocks": 402
     },
@@ -969,7 +969,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52042,
+      "views": 52043,
       "likes": 144,
       "stocks": 140
     },
@@ -1149,7 +1149,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 12065,
+      "views": 12066,
       "likes": 19,
       "stocks": 23
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36620,
+      "views": 36622,
       "likes": 12,
       "stocks": 14
     },
