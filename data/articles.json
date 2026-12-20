@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:22:25.624Z",
+  "updated_at": "2026-12-20T08:40:29.925Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -87,7 +87,7 @@
       "title": "Bedrock Agentsが新しく始められなくなっていたので、Strands Agentsで学習ノートを調べるエージェントを作ってみた（Bedrockハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/4608b65d18f4bf777297",
       "created_at": "2026-11-23T21:44:52+09:00",
-      "views": 115,
+      "views": 121,
       "likes": 0,
       "stocks": 0
     },
@@ -96,7 +96,7 @@
       "title": "ベクトルストアのことは考えたくない。Amazon Bedrock Managed Knowledge Baseに丸ごと任せたらどこまで楽になる？（Bedrockハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/10aff7fc20a1414a8d9a",
       "created_at": "2026-11-23T21:44:51+09:00",
-      "views": 125,
+      "views": 126,
       "likes": 0,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 31,
+      "views": 41,
       "likes": 0,
       "stocks": 0
     },
@@ -420,7 +420,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 134,
+      "views": 137,
       "likes": 0,
       "stocks": 0
     },
@@ -546,7 +546,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 1137,
+      "views": 1138,
       "likes": 0,
       "stocks": 0
     },
@@ -726,7 +726,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8800,
+      "views": 8801,
       "likes": 17,
       "stocks": 11
     },
@@ -834,7 +834,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14756,
+      "views": 14757,
       "likes": 33,
       "stocks": 37
     },
@@ -915,7 +915,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7522,
+      "views": 7523,
       "likes": 2,
       "stocks": 12
     },
@@ -987,7 +987,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45859,
+      "views": 45862,
       "likes": 169,
       "stocks": 188
     },
@@ -1050,7 +1050,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46830,
+      "views": 46833,
       "likes": 108,
       "stocks": 96
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182585,
+      "views": 182587,
       "likes": 555,
       "stocks": 566
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36558,
+      "views": 36559,
       "likes": 12,
       "stocks": 14
     },
@@ -1320,7 +1320,7 @@
       "title": "【Amazon Connect #1】AIコンタクトセンターを構築できるサービス、Amazon Connectとは？",
       "url": "https://qiita.com/miruky/items/73b021d6ad5c83124665",
       "created_at": "2026-02-24T21:50:13+09:00",
-      "views": 2723,
+      "views": 2724,
       "likes": 2,
       "stocks": 4
     },
