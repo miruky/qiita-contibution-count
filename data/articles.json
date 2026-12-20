@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:43:04.928Z",
+  "updated_at": "2026-12-20T14:00:40.383Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "Lambdaの関数がそのままMCPのツールに。Amazon Bedrock AgentCore GatewayとWeb Searchをエージェントに渡してみた（Bedrockハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/c48cea57a1104f5cda34",
       "created_at": "2026-11-24T01:18:54+09:00",
-      "views": 30,
+      "views": 31,
       "likes": 0,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
       "created_at": "2026-11-24T01:11:36+09:00",
-      "views": 47,
+      "views": 48,
       "likes": 0,
       "stocks": 0
     },
@@ -51,7 +51,7 @@
       "title": "設定を書くだけでエージェントが動く？Amazon Bedrock AgentCore harnessで学習コーチを作ってみた（Bedrockハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/64e9753a718d962d07c4",
       "created_at": "2026-11-24T00:49:08+09:00",
-      "views": 88,
+      "views": 89,
       "likes": 0,
       "stocks": 0
     },
@@ -213,7 +213,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2081,
+      "views": 2082,
       "likes": 0,
       "stocks": 1
     },
@@ -294,7 +294,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 46,
+      "views": 47,
       "likes": 0,
       "stocks": 0
     },
@@ -312,7 +312,7 @@
       "title": "AWS CloudFormationでテンプレートからの構築と更新をやってみましょう（初心者向けAWSハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e566f6215d72278da78f",
       "created_at": "2026-11-04T00:56:19+09:00",
-      "views": 62,
+      "views": 63,
       "likes": 0,
       "stocks": 0
     },
@@ -663,7 +663,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57991,
+      "views": 57992,
       "likes": 129,
       "stocks": 140
     },
@@ -906,7 +906,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5105,
+      "views": 5107,
       "likes": 3,
       "stocks": 8
     },
@@ -942,7 +942,7 @@
       "title": "【Amazon Lex #4】Amazon ConnectとLexを統合して音声ボットを構築してみる",
       "url": "https://qiita.com/miruky/items/1422e6dd8068a9ec6d82",
       "created_at": "2026-03-28T12:26:54+09:00",
-      "views": 1573,
+      "views": 1574,
       "likes": 0,
       "stocks": 4
     },
@@ -1032,7 +1032,7 @@
       "title": "シンギュラリティとエンジニア 、我々はどう生きるべきかをネオサイバネティクスから考える",
       "url": "https://qiita.com/miruky/items/2023621da88f643d66e6",
       "created_at": "2026-03-23T00:03:11+09:00",
-      "views": 6071,
+      "views": 6072,
       "likes": 9,
       "stocks": 9
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36588,
+      "views": 36592,
       "likes": 12,
       "stocks": 14
     },
