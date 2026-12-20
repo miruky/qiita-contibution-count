@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:40:36.259Z",
+  "updated_at": "2026-12-20T11:00:39.164Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -168,7 +168,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 201,
+      "views": 202,
       "likes": 0,
       "stocks": 0
     },
@@ -393,7 +393,7 @@
       "title": "Amazon DynamoDBで学習記録の保存と検索をやってみましょう（初心者向けAWSハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/edfdc7350071fa802df1",
       "created_at": "2026-11-04T00:23:20+09:00",
-      "views": 146,
+      "views": 147,
       "likes": 0,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76118,
+      "views": 76119,
       "likes": 70,
       "stocks": 48
     },
@@ -663,7 +663,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 57987,
+      "views": 57989,
       "likes": 129,
       "stocks": 140
     },
@@ -699,7 +699,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126381,
+      "views": 126383,
       "likes": 202,
       "stocks": 150
     },
@@ -717,7 +717,7 @@
       "title": "Amazon ConnectフローのJSON差分を、Mermaid図で可視化して確認作業を快適にしましょう",
       "url": "https://qiita.com/miruky/items/3081a948a427ad2b071d",
       "created_at": "2026-05-31T00:20:27+09:00",
-      "views": 1597,
+      "views": 1598,
       "likes": 0,
       "stocks": 0
     },
@@ -735,7 +735,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120675,
+      "views": 120678,
       "likes": 533,
       "stocks": 464
     },
@@ -744,7 +744,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145332,
+      "views": 145333,
       "likes": 349,
       "stocks": 448
     },
@@ -987,7 +987,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45864,
+      "views": 45866,
       "likes": 169,
       "stocks": 188
     },
@@ -1050,7 +1050,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46836,
+      "views": 46837,
       "likes": 108,
       "stocks": 96
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182593,
+      "views": 182596,
       "likes": 555,
       "stocks": 566
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36569,
+      "views": 36570,
       "likes": 12,
       "stocks": 14
     },
