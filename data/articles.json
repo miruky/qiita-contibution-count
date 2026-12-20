@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:00:49.538Z",
+  "updated_at": "2026-12-20T22:21:38.715Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -7,6 +7,15 @@
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
       "views": 365,
+      "likes": 0,
+      "stocks": 0
+    },
+    {
+      "id": "d8c7631b04530e0b82f5",
+      "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
+      "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
+      "created_at": "2026-11-24T01:25:10+09:00",
+      "views": 19,
       "likes": 0,
       "stocks": 0
     },
@@ -51,7 +60,7 @@
       "title": "設定を書くだけでエージェントが動く？Amazon Bedrock AgentCore harnessで学習コーチを作ってみた（Bedrockハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/64e9753a718d962d07c4",
       "created_at": "2026-11-24T00:49:08+09:00",
-      "views": 91,
+      "views": 92,
       "likes": 0,
       "stocks": 0
     },
@@ -287,6 +296,15 @@
       "created_at": "2026-11-05T10:09:13+09:00",
       "views": 525,
       "likes": 1,
+      "stocks": 0
+    },
+    {
+      "id": "717f77f6cb3f221a3a3f",
+      "title": "Amazon Cognitoで学習記録アプリのログイン機能作りをやってみましょう（初心者向けAWSハンズオン21日目）",
+      "url": "https://qiita.com/miruky/items/717f77f6cb3f221a3a3f",
+      "created_at": "2026-11-04T01:29:14+09:00",
+      "views": 18,
+      "likes": 0,
       "stocks": 0
     },
     {
@@ -690,7 +708,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87404,
+      "views": 87405,
       "likes": 87,
       "stocks": 119
     },
@@ -726,7 +744,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8804,
+      "views": 8805,
       "likes": 17,
       "stocks": 11
     },
@@ -744,7 +762,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145340,
+      "views": 145343,
       "likes": 349,
       "stocks": 448
     },
@@ -1023,7 +1041,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22488,
+      "views": 22489,
       "likes": 68,
       "stocks": 69
     },
@@ -1041,7 +1059,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14486,
+      "views": 14487,
       "likes": 13,
       "stocks": 17
     },
@@ -1086,7 +1104,7 @@
       "title": "Claude Codeで自作プラグインを開発する方法をまとめた",
       "url": "https://qiita.com/miruky/items/753395f62397c5ca6cbd",
       "created_at": "2026-03-18T13:55:57+09:00",
-      "views": 3989,
+      "views": 3990,
       "likes": 10,
       "stocks": 11
     },
@@ -1104,7 +1122,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81444,
+      "views": 81446,
       "likes": 92,
       "stocks": 99
     },
@@ -1122,7 +1140,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2645,
+      "views": 2648,
       "likes": 9,
       "stocks": 9
     },
@@ -1176,7 +1194,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36623,
+      "views": 36625,
       "likes": 12,
       "stocks": 14
     },
@@ -1230,7 +1248,7 @@
       "title": "【Amazon Bedrock #6】AgentCoreを使ってAIエージェントの本番運用基盤を構築してみる",
       "url": "https://qiita.com/miruky/items/b7e5ed3869c7ef79f82e",
       "created_at": "2026-03-08T22:38:28+09:00",
-      "views": 4527,
+      "views": 4528,
       "likes": 1,
       "stocks": 6
     },
