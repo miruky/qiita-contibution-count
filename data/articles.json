@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:41:42.604Z",
+  "updated_at": "2026-12-20T18:00:57.670Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "Lambdaの関数がそのままMCPのツールに。Amazon Bedrock AgentCore GatewayとWeb Searchをエージェントに渡してみた（Bedrockハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/c48cea57a1104f5cda34",
       "created_at": "2026-11-24T01:18:54+09:00",
-      "views": 35,
+      "views": 37,
       "likes": 0,
       "stocks": 0
     },
@@ -240,7 +240,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 295,
+      "views": 296,
       "likes": 1,
       "stocks": 0
     },
@@ -249,7 +249,7 @@
       "title": "「キャッシュを消してください」と言われて、私はブラウザの何を消していたのか",
       "url": "https://qiita.com/miruky/items/e1be0f31dc298765f5b4",
       "created_at": "2026-11-06T20:48:12+09:00",
-      "views": 185,
+      "views": 186,
       "likes": 1,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 442,
+      "views": 443,
       "likes": 0,
       "stocks": 1
     },
@@ -294,7 +294,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 52,
+      "views": 54,
       "likes": 0,
       "stocks": 0
     },
@@ -735,7 +735,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120686,
+      "views": 120687,
       "likes": 533,
       "stocks": 464
     },
@@ -798,7 +798,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105063,
+      "views": 105064,
       "likes": 157,
       "stocks": 193
     },
@@ -987,7 +987,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45876,
+      "views": 45877,
       "likes": 169,
       "stocks": 188
     },
@@ -1050,7 +1050,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46852,
+      "views": 46854,
       "likes": 108,
       "stocks": 96
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36617,
+      "views": 36618,
       "likes": 12,
       "stocks": 14
     },
@@ -1311,7 +1311,7 @@
       "title": "【Amazon Connect #2】コンタクトフローを作成してみよう",
       "url": "https://qiita.com/miruky/items/df75f9a506c2feba34e0",
       "created_at": "2026-02-25T19:22:27+09:00",
-      "views": 2168,
+      "views": 2169,
       "likes": 2,
       "stocks": 5
     },
