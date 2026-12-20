@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:00:57.670Z",
+  "updated_at": "2026-12-20T18:23:22.263Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -24,7 +24,7 @@
       "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
       "created_at": "2026-11-24T01:11:36+09:00",
-      "views": 49,
+      "views": 51,
       "likes": 0,
       "stocks": 0
     },
@@ -195,7 +195,7 @@
       "title": "【Amazon Bedrock】プロンプトルーターで、問い合わせごとに答えるモデルを選ぶ仕組みを実装してみた",
       "url": "https://qiita.com/miruky/items/ad2d3afac7c0eba7a653",
       "created_at": "2026-11-23T11:05:55+09:00",
-      "views": 486,
+      "views": 487,
       "likes": 0,
       "stocks": 1
     },
@@ -258,7 +258,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 545,
+      "views": 546,
       "likes": 1,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135881,
+      "views": 135882,
       "likes": 498,
       "stocks": 402
     },
@@ -744,7 +744,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145337,
+      "views": 145338,
       "likes": 349,
       "stocks": 448
     },
@@ -852,7 +852,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 12956,
+      "views": 12960,
       "likes": 14,
       "stocks": 9
     },
@@ -879,7 +879,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30425,
+      "views": 30426,
       "likes": 59,
       "stocks": 55
     },
@@ -915,7 +915,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7524,
+      "views": 7525,
       "likes": 2,
       "stocks": 12
     },
@@ -960,7 +960,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6674,
+      "views": 6675,
       "likes": 23,
       "stocks": 16
     },
@@ -1059,7 +1059,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21872,
+      "views": 21874,
       "likes": 56,
       "stocks": 72
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36618,
+      "views": 36620,
       "likes": 12,
       "stocks": 14
     },
@@ -1221,7 +1221,7 @@
       "title": "【Amazon Bedrock #7】AgentCore応用編！Stateful Runtimeとメモリ機能で高度なエージェントを実現する",
       "url": "https://qiita.com/miruky/items/739be976519c97b17500",
       "created_at": "2026-03-09T09:54:05+09:00",
-      "views": 2858,
+      "views": 2859,
       "likes": 1,
       "stocks": 5
     },
@@ -1329,7 +1329,7 @@
       "title": "【AWS End User Messaging SMS #4】SMSのサンドボックス解除申請と1$制限の緩和申請方法",
       "url": "https://qiita.com/miruky/items/dcc598438ede59bcd090",
       "created_at": "2026-02-24T18:55:33+09:00",
-      "views": 3168,
+      "views": 3169,
       "likes": 1,
       "stocks": 3
     },
