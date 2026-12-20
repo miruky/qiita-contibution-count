@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:00:33.890Z",
+  "updated_at": "2026-12-20T20:23:38.116Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -186,7 +186,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 290,
+      "views": 291,
       "likes": 0,
       "stocks": 0
     },
@@ -699,7 +699,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126391,
+      "views": 126392,
       "likes": 202,
       "stocks": 150
     },
@@ -762,7 +762,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123945,
+      "views": 123946,
       "likes": 259,
       "stocks": 283
     },
@@ -771,7 +771,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138659,
+      "views": 138661,
       "likes": 286,
       "stocks": 217
     },
@@ -1104,7 +1104,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81440,
+      "views": 81441,
       "likes": 92,
       "stocks": 99
     },
