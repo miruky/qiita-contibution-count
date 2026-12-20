@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:24:09.884Z",
+  "updated_at": "2026-12-20T17:41:42.604Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "Lambdaの関数がそのままMCPのツールに。Amazon Bedrock AgentCore GatewayとWeb Searchをエージェントに渡してみた（Bedrockハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/c48cea57a1104f5cda34",
       "created_at": "2026-11-24T01:18:54+09:00",
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "手元で動いたエージェントをクラウドへ。Amazon Bedrock AgentCore RuntimeにStrandsのエージェントを載せてみた（Bedrockハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/539b7f84fcdaf33b4974",
       "created_at": "2026-11-24T00:57:23+09:00",
-      "views": 104,
+      "views": 105,
       "likes": 0,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76125,
+      "views": 76126,
       "likes": 70,
       "stocks": 48
     },
@@ -681,7 +681,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135880,
+      "views": 135881,
       "likes": 498,
       "stocks": 402
     },
@@ -789,7 +789,7 @@
       "title": "【Amazon Comprehend #1】Comprehendって何？自然言語処理サービスの全体像をつかんでみる",
       "url": "https://qiita.com/miruky/items/ca38f86cf1f0011936d3",
       "created_at": "2026-04-13T18:47:07+09:00",
-      "views": 3211,
+      "views": 3212,
       "likes": 1,
       "stocks": 3
     },
@@ -1041,7 +1041,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14481,
+      "views": 14483,
       "likes": 13,
       "stocks": 17
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36616,
+      "views": 36617,
       "likes": 12,
       "stocks": 14
     },
