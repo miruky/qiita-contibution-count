@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:00:41.923Z",
+  "updated_at": "2026-12-20T16:25:34.251Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -285,7 +285,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 522,
+      "views": 524,
       "likes": 1,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 50,
+      "views": 52,
       "likes": 0,
       "stocks": 0
     },
@@ -555,7 +555,7 @@
       "title": "【AWS CloudFormation】Express modeとStandard modeをCloudFrontで比べてみる",
       "url": "https://qiita.com/miruky/items/6099f605af4ff4cedc30",
       "created_at": "2026-09-02T19:12:23+09:00",
-      "views": 385,
+      "views": 386,
       "likes": 0,
       "stocks": 0
     },
@@ -699,7 +699,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126389,
+      "views": 126390,
       "likes": 202,
       "stocks": 150
     },
@@ -708,7 +708,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46816,
+      "views": 46817,
       "likes": 59,
       "stocks": 68
     },
@@ -969,7 +969,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52039,
+      "views": 52040,
       "likes": 144,
       "stocks": 140
     },
@@ -996,7 +996,7 @@
       "title": "「Deploy to AWS」の一言でAIがAWSインフラ構築からデプロイまで完了する時代が来た",
       "url": "https://qiita.com/miruky/items/74af8cae780f50f1a7f8",
       "created_at": "2026-03-25T18:50:55+09:00",
-      "views": 5386,
+      "views": 5387,
       "likes": 12,
       "stocks": 11
     },
@@ -1023,7 +1023,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22485,
+      "views": 22488,
       "likes": 68,
       "stocks": 69
     },
@@ -1059,7 +1059,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21871,
+      "views": 21872,
       "likes": 56,
       "stocks": 72
     },
@@ -1095,7 +1095,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8569,
+      "views": 8570,
       "likes": 20,
       "stocks": 23
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182610,
+      "views": 182611,
       "likes": 555,
       "stocks": 566
     },
@@ -1176,7 +1176,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36610,
+      "views": 36612,
       "likes": 12,
       "stocks": 14
     },
@@ -1284,7 +1284,7 @@
       "title": "【Amazon Connect #5】2025年のAWS re:Inventで発表されたAWS最新のAIエージェント機能、「オーケストレーションタイプ」を使ってみる",
       "url": "https://qiita.com/miruky/items/1b1666032b961c34068c",
       "created_at": "2026-02-28T15:15:49+09:00",
-      "views": 2909,
+      "views": 2910,
       "likes": 2,
       "stocks": 5
     },
