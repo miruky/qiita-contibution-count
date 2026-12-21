@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:01:02.148Z",
+  "updated_at": "2026-12-21T18:23:08.171Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -330,7 +330,7 @@
       "title": "AWS CloudFormationでテンプレートからの構築と更新をやってみましょう（初心者向けAWSハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e566f6215d72278da78f",
       "created_at": "2026-11-04T00:56:19+09:00",
-      "views": 78,
+      "views": 80,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58015,
+      "views": 58017,
       "likes": 129,
       "stocks": 140
     },
@@ -762,7 +762,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145384,
+      "views": 145386,
       "likes": 349,
       "stocks": 448
     },
@@ -771,7 +771,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98338,
+      "views": 98339,
       "likes": 215,
       "stocks": 236
     },
@@ -1077,7 +1077,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21896,
+      "views": 21897,
       "likes": 56,
       "stocks": 72
     },
