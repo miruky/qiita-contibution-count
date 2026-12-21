@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:21:13.291Z",
+  "updated_at": "2026-12-21T19:40:32.372Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -699,7 +699,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135913,
+      "views": 135914,
       "likes": 498,
       "stocks": 402
     },
@@ -753,7 +753,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120736,
+      "views": 120737,
       "likes": 533,
       "stocks": 464
     },
@@ -1140,7 +1140,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2660,
+      "views": 2661,
       "likes": 9,
       "stocks": 9
     },
@@ -1194,7 +1194,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36784,
+      "views": 36785,
       "likes": 12,
       "stocks": 14
     },
@@ -1203,7 +1203,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15502,
+      "views": 15503,
       "likes": 40,
       "stocks": 45
     },
