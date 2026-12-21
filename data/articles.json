@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:21:42.092Z",
+  "updated_at": "2026-12-21T13:40:37.378Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
       "created_at": "2026-11-24T01:25:10+09:00",
-      "views": 99,
+      "views": 101,
       "likes": 1,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
       "created_at": "2026-11-24T01:11:36+09:00",
-      "views": 61,
+      "views": 62,
       "likes": 0,
       "stocks": 0
     },
@@ -303,7 +303,7 @@
       "title": "Amazon Cognitoで学習記録アプリのログイン機能作りをやってみましょう（初心者向けAWSハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/717f77f6cb3f221a3a3f",
       "created_at": "2026-11-04T01:29:14+09:00",
-      "views": 74,
+      "views": 75,
       "likes": 0,
       "stocks": 0
     },
@@ -312,7 +312,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 83,
+      "views": 84,
       "likes": 0,
       "stocks": 0
     },
@@ -537,7 +537,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76174,
+      "views": 76175,
       "likes": 69,
       "stocks": 49
     },
@@ -627,7 +627,7 @@
       "title": "今更だけど、DynamoDBの設計の勘所をサクッとまとめてみた",
       "url": "https://qiita.com/miruky/items/c7beb2fbed6492d195d1",
       "created_at": "2026-08-08T17:58:27+09:00",
-      "views": 10602,
+      "views": 10603,
       "likes": 8,
       "stocks": 15
     },
@@ -825,7 +825,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 20049,
+      "views": 20050,
       "likes": 21,
       "stocks": 21
     },
@@ -897,7 +897,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30447,
+      "views": 30448,
       "likes": 59,
       "stocks": 55
     },
@@ -987,7 +987,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52055,
+      "views": 52056,
       "likes": 144,
       "stocks": 140
     },
@@ -1122,7 +1122,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81581,
+      "views": 81582,
       "likes": 92,
       "stocks": 99
     },
@@ -1194,7 +1194,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36767,
+      "views": 36768,
       "likes": 12,
       "stocks": 14
     },
