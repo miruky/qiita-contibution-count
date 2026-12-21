@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T11:00:46.682Z",
+  "updated_at": "2026-12-21T11:21:23.052Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
       "title": "【Amazon Inspector】脆弱性が見つかったら勝手に直ってほしいので、EC2もLambdaもFargateも自動で直してみた",
       "url": "https://qiita.com/miruky/items/84f899bacc92ec7a94af",
       "created_at": "2026-11-27T00:55:18+09:00",
-      "views": 370,
+      "views": 371,
       "likes": 0,
       "stocks": 0
     },
@@ -15,7 +15,7 @@
       "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
       "created_at": "2026-11-24T01:25:10+09:00",
-      "views": 97,
+      "views": 98,
       "likes": 1,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "microVMでは収まらないエージェントは？Amazon Bedrock AgentCore runtime instancesでEC2の上に載せてみた（Bedrockハンズオン18日目）",
       "url": "https://qiita.com/miruky/items/7dc858453f27f7da125f",
       "created_at": "2026-11-24T01:04:37+09:00",
-      "views": 92,
+      "views": 93,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "手書きのノートもスライドのPDFもナレッジベースへ。Amazon Bedrock Data AutomationとClaudeのパーサーで文字起こしを比べてみた（Bedrockハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/90656f3f2c660b4cc4be",
       "created_at": "2026-11-24T00:02:33+09:00",
-      "views": 117,
+      "views": 118,
       "likes": 1,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "出題する係と採点する係。Strands Agentsで2人のエージェントに仕事を任せてみた（Bedrockハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/c4b299129ae281d1d76f",
       "created_at": "2026-11-23T21:44:53+09:00",
-      "views": 155,
+      "views": 156,
       "likes": 0,
       "stocks": 0
     },
@@ -114,7 +114,7 @@
       "title": "「先月いちばん勉強したのは？」に表から答えさせる。Amazon Bedrock Knowledge BasesとRedshift Serverlessの構造化データの検索（Bedrockハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/a5aa3eae3fb520eb26c9",
       "created_at": "2026-11-23T21:44:50+09:00",
-      "views": 138,
+      "views": 139,
       "likes": 0,
       "stocks": 0
     },
@@ -132,7 +132,7 @@
       "title": "欲しいノートが上位に来ないので、次世代のAmazon OpenSearch Serverlessでハイブリッド検索とリランクを足してみた（Bedrockハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/02a5696a06b11e4c0329",
       "created_at": "2026-11-23T21:44:48+09:00",
-      "views": 154,
+      "views": 155,
       "likes": 0,
       "stocks": 0
     },
@@ -159,7 +159,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 149,
+      "views": 150,
       "likes": 0,
       "stocks": 0
     },
@@ -186,7 +186,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 223,
+      "views": 224,
       "likes": 0,
       "stocks": 0
     },
@@ -213,7 +213,7 @@
       "title": "【これ1本でわかる】AIが動くハーネスの整え方と育て方を、実物のリポジトリでまとめてみた",
       "url": "https://qiita.com/miruky/items/0e16e9ddc811e13d6b04",
       "created_at": "2026-11-16T01:13:39+09:00",
-      "views": 860,
+      "views": 861,
       "likes": 2,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 562,
+      "views": 563,
       "likes": 1,
       "stocks": 0
     },
@@ -276,7 +276,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 454,
+      "views": 455,
       "likes": 0,
       "stocks": 1
     },
@@ -303,7 +303,7 @@
       "title": "Amazon Cognitoで学習記録アプリのログイン機能作りをやってみましょう（初心者向けAWSハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/717f77f6cb3f221a3a3f",
       "created_at": "2026-11-04T01:29:14+09:00",
-      "views": 69,
+      "views": 71,
       "likes": 0,
       "stocks": 0
     },
@@ -312,7 +312,7 @@
       "title": "Amazon S3とAmazon CloudFrontで学習記録アプリの画面公開をやってみましょう（初心者向けAWSハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/b0374108bd14bd99d5c8",
       "created_at": "2026-11-04T01:06:21+09:00",
-      "views": 77,
+      "views": 78,
       "likes": 0,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "Amazon SQSで失敗したメッセージの再処理をやってみましょう（初心者向けAWSハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/3e2bdcfccbc3fb2230ee",
       "created_at": "2026-11-04T00:52:45+09:00",
-      "views": 120,
+      "views": 121,
       "likes": 0,
       "stocks": 0
     },
@@ -393,7 +393,7 @@
       "title": "Amazon API Gatewayで学習記録を返すAPI作りをやってみましょう（初心者向けAWSハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/d9727cbb6b16e7f95868",
       "created_at": "2026-11-04T00:29:09+09:00",
-      "views": 137,
+      "views": 138,
       "likes": 0,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "AWS Systems Manager Session ManagerでEC2への接続をやってみましょう（初心者向けAWSハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/9025096dd5de3fde4b9b",
       "created_at": "2026-11-04T00:23:15+09:00",
-      "views": 138,
+      "views": 139,
       "likes": 0,
       "stocks": 0
     },
@@ -474,7 +474,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 184,
+      "views": 185,
       "likes": 1,
       "stocks": 0
     },
@@ -483,7 +483,7 @@
       "title": "Amazon S3でファイルの保存とダウンロードをやってみましょう（初心者向けAWSハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e6c54b274f62e12e86ed",
       "created_at": "2026-11-04T00:22:31+09:00",
-      "views": 232,
+      "views": 233,
       "likes": 0,
       "stocks": 0
     },
@@ -528,7 +528,7 @@
       "title": "【AWS】ぼくのかんがえた集計の障害と復旧に備えたサーバレス注文受付システム",
       "url": "https://qiita.com/miruky/items/8d4904e11be0be4a56f1",
       "created_at": "2026-10-07T23:47:32+09:00",
-      "views": 332,
+      "views": 333,
       "likes": 0,
       "stocks": 0
     },
@@ -537,7 +537,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76168,
+      "views": 76170,
       "likes": 69,
       "stocks": 49
     },
@@ -654,7 +654,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 52003,
+      "views": 52004,
       "likes": 61,
       "stocks": 78
     },
@@ -708,7 +708,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87439,
+      "views": 87440,
       "likes": 87,
       "stocks": 119
     },
@@ -744,7 +744,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8815,
+      "views": 8816,
       "likes": 17,
       "stocks": 11
     },
@@ -762,7 +762,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145373,
+      "views": 145374,
       "likes": 349,
       "stocks": 448
     },
@@ -924,7 +924,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5123,
+      "views": 5124,
       "likes": 3,
       "stocks": 8
     },
@@ -933,7 +933,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7542,
+      "views": 7543,
       "likes": 2,
       "stocks": 12
     },
@@ -978,7 +978,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6683,
+      "views": 6684,
       "likes": 23,
       "stocks": 16
     },
@@ -1041,7 +1041,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22499,
+      "views": 22502,
       "likes": 68,
       "stocks": 69
     },
@@ -1068,7 +1068,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46967,
+      "views": 46968,
       "likes": 108,
       "stocks": 96
     },
@@ -1113,7 +1113,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8581,
+      "views": 8582,
       "likes": 20,
       "stocks": 23
     },
@@ -1122,7 +1122,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81572,
+      "views": 81574,
       "likes": 92,
       "stocks": 99
     },
@@ -1194,7 +1194,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36749,
+      "views": 36752,
       "likes": 12,
       "stocks": 14
     },
