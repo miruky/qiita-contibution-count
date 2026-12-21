@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:40:31.180Z",
+  "updated_at": "2026-12-21T11:00:46.682Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -681,7 +681,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58004,
+      "views": 58005,
       "likes": 129,
       "stocks": 140
     },
@@ -699,7 +699,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135906,
+      "views": 135907,
       "likes": 498,
       "stocks": 402
     },
@@ -726,7 +726,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46822,
+      "views": 46827,
       "likes": 59,
       "stocks": 68
     },
@@ -789,7 +789,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138681,
+      "views": 138682,
       "likes": 286,
       "stocks": 217
     },
@@ -897,7 +897,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30445,
+      "views": 30447,
       "likes": 59,
       "stocks": 55
     },
@@ -978,7 +978,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6678,
+      "views": 6683,
       "likes": 23,
       "stocks": 16
     },
@@ -987,7 +987,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52053,
+      "views": 52054,
       "likes": 144,
       "stocks": 140
     },
@@ -1041,7 +1041,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22498,
+      "views": 22499,
       "likes": 68,
       "stocks": 69
     },
@@ -1068,7 +1068,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 46965,
+      "views": 46967,
       "likes": 108,
       "stocks": 96
     },
@@ -1194,7 +1194,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36739,
+      "views": 36749,
       "likes": 12,
       "stocks": 14
     },
@@ -1347,7 +1347,7 @@
       "title": "【AWS End User Messaging SMS #4】SMSのサンドボックス解除申請と1$制限の緩和申請方法",
       "url": "https://qiita.com/miruky/items/dcc598438ede59bcd090",
       "created_at": "2026-02-24T18:55:33+09:00",
-      "views": 3186,
+      "views": 3187,
       "likes": 1,
       "stocks": 3
     },
