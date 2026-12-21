@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:21:33.546Z",
+  "updated_at": "2026-12-21T22:40:33.103Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "グラフも描くし、ブラウザも動かす。Amazon Bedrock AgentCoreのCode InterpreterとBrowserを使わせてみた（Bedrockハンズオン22日目）",
       "url": "https://qiita.com/miruky/items/0c10eed52da75be1f2d0",
       "created_at": "2026-11-24T01:32:29+09:00",
-      "views": 12,
+      "views": 14,
       "likes": 0,
       "stocks": 0
     },
@@ -285,7 +285,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 457,
+      "views": 458,
       "likes": 0,
       "stocks": 1
     },
@@ -312,7 +312,7 @@
       "title": "Amazon API GatewayとAWS Lambdaで自分の記録だけ返すAPI作りをやってみましょう（初心者向けAWSハンズオン22日目）",
       "url": "https://qiita.com/miruky/items/cb5e4dea6d587ff30f88",
       "created_at": "2026-11-04T01:29:15+09:00",
-      "views": 24,
+      "views": 28,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "【Ansible】有名だが意外と詳しく知らないIaCツール、Ansibleとは？ハンズオンもしてみよう",
       "url": "https://qiita.com/miruky/items/13e3ae235d9a97b99710",
       "created_at": "2026-07-10T20:28:23+09:00",
-      "views": 1700,
+      "views": 1702,
       "likes": 2,
       "stocks": 2
     },
@@ -726,7 +726,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87442,
+      "views": 87443,
       "likes": 87,
       "stocks": 119
     },
@@ -798,7 +798,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 123990,
+      "views": 123991,
       "likes": 259,
       "stocks": 283
     },
@@ -807,7 +807,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138686,
+      "views": 138687,
       "likes": 286,
       "stocks": 217
     },
@@ -888,7 +888,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 12969,
+      "views": 12970,
       "likes": 14,
       "stocks": 9
     },
@@ -897,7 +897,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4867,
+      "views": 4868,
       "likes": 11,
       "stocks": 9
     },
@@ -1131,7 +1131,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8586,
+      "views": 8587,
       "likes": 20,
       "stocks": 23
     },
@@ -1203,7 +1203,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35136,
+      "views": 35137,
       "likes": 59,
       "stocks": 55
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36791,
+      "views": 36794,
       "likes": 12,
       "stocks": 14
     },
@@ -1239,7 +1239,7 @@
       "title": "【Amazon Lex #2】Lexボットでインテント・スロット・発話を設計してみよう",
       "url": "https://qiita.com/miruky/items/8ba48610f8c26b53ad14",
       "created_at": "2026-03-10T22:20:01+09:00",
-      "views": 1361,
+      "views": 1362,
       "likes": 0,
       "stocks": 4
     },
