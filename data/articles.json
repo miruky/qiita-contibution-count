@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:40:38.052Z",
+  "updated_at": "2026-12-22T10:00:50.659Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -114,7 +114,7 @@
       "title": "ベクトルストアのことは考えたくない。Amazon Bedrock Managed Knowledge Baseに丸ごと任せたらどこまで楽になる？（Bedrockハンズオン12日目）",
       "url": "https://qiita.com/miruky/items/10aff7fc20a1414a8d9a",
       "created_at": "2026-11-23T21:44:51+09:00",
-      "views": 139,
+      "views": 140,
       "likes": 0,
       "stocks": 0
     },
@@ -258,7 +258,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 354,
+      "views": 356,
       "likes": 4,
       "stocks": 0
     },
@@ -393,7 +393,7 @@
       "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
       "created_at": "2026-11-04T00:41:43+09:00",
-      "views": 138,
+      "views": 140,
       "likes": 0,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "AWS Lambdaで学習時間の計算をやってみましょう（初心者向けAWSハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/0be2e5943b1ef15922bb",
       "created_at": "2026-11-04T00:23:17+09:00",
-      "views": 167,
+      "views": 168,
       "likes": 0,
       "stocks": 0
     },
@@ -555,7 +555,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76215,
+      "views": 76216,
       "likes": 69,
       "stocks": 49
     },
@@ -735,7 +735,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126433,
+      "views": 126434,
       "likes": 202,
       "stocks": 150
     },
@@ -897,7 +897,7 @@
       "title": "AIが脆弱性を見つけ、AIが脆弱性を突く時代ですね",
       "url": "https://qiita.com/miruky/items/9e829b29c07f0f03dd4e",
       "created_at": "2026-04-07T00:06:43+09:00",
-      "views": 4869,
+      "views": 4870,
       "likes": 11,
       "stocks": 9
     },
@@ -951,7 +951,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7578,
+      "views": 7579,
       "likes": 2,
       "stocks": 12
     },
@@ -1086,7 +1086,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47078,
+      "views": 47080,
       "likes": 108,
       "stocks": 96
     },
@@ -1113,7 +1113,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6323,
+      "views": 6326,
       "likes": 10,
       "stocks": 10
     },
@@ -1131,7 +1131,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8606,
+      "views": 8607,
       "likes": 20,
       "stocks": 23
     },
@@ -1140,7 +1140,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 81737,
+      "views": 81739,
       "likes": 92,
       "stocks": 99
     },
@@ -1194,7 +1194,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182701,
+      "views": 182702,
       "likes": 555,
       "stocks": 566
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 36905,
+      "views": 36907,
       "likes": 12,
       "stocks": 14
     },
@@ -1284,7 +1284,7 @@
       "title": "【Amazon Bedrock #4】Bedrock Agentsで業務を自動化するAIエージェントを作ってみる",
       "url": "https://qiita.com/miruky/items/ba487b748831b4f8ae62",
       "created_at": "2026-03-05T19:56:16+09:00",
-      "views": 2454,
+      "views": 2455,
       "likes": 0,
       "stocks": 3
     },
