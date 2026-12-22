@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:40:43.281Z",
+  "updated_at": "2026-12-22T20:00:41.666Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -240,7 +240,7 @@
       "title": "【やさしく】CORSについて理解する",
       "url": "https://qiita.com/miruky/items/09cdd3d53bc9e96e92ce",
       "created_at": "2026-11-09T23:04:54+09:00",
-      "views": 517,
+      "views": 518,
       "likes": 0,
       "stocks": 1
     },
@@ -294,7 +294,7 @@
       "title": "noreplyでノーモアクライ。返信もワンクリック解除も受け取れる通知メールをblastengineで作る",
       "url": "https://qiita.com/miruky/items/ac3fc2989ed65ee07989",
       "created_at": "2026-11-05T10:09:15+09:00",
-      "views": 130,
+      "views": 131,
       "likes": 0,
       "stocks": 0
     },
@@ -807,7 +807,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138709,
+      "views": 138710,
       "likes": 286,
       "stocks": 217
     },
@@ -834,7 +834,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105104,
+      "views": 105105,
       "likes": 158,
       "stocks": 193
     },
@@ -1059,7 +1059,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22519,
+      "views": 22520,
       "likes": 68,
       "stocks": 69
     },
@@ -1356,7 +1356,7 @@
       "title": "【Amazon Connect #1】AIコンタクトセンターを構築できるサービス、Amazon Connectとは？",
       "url": "https://qiita.com/miruky/items/73b021d6ad5c83124665",
       "created_at": "2026-02-24T21:50:13+09:00",
-      "views": 2732,
+      "views": 2733,
       "likes": 2,
       "stocks": 4
     },
@@ -1365,7 +1365,7 @@
       "title": "【AWS End User Messaging SMS #4】SMSのサンドボックス解除申請と1$制限の緩和申請方法",
       "url": "https://qiita.com/miruky/items/dcc598438ede59bcd090",
       "created_at": "2026-02-24T18:55:33+09:00",
-      "views": 3196,
+      "views": 3197,
       "likes": 1,
       "stocks": 3
     },
@@ -1374,7 +1374,7 @@
       "title": "【AWS End User Messaging SMS #3】実務に沿ったアーキテクチャを作成し、実践してみる",
       "url": "https://qiita.com/miruky/items/4703927c6d699d741715",
       "created_at": "2026-02-23T19:42:58+09:00",
-      "views": 4323,
+      "views": 4324,
       "likes": 3,
       "stocks": 5
     },
@@ -1383,7 +1383,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 11094,
+      "views": 11095,
       "likes": 9,
       "stocks": 11
     },
@@ -1392,7 +1392,7 @@
       "title": "【AWS End User Messaging SMS #2】AWSマネジメントコンソール or Lambdaで手軽にSMS送信テストをする方法",
       "url": "https://qiita.com/miruky/items/307b2c740a38ebf970f0",
       "created_at": "2026-02-23T11:13:56+09:00",
-      "views": 1444,
+      "views": 1445,
       "likes": 0,
       "stocks": 4
     },
@@ -1401,7 +1401,7 @@
       "title": "【AWS End User Messaging SMS #1】SMS送信の新たな選択肢、AWS End User Messaging SMSとは？",
       "url": "https://qiita.com/miruky/items/9c38108e61062301630c",
       "created_at": "2026-02-22T18:10:25+09:00",
-      "views": 4712,
+      "views": 4713,
       "likes": 2,
       "stocks": 4
     },
