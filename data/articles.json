@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:40:32.610Z",
+  "updated_at": "2026-12-22T17:00:43.187Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -51,7 +51,7 @@
       "title": "microVMでは収まらないエージェントは？Amazon Bedrock AgentCore runtime instancesでEC2の上に載せてみた（Bedrockハンズオン18日目）",
       "url": "https://qiita.com/miruky/items/7dc858453f27f7da125f",
       "created_at": "2026-11-24T01:04:37+09:00",
-      "views": 97,
+      "views": 98,
       "likes": 0,
       "stocks": 0
     },
@@ -150,7 +150,7 @@
       "title": "自分の学習ノートをAIに調べさせたい。Amazon Bedrock Knowledge BasesとS3 Vectorsで作って、答えの出どころまで確かめてみた（Bedrockハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/6576d8026c09e5a54501",
       "created_at": "2026-11-23T21:44:47+09:00",
-      "views": 151,
+      "views": 152,
       "likes": 0,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "インフラエンジニアのためのGo言語入門",
       "url": "https://qiita.com/miruky/items/972687e62d93d865f981",
       "created_at": "2026-10-27T22:08:54+09:00",
-      "views": 548,
+      "views": 549,
       "likes": 1,
       "stocks": 0
     },
@@ -699,7 +699,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58037,
+      "views": 58038,
       "likes": 129,
       "stocks": 140
     },
@@ -717,7 +717,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135939,
+      "views": 135940,
       "likes": 498,
       "stocks": 402
     },
@@ -726,7 +726,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87465,
+      "views": 87466,
       "likes": 87,
       "stocks": 119
     },
@@ -744,7 +744,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46851,
+      "views": 46852,
       "likes": 59,
       "stocks": 68
     },
@@ -798,7 +798,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124021,
+      "views": 124022,
       "likes": 259,
       "stocks": 283
     },
