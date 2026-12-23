@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:21:42.374Z",
+  "updated_at": "2026-12-23T05:40:40.731Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -33,7 +33,7 @@
       "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
       "created_at": "2026-11-24T01:25:10+09:00",
-      "views": 137,
+      "views": 138,
       "likes": 1,
       "stocks": 0
     },
@@ -213,7 +213,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 301,
+      "views": 302,
       "likes": 0,
       "stocks": 0
     },
@@ -240,7 +240,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2160,
+      "views": 2161,
       "likes": 0,
       "stocks": 1
     },
@@ -249,7 +249,7 @@
       "title": "【やさしく】CORSについて理解する",
       "url": "https://qiita.com/miruky/items/09cdd3d53bc9e96e92ce",
       "created_at": "2026-11-09T23:04:54+09:00",
-      "views": 522,
+      "views": 525,
       "likes": 0,
       "stocks": 1
     },
@@ -330,7 +330,7 @@
       "title": "Amazon API GatewayとAWS Lambdaで自分の記録だけ返すAPI作りをやってみましょう（初心者向けAWSハンズオン22日目）",
       "url": "https://qiita.com/miruky/items/cb5e4dea6d587ff30f88",
       "created_at": "2026-11-04T01:29:15+09:00",
-      "views": 75,
+      "views": 76,
       "likes": 0,
       "stocks": 0
     },
@@ -375,7 +375,7 @@
       "title": "AWS Step Functionsで条件分岐するワークフロー作りをやってみましょう（初心者向けAWSハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/69723aae5232a91e17f7",
       "created_at": "2026-11-04T00:52:46+09:00",
-      "views": 123,
+      "views": 124,
       "likes": 0,
       "stocks": 0
     },
@@ -474,7 +474,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 152,
+      "views": 153,
       "likes": 0,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "Amazon S3でファイルの保存とダウンロードをやってみましょう（初心者向けAWSハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e6c54b274f62e12e86ed",
       "created_at": "2026-11-04T00:22:31+09:00",
-      "views": 240,
+      "views": 241,
       "likes": 0,
       "stocks": 0
     },
@@ -573,7 +573,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76257,
+      "views": 76258,
       "likes": 69,
       "stocks": 49
     },
@@ -600,7 +600,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 1174,
+      "views": 1175,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "【小ネタ】芸能人のXポスト時刻が1992年に飛んだ？整数オーバーフローが起こす時刻バグ",
       "url": "https://qiita.com/miruky/items/4be4d7e683632ba8c396",
       "created_at": "2026-07-23T23:58:14+09:00",
-      "views": 14680,
+      "views": 14681,
       "likes": 14,
       "stocks": 12
     },
@@ -717,7 +717,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58041,
+      "views": 58044,
       "likes": 129,
       "stocks": 140
     },
@@ -762,7 +762,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46857,
+      "views": 46858,
       "likes": 59,
       "stocks": 68
     },
@@ -807,7 +807,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98367,
+      "views": 98368,
       "likes": 215,
       "stocks": 236
     },
@@ -933,7 +933,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30488,
+      "views": 30489,
       "likes": 59,
       "stocks": 55
     },
@@ -969,7 +969,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7597,
+      "views": 7598,
       "likes": 2,
       "stocks": 12
     },
@@ -1149,7 +1149,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8615,
+      "views": 8616,
       "likes": 20,
       "stocks": 23
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182744,
+      "views": 182745,
       "likes": 555,
       "stocks": 566
     },
@@ -1230,7 +1230,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37016,
+      "views": 37021,
       "likes": 12,
       "stocks": 14
     },
@@ -1239,7 +1239,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15535,
+      "views": 15538,
       "likes": 40,
       "stocks": 45
     },
@@ -1419,7 +1419,7 @@
       "title": "【AWS End User Messaging SMS #1】SMS送信の新たな選択肢、AWS End User Messaging SMSとは？",
       "url": "https://qiita.com/miruky/items/9c38108e61062301630c",
       "created_at": "2026-02-22T18:10:25+09:00",
-      "views": 4721,
+      "views": 4722,
       "likes": 2,
       "stocks": 4
     },
