@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:40:29.257Z",
+  "updated_at": "2026-12-23T21:00:49.604Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 137,
+      "views": 138,
       "likes": 1,
       "stocks": 0
     },
@@ -1005,7 +1005,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 4015,
+      "views": 4016,
       "likes": 6,
       "stocks": 8
     },
