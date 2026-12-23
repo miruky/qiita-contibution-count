@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:22:10.991Z",
+  "updated_at": "2026-12-23T13:40:36.099Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -267,7 +267,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 380,
+      "views": 382,
       "likes": 4,
       "stocks": 0
     },
@@ -321,7 +321,7 @@
       "title": "Amazon SQSとAWS Lambdaで学習記録のCSV出力をやってみましょう（初心者向けAWSハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/ed8cfb48ce8a06a8d0f7",
       "created_at": "2026-11-04T01:29:16+09:00",
-      "views": 73,
+      "views": 74,
       "likes": 1,
       "stocks": 0
     },
@@ -438,7 +438,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 166,
+      "views": 171,
       "likes": 0,
       "stocks": 0
     },
@@ -573,7 +573,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76269,
+      "views": 76270,
       "likes": 69,
       "stocks": 49
     },
@@ -762,7 +762,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46868,
+      "views": 46869,
       "likes": 59,
       "stocks": 68
     },
@@ -789,7 +789,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120835,
+      "views": 120836,
       "likes": 533,
       "stocks": 464
     },
@@ -969,7 +969,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7605,
+      "views": 7607,
       "likes": 2,
       "stocks": 12
     },
@@ -1050,7 +1050,7 @@
       "title": "「Deploy to AWS」の一言でAIがAWSインフラ構築からデプロイまで完了する時代が来た",
       "url": "https://qiita.com/miruky/items/74af8cae780f50f1a7f8",
       "created_at": "2026-03-25T18:50:55+09:00",
-      "views": 5410,
+      "views": 5412,
       "likes": 12,
       "stocks": 11
     },
@@ -1068,7 +1068,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5080,
+      "views": 5081,
       "likes": 22,
       "stocks": 15
     },
@@ -1104,7 +1104,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47168,
+      "views": 47169,
       "likes": 109,
       "stocks": 97
     },
@@ -1230,7 +1230,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37074,
+      "views": 37080,
       "likes": 12,
       "stocks": 14
     },
@@ -1329,7 +1329,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3667,
+      "views": 3668,
       "likes": 1,
       "stocks": 3
     },
@@ -1356,7 +1356,7 @@
       "title": "【Amazon Connect #3】自然言語×Bedrockナレッジベース（RAG）を用いた本格的なAIコンタクトセンターを構築してみる",
       "url": "https://qiita.com/miruky/items/63bf639c3f1e1356bccb",
       "created_at": "2026-02-26T18:38:56+09:00",
-      "views": 2454,
+      "views": 2455,
       "likes": 0,
       "stocks": 3
     },
