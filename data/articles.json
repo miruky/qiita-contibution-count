@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:00:44.420Z",
+  "updated_at": "2026-12-23T17:21:42.527Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -150,7 +150,7 @@
       "title": "欲しいノートが上位に来ないので、次世代のAmazon OpenSearch Serverlessでハイブリッド検索とリランクを足してみた（Bedrockハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/02a5696a06b11e4c0329",
       "created_at": "2026-11-23T21:44:48+09:00",
-      "views": 160,
+      "views": 161,
       "likes": 0,
       "stocks": 0
     },
@@ -321,7 +321,7 @@
       "title": "Amazon SQSとAWS Lambdaで学習記録のCSV出力をやってみましょう（初心者向けAWSハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/ed8cfb48ce8a06a8d0f7",
       "created_at": "2026-11-04T01:29:16+09:00",
-      "views": 130,
+      "views": 131,
       "likes": 1,
       "stocks": 0
     },
@@ -465,7 +465,7 @@
       "title": "AWS Lambdaで学習時間の計算をやってみましょう（初心者向けAWSハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/0be2e5943b1ef15922bb",
       "created_at": "2026-11-04T00:23:17+09:00",
-      "views": 170,
+      "views": 171,
       "likes": 0,
       "stocks": 0
     },
@@ -528,7 +528,7 @@
       "title": "【AWS】GitHub ActionsでCI/CDを実現する方法について",
       "url": "https://qiita.com/miruky/items/140bd48eda4b5f324353",
       "created_at": "2026-11-03T21:41:55+09:00",
-      "views": 376,
+      "views": 377,
       "likes": 0,
       "stocks": 1
     },
@@ -879,7 +879,7 @@
       "title": "【S3 Files】S3バケットをそのままマウントできる新機能「S3 Files」の仕組みと使い方",
       "url": "https://qiita.com/miruky/items/950169db886545fe8bef",
       "created_at": "2026-04-09T23:19:51+09:00",
-      "views": 7648,
+      "views": 7649,
       "likes": 5,
       "stocks": 7
     },
@@ -1032,7 +1032,7 @@
       "title": "Anthropicの研究によれば、「AIコーディングツールは開発者を退化させている」らしい？",
       "url": "https://qiita.com/miruky/items/c4a4928e4d3862e35c7c",
       "created_at": "2026-03-26T09:05:50+09:00",
-      "views": 15602,
+      "views": 15603,
       "likes": 34,
       "stocks": 23
     },
@@ -1320,7 +1320,7 @@
       "title": "【Amazon Bedrock #2】Claudeをプレイグラウンドで試してみよう",
       "url": "https://qiita.com/miruky/items/eafdc2ea5b9738f9152a",
       "created_at": "2026-03-03T21:32:27+09:00",
-      "views": 3285,
+      "views": 3286,
       "likes": 0,
       "stocks": 4
     },
@@ -1401,7 +1401,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 11109,
+      "views": 11110,
       "likes": 9,
       "stocks": 11
     },
