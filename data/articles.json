@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:21:21.782Z",
+  "updated_at": "2026-12-23T21:40:35.101Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 139,
+      "views": 140,
       "likes": 1,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "グラフも描くし、ブラウザも動かす。Amazon Bedrock AgentCoreのCode InterpreterとBrowserを使わせてみた（Bedrockハンズオン22日目）",
       "url": "https://qiita.com/miruky/items/0c10eed52da75be1f2d0",
       "created_at": "2026-11-24T01:32:29+09:00",
-      "views": 87,
+      "views": 88,
       "likes": 1,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
       "created_at": "2026-11-24T01:25:10+09:00",
-      "views": 155,
+      "views": 156,
       "likes": 1,
       "stocks": 0
     },
@@ -276,7 +276,7 @@
       "title": "「キャッシュを消してください」と言われて、私はブラウザの何を消していたのか",
       "url": "https://qiita.com/miruky/items/e1be0f31dc298765f5b4",
       "created_at": "2026-11-06T20:48:12+09:00",
-      "views": 234,
+      "views": 236,
       "likes": 1,
       "stocks": 0
     },
@@ -582,7 +582,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 9104,
+      "views": 9105,
       "likes": 6,
       "stocks": 7
     },
@@ -1014,7 +1014,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6701,
+      "views": 6702,
       "likes": 23,
       "stocks": 16
     },
@@ -1023,7 +1023,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52091,
+      "views": 52092,
       "likes": 144,
       "stocks": 140
     },
@@ -1041,7 +1041,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45944,
+      "views": 45946,
       "likes": 169,
       "stocks": 188
     },
@@ -1149,7 +1149,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8621,
+      "views": 8622,
       "likes": 20,
       "stocks": 23
     },
@@ -1221,7 +1221,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35169,
+      "views": 35170,
       "likes": 59,
       "stocks": 55
     },
@@ -1329,7 +1329,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3668,
+      "views": 3669,
       "likes": 1,
       "stocks": 3
     },
