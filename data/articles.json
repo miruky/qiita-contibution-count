@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:24:01.303Z",
+  "updated_at": "2026-12-23T18:40:42.952Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -276,7 +276,7 @@
       "title": "「キャッシュを消してください」と言われて、私はブラウザの何を消していたのか",
       "url": "https://qiita.com/miruky/items/e1be0f31dc298765f5b4",
       "created_at": "2026-11-06T20:48:12+09:00",
-      "views": 231,
+      "views": 233,
       "likes": 1,
       "stocks": 0
     },
@@ -438,7 +438,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 173,
+      "views": 174,
       "likes": 0,
       "stocks": 0
     },
@@ -582,7 +582,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 9102,
+      "views": 9103,
       "likes": 6,
       "stocks": 7
     },
@@ -753,7 +753,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126458,
+      "views": 126459,
       "likes": 202,
       "stocks": 150
     },
@@ -1185,7 +1185,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 63132,
+      "views": 63133,
       "likes": 235,
       "stocks": 236
     },
@@ -1419,7 +1419,7 @@
       "title": "【AWS End User Messaging SMS #1】SMS送信の新たな選択肢、AWS End User Messaging SMSとは？",
       "url": "https://qiita.com/miruky/items/9c38108e61062301630c",
       "created_at": "2026-02-22T18:10:25+09:00",
-      "views": 4727,
+      "views": 4728,
       "likes": 2,
       "stocks": 4
     },
