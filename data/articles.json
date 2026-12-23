@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:40:33.073Z",
+  "updated_at": "2026-12-23T17:00:44.420Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -321,7 +321,7 @@
       "title": "Amazon SQSとAWS Lambdaで学習記録のCSV出力をやってみましょう（初心者向けAWSハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/ed8cfb48ce8a06a8d0f7",
       "created_at": "2026-11-04T01:29:16+09:00",
-      "views": 129,
+      "views": 130,
       "likes": 1,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "Amazon Cognitoで学習記録アプリのログイン機能作りをやってみましょう（初心者向けAWSハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/717f77f6cb3f221a3a3f",
       "created_at": "2026-11-04T01:29:14+09:00",
-      "views": 126,
+      "views": 127,
       "likes": 0,
       "stocks": 0
     },
@@ -744,7 +744,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87502,
+      "views": 87504,
       "likes": 87,
       "stocks": 119
     },
@@ -1050,7 +1050,7 @@
       "title": "「Deploy to AWS」の一言でAIがAWSインフラ構築からデプロイまで完了する時代が来た",
       "url": "https://qiita.com/miruky/items/74af8cae780f50f1a7f8",
       "created_at": "2026-03-25T18:50:55+09:00",
-      "views": 5413,
+      "views": 5414,
       "likes": 12,
       "stocks": 11
     },
@@ -1122,7 +1122,7 @@
       "title": "【AWS】Strands Agents、GitHubスター数5300超のOSSをまとめてみた",
       "url": "https://qiita.com/miruky/items/304f6f49f46b30125889",
       "created_at": "2026-03-20T09:07:33+09:00",
-      "views": 4830,
+      "views": 4831,
       "likes": 10,
       "stocks": 14
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182770,
+      "views": 182771,
       "likes": 555,
       "stocks": 566
     },
@@ -1428,7 +1428,7 @@
       "title": "【25卒AWS12冠】新卒1年目が6ヶ月でAWS12冠を達成した話",
       "url": "https://qiita.com/miruky/items/3e9c8ea48085c6e5f978",
       "created_at": "2026-02-22T11:47:45+09:00",
-      "views": 7880,
+      "views": 7881,
       "likes": 32,
       "stocks": 21
     }
