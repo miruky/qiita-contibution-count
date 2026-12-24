@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:40:29.170Z",
+  "updated_at": "2026-12-24T16:00:51.127Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "学習コーチの答えは何点？Amazon Bedrock AgentCore Evaluationsで50回分を採点し、オンライン評価も回してみた（Bedrockハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/99a58be57d0778cbaac2",
       "created_at": "2026-11-24T01:48:06+09:00",
-      "views": 80,
+      "views": 81,
       "likes": 1,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 166,
+      "views": 167,
       "likes": 2,
       "stocks": 0
     },
@@ -276,7 +276,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 394,
+      "views": 395,
       "likes": 4,
       "stocks": 0
     },
@@ -330,7 +330,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 80,
+      "views": 81,
       "likes": 2,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "Amazon SQSとAWS Lambdaで学習記録のCSV出力をやってみましょう（初心者向けAWSハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/ed8cfb48ce8a06a8d0f7",
       "created_at": "2026-11-04T01:29:16+09:00",
-      "views": 169,
+      "views": 170,
       "likes": 1,
       "stocks": 0
     },
@@ -753,7 +753,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 135985,
+      "views": 135987,
       "likes": 498,
       "stocks": 402
     },
@@ -807,7 +807,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120896,
+      "views": 120897,
       "likes": 533,
       "stocks": 464
     },
@@ -816,7 +816,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145521,
+      "views": 145522,
       "likes": 349,
       "stocks": 448
     },
@@ -1122,7 +1122,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47251,
+      "views": 47252,
       "likes": 109,
       "stocks": 97
     },
@@ -1248,7 +1248,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37241,
+      "views": 37243,
       "likes": 12,
       "stocks": 14
     },
@@ -1392,7 +1392,7 @@
       "title": "【Amazon Connect #1】AIコンタクトセンターを構築できるサービス、Amazon Connectとは？",
       "url": "https://qiita.com/miruky/items/73b021d6ad5c83124665",
       "created_at": "2026-02-24T21:50:13+09:00",
-      "views": 2736,
+      "views": 2737,
       "likes": 2,
       "stocks": 4
     },
