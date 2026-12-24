@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:00:55.095Z",
+  "updated_at": "2026-12-24T23:21:02.042Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "stocks": 0
     },
@@ -114,7 +114,7 @@
       "title": "手書きのノートもスライドのPDFもナレッジベースへ。Amazon Bedrock Data AutomationとClaudeのパーサーで文字起こしを比べてみた（Bedrockハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/90656f3f2c660b4cc4be",
       "created_at": "2026-11-24T00:02:33+09:00",
-      "views": 129,
+      "views": 130,
       "likes": 1,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "【やさしく】CORSについて理解する",
       "url": "https://qiita.com/miruky/items/09cdd3d53bc9e96e92ce",
       "created_at": "2026-11-09T23:04:54+09:00",
-      "views": 527,
+      "views": 528,
       "likes": 0,
       "stocks": 1
     },
@@ -348,7 +348,7 @@
       "title": "Amazon CloudWatchで学習記録アプリの監視と障害復旧をやってみましょう（初心者向けAWSハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/6fca23002368d067671a",
       "created_at": "2026-11-04T01:29:22+09:00",
-      "views": 35,
+      "views": 37,
       "likes": 0,
       "stocks": 0
     },
@@ -546,7 +546,7 @@
       "title": "Amazon VPCで自分専用のネットワーク作りをやってみましょう（初心者向けAWSハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/95c46d7b0b99b28fde5d",
       "created_at": "2026-11-04T00:23:13+09:00",
-      "views": 185,
+      "views": 186,
       "likes": 0,
       "stocks": 0
     },
@@ -627,7 +627,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 9113,
+      "views": 9114,
       "likes": 6,
       "stocks": 7
     },
@@ -816,7 +816,7 @@
       "title": "Amazon ConnectフローのJSON差分を、Mermaid図で可視化して確認作業を快適にしましょう",
       "url": "https://qiita.com/miruky/items/3081a948a427ad2b071d",
       "created_at": "2026-05-31T00:20:27+09:00",
-      "views": 1604,
+      "views": 1605,
       "likes": 0,
       "stocks": 0
     },
@@ -834,7 +834,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120898,
+      "views": 120900,
       "likes": 533,
       "stocks": 464
     },
@@ -843,7 +843,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145524,
+      "views": 145526,
       "likes": 349,
       "stocks": 448
     },
@@ -933,7 +933,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14839,
+      "views": 14841,
       "likes": 33,
       "stocks": 37
     },
@@ -1014,7 +1014,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7643,
+      "views": 7645,
       "likes": 2,
       "stocks": 12
     },
@@ -1059,7 +1059,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6707,
+      "views": 6708,
       "likes": 23,
       "stocks": 16
     },
@@ -1167,7 +1167,7 @@
       "title": "【AWS】Strands Agents、GitHubスター数5300超のOSSをまとめてみた",
       "url": "https://qiita.com/miruky/items/304f6f49f46b30125889",
       "created_at": "2026-03-20T09:07:33+09:00",
-      "views": 4834,
+      "views": 4836,
       "likes": 10,
       "stocks": 14
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37260,
+      "views": 37262,
       "likes": 12,
       "stocks": 14
     },
