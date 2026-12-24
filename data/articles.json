@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:00:47.986Z",
+  "updated_at": "2026-12-24T22:21:24.765Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -8,6 +8,15 @@
       "created_at": "2026-11-27T00:55:18+09:00",
       "views": 400,
       "likes": 1,
+      "stocks": 0
+    },
+    {
+      "id": "b0e90f7b04a05481adb4",
+      "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
+      "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
+      "created_at": "2026-11-24T01:56:40+09:00",
+      "views": 15,
+      "likes": 0,
       "stocks": 0
     },
     {
@@ -69,7 +78,7 @@
       "title": "microVMでは収まらないエージェントは？Amazon Bedrock AgentCore runtime instancesでEC2の上に載せてみた（Bedrockハンズオン18日目）",
       "url": "https://qiita.com/miruky/items/7dc858453f27f7da125f",
       "created_at": "2026-11-24T01:04:37+09:00",
-      "views": 109,
+      "views": 110,
       "likes": 0,
       "stocks": 0
     },
@@ -281,6 +290,15 @@
       "stocks": 0
     },
     {
+      "id": "17a95ad2871ed3a1cd1d",
+      "title": "年を越す前にやっておきたい、AWSアカウントの年末の大掃除7選",
+      "url": "https://qiita.com/miruky/items/17a95ad2871ed3a1cd1d",
+      "created_at": "2026-11-08T00:08:40+09:00",
+      "views": 30,
+      "likes": 0,
+      "stocks": 0
+    },
+    {
       "id": "e1be0f31dc298765f5b4",
       "title": "「キャッシュを消してください」と言われて、私はブラウザの何を消していたのか",
       "url": "https://qiita.com/miruky/items/e1be0f31dc298765f5b4",
@@ -323,6 +341,15 @@
       "created_at": "2026-11-05T10:09:13+09:00",
       "views": 606,
       "likes": 2,
+      "stocks": 0
+    },
+    {
+      "id": "6fca23002368d067671a",
+      "title": "Amazon CloudWatchで学習記録アプリの監視と障害復旧をやってみましょう（初心者向けAWSハンズオン25日目）",
+      "url": "https://qiita.com/miruky/items/6fca23002368d067671a",
+      "created_at": "2026-11-04T01:29:22+09:00",
+      "views": 26,
+      "likes": 0,
       "stocks": 0
     },
     {
@@ -735,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58078,
+      "views": 58079,
       "likes": 129,
       "stocks": 140
     },
@@ -906,7 +933,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14837,
+      "views": 14839,
       "likes": 33,
       "stocks": 37
     },
@@ -942,7 +969,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7757,
+      "views": 7759,
       "likes": 8,
       "stocks": 11
     },
@@ -1041,7 +1068,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52117,
+      "views": 52118,
       "likes": 144,
       "stocks": 140
     },
@@ -1176,7 +1203,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 82146,
+      "views": 82149,
       "likes": 92,
       "stocks": 99
     },
@@ -1230,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182823,
+      "views": 182824,
       "likes": 555,
       "stocks": 566
     },
