@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:00:44.738Z",
+  "updated_at": "2026-12-24T20:21:38.256Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -213,7 +213,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 231,
+      "views": 232,
       "likes": 0,
       "stocks": 0
     },
@@ -276,7 +276,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 398,
+      "views": 399,
       "likes": 4,
       "stocks": 0
     },
@@ -663,7 +663,7 @@
       "title": "【Amazon DynamoDB】マネジメントコンソールだけでベクトル検索を試す",
       "url": "https://qiita.com/miruky/items/1f999dad887cf0368e65",
       "created_at": "2026-08-13T23:17:34+09:00",
-      "views": 460,
+      "views": 461,
       "likes": 0,
       "stocks": 1
     },
@@ -780,7 +780,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46894,
+      "views": 46895,
       "likes": 59,
       "stocks": 68
     },
@@ -834,7 +834,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124122,
+      "views": 124123,
       "likes": 260,
       "stocks": 283
     },
@@ -843,7 +843,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138751,
+      "views": 138752,
       "likes": 286,
       "stocks": 217
     },
@@ -951,7 +951,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30549,
+      "views": 30550,
       "likes": 59,
       "stocks": 55
     },
@@ -1374,7 +1374,7 @@
       "title": "【Amazon Connect #3】自然言語×Bedrockナレッジベース（RAG）を用いた本格的なAIコンタクトセンターを構築してみる",
       "url": "https://qiita.com/miruky/items/63bf639c3f1e1356bccb",
       "created_at": "2026-02-26T18:38:56+09:00",
-      "views": 2460,
+      "views": 2461,
       "likes": 0,
       "stocks": 3
     },
