@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:21:02.222Z",
+  "updated_at": "2026-12-24T21:40:31.210Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -258,7 +258,7 @@
       "title": "【やさしく】CORSについて理解する",
       "url": "https://qiita.com/miruky/items/09cdd3d53bc9e96e92ce",
       "created_at": "2026-11-09T23:04:54+09:00",
-      "views": 526,
+      "views": 527,
       "likes": 0,
       "stocks": 1
     },
@@ -978,7 +978,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5187,
+      "views": 5188,
       "likes": 3,
       "stocks": 8
     },
@@ -1194,7 +1194,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2692,
+      "views": 2693,
       "likes": 9,
       "stocks": 9
     },
