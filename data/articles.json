@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:40:30.648Z",
+  "updated_at": "2026-12-25T17:00:52.956Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -366,7 +366,7 @@
       "title": "Amazon SQSとAWS Lambdaで学習記録のCSV出力をやってみましょう（初心者向けAWSハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/ed8cfb48ce8a06a8d0f7",
       "created_at": "2026-11-04T01:29:16+09:00",
-      "views": 191,
+      "views": 192,
       "likes": 1,
       "stocks": 0
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58087,
+      "views": 58088,
       "likes": 129,
       "stocks": 140
     },
@@ -1266,7 +1266,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35193,
+      "views": 35194,
       "likes": 59,
       "stocks": 55
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37394,
+      "views": 37397,
       "likes": 12,
       "stocks": 14
     },
@@ -1320,7 +1320,7 @@
       "title": "【Amazon Bedrock #7】AgentCore応用編！Stateful Runtimeとメモリ機能で高度なエージェントを実現する",
       "url": "https://qiita.com/miruky/items/739be976519c97b17500",
       "created_at": "2026-03-09T09:54:05+09:00",
-      "views": 2868,
+      "views": 2869,
       "likes": 1,
       "stocks": 5
     },
