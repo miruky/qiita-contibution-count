@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:00:56.244Z",
+  "updated_at": "2026-12-25T18:23:20.695Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 84,
+      "views": 85,
       "likes": 1,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "学習コーチの答えは何点？Amazon Bedrock AgentCore Evaluationsで50回分を採点し、オンライン評価も回してみた（Bedrockハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/99a58be57d0778cbaac2",
       "created_at": "2026-11-24T01:48:06+09:00",
-      "views": 119,
+      "views": 120,
       "likes": 1,
       "stocks": 0
     },
@@ -96,7 +96,7 @@
       "title": "設定を書くだけでエージェントが動く？Amazon Bedrock AgentCore harnessで学習コーチを作ってみた（Bedrockハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/64e9753a718d962d07c4",
       "created_at": "2026-11-24T00:49:08+09:00",
-      "views": 120,
+      "views": 121,
       "likes": 0,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "年を越す前にやっておきたい、AWSアカウントの年末の大掃除7選",
       "url": "https://qiita.com/miruky/items/17a95ad2871ed3a1cd1d",
       "created_at": "2026-11-08T00:08:40+09:00",
-      "views": 103,
+      "views": 104,
       "likes": 1,
       "stocks": 0
     },
@@ -312,7 +312,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 610,
+      "views": 611,
       "likes": 1,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "Amazon CloudWatchで学習記録アプリの監視と障害復旧をやってみましょう（初心者向けAWSハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/6fca23002368d067671a",
       "created_at": "2026-11-04T01:29:22+09:00",
-      "views": 89,
+      "views": 90,
       "likes": 1,
       "stocks": 0
     },
@@ -492,7 +492,7 @@
       "title": "Amazon DynamoDBで学習記録の保存と検索をやってみましょう（初心者向けAWSハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/edfdc7350071fa802df1",
       "created_at": "2026-11-04T00:23:20+09:00",
-      "views": 170,
+      "views": 171,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "【AWS Step Functions】失敗したステップから再開できるRedriveをさっくりやってみます",
       "url": "https://qiita.com/miruky/items/91af1f34d4019cac3a8c",
       "created_at": "2026-08-15T22:07:54+09:00",
-      "views": 757,
+      "views": 758,
       "likes": 0,
       "stocks": 0
     },
@@ -708,7 +708,7 @@
       "title": "今更だけど、DynamoDBの設計の勘所をサクッとまとめてみた",
       "url": "https://qiita.com/miruky/items/c7beb2fbed6492d195d1",
       "created_at": "2026-08-08T17:58:27+09:00",
-      "views": 10626,
+      "views": 10627,
       "likes": 9,
       "stocks": 15
     },
@@ -843,7 +843,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145560,
+      "views": 145561,
       "likes": 349,
       "stocks": 448
     },
@@ -1086,7 +1086,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 45998,
+      "views": 45999,
       "likes": 169,
       "stocks": 188
     },
@@ -1104,7 +1104,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 8176,
+      "views": 8177,
       "likes": 10,
       "stocks": 13
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 21997,
+      "views": 21998,
       "likes": 56,
       "stocks": 72
     },
