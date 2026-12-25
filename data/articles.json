@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:40:37.744Z",
+  "updated_at": "2026-12-25T22:00:46.370Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 88,
+      "views": 89,
       "likes": 1,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "学習コーチの答えは何点？Amazon Bedrock AgentCore Evaluationsで50回分を採点し、オンライン評価も回してみた（Bedrockハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/99a58be57d0778cbaac2",
       "created_at": "2026-11-24T01:48:06+09:00",
-      "views": 122,
+      "views": 123,
       "likes": 1,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 181,
+      "views": 182,
       "likes": 2,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "年を越す前にやっておきたい、AWSアカウントの年末の大掃除7選",
       "url": "https://qiita.com/miruky/items/17a95ad2871ed3a1cd1d",
       "created_at": "2026-11-08T00:08:40+09:00",
-      "views": 110,
+      "views": 111,
       "likes": 1,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "Amazon CloudWatchで学習記録アプリの監視と障害復旧をやってみましょう（初心者向けAWSハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/6fca23002368d067671a",
       "created_at": "2026-11-04T01:29:22+09:00",
-      "views": 91,
+      "views": 92,
       "likes": 1,
       "stocks": 0
     },
@@ -1203,7 +1203,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 82311,
+      "views": 82312,
       "likes": 92,
       "stocks": 99
     },
