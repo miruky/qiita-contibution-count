@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:00:49.345Z",
+  "updated_at": "2026-12-25T19:21:15.215Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -213,7 +213,7 @@
       "title": "AIの答えをJSONで受け取りたい。Amazon Bedrockの構造化出力とツールの使用で学習記録を抜き出してみた（Bedrockハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/46609a2a35b986469d73",
       "created_at": "2026-11-23T13:54:54+09:00",
-      "views": 229,
+      "views": 230,
       "likes": 0,
       "stocks": 0
     },
@@ -699,7 +699,7 @@
       "title": "【CloudWatch Logs】ログへ混ざった個人情報を自動でマスクしてみましょうか",
       "url": "https://qiita.com/miruky/items/74323221d4cdba7e7f63",
       "created_at": "2026-08-11T16:23:18+09:00",
-      "views": 1300,
+      "views": 1301,
       "likes": 1,
       "stocks": 1
     },
@@ -825,7 +825,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8884,
+      "views": 8885,
       "likes": 17,
       "stocks": 11
     },
@@ -1149,7 +1149,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47328,
+      "views": 47329,
       "likes": 109,
       "stocks": 97
     },
@@ -1248,7 +1248,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 12089,
+      "views": 12090,
       "likes": 19,
       "stocks": 23
     },
