@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:00:52.473Z",
+  "updated_at": "2026-12-25T23:21:17.102Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -294,7 +294,7 @@
       "title": "年を越す前にやっておきたい、AWSアカウントの年末の大掃除7選",
       "url": "https://qiita.com/miruky/items/17a95ad2871ed3a1cd1d",
       "created_at": "2026-11-08T00:08:40+09:00",
-      "views": 113,
+      "views": 114,
       "likes": 1,
       "stocks": 0
     },
@@ -474,7 +474,7 @@
       "title": "Amazon API Gatewayで学習記録を返すAPI作りをやってみましょう（初心者向けAWSハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/d9727cbb6b16e7f95868",
       "created_at": "2026-11-04T00:29:09+09:00",
-      "views": 148,
+      "views": 149,
       "likes": 0,
       "stocks": 0
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58094,
+      "views": 58095,
       "likes": 129,
       "stocks": 140
     },
@@ -789,7 +789,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87578,
+      "views": 87579,
       "likes": 87,
       "stocks": 119
     },
@@ -834,7 +834,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120933,
+      "views": 120934,
       "likes": 533,
       "stocks": 464
     },
@@ -861,7 +861,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124154,
+      "views": 124155,
       "likes": 260,
       "stocks": 283
     },
@@ -888,7 +888,7 @@
       "title": "【Amazon Comprehend #1】Comprehendって何？自然言語処理サービスの全体像をつかんでみる",
       "url": "https://qiita.com/miruky/items/ca38f86cf1f0011936d3",
       "created_at": "2026-04-13T18:47:07+09:00",
-      "views": 3227,
+      "views": 3230,
       "likes": 1,
       "stocks": 3
     },
@@ -978,7 +978,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30582,
+      "views": 30583,
       "likes": 59,
       "stocks": 55
     },
@@ -1014,7 +1014,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7677,
+      "views": 7678,
       "likes": 2,
       "stocks": 12
     },
@@ -1077,7 +1077,7 @@
       "title": "Anthropicの研究によれば、「AIコーディングツールは開発者を退化させている」らしい？",
       "url": "https://qiita.com/miruky/items/c4a4928e4d3862e35c7c",
       "created_at": "2026-03-26T09:05:50+09:00",
-      "views": 15614,
+      "views": 15615,
       "likes": 34,
       "stocks": 23
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182881,
+      "views": 182882,
       "likes": 555,
       "stocks": 566
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37411,
+      "views": 37412,
       "likes": 12,
       "stocks": 14
     },
