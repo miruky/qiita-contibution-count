@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:40:26.568Z",
+  "updated_at": "2026-12-26T20:00:50.446Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -87,7 +87,7 @@
       "title": "手元で動いたエージェントをクラウドへ。Amazon Bedrock AgentCore RuntimeにStrandsのエージェントを載せてみた（Bedrockハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/539b7f84fcdaf33b4974",
       "created_at": "2026-11-24T00:57:23+09:00",
-      "views": 137,
+      "views": 138,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "出題する係と採点する係。Strands Agentsで2人のエージェントに仕事を任せてみた（Bedrockハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/c4b299129ae281d1d76f",
       "created_at": "2026-11-23T21:44:53+09:00",
-      "views": 192,
+      "views": 193,
       "likes": 0,
       "stocks": 0
     },
@@ -204,7 +204,7 @@
       "title": "指示文をコードに埋め込まずに済む？Amazon BedrockのPrompt Managementとプロンプトキャッシュ（Bedrockハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/7c9f42e130bc1cd30138",
       "created_at": "2026-11-23T17:56:04+09:00",
-      "views": 157,
+      "views": 158,
       "likes": 0,
       "stocks": 0
     },
@@ -321,7 +321,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 521,
+      "views": 522,
       "likes": 0,
       "stocks": 1
     },
@@ -546,7 +546,7 @@
       "title": "Amazon VPCで自分専用のネットワーク作りをやってみましょう（初心者向けAWSハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/95c46d7b0b99b28fde5d",
       "created_at": "2026-11-04T00:23:13+09:00",
-      "views": 198,
+      "views": 199,
       "likes": 0,
       "stocks": 0
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58125,
+      "views": 58126,
       "likes": 129,
       "stocks": 140
     },
@@ -870,7 +870,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138781,
+      "views": 138786,
       "likes": 286,
       "stocks": 217
     },
@@ -1149,7 +1149,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47365,
+      "views": 47366,
       "likes": 109,
       "stocks": 97
     },
@@ -1248,7 +1248,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 12099,
+      "views": 12100,
       "likes": 19,
       "stocks": 23
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37532,
+      "views": 37534,
       "likes": 12,
       "stocks": 14
     },
