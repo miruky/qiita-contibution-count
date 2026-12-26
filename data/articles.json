@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:21:52.107Z",
+  "updated_at": "2026-12-26T18:40:43.924Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 102,
+      "views": 103,
       "likes": 1,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "学習コーチの答えは何点？Amazon Bedrock AgentCore Evaluationsで50回分を採点し、オンライン評価も回してみた（Bedrockハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/99a58be57d0778cbaac2",
       "created_at": "2026-11-24T01:48:06+09:00",
-      "views": 129,
+      "views": 130,
       "likes": 1,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 183,
+      "views": 184,
       "likes": 2,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "年を越す前にやっておきたい、AWSアカウントの年末の大掃除7選",
       "url": "https://qiita.com/miruky/items/17a95ad2871ed3a1cd1d",
       "created_at": "2026-11-08T00:08:40+09:00",
-      "views": 120,
+      "views": 121,
       "likes": 1,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "Amazon CloudWatchで学習記録アプリの監視と障害復旧をやってみましょう（初心者向けAWSハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/6fca23002368d067671a",
       "created_at": "2026-11-04T01:29:22+09:00",
-      "views": 105,
+      "views": 107,
       "likes": 1,
       "stocks": 0
     },
@@ -357,7 +357,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 107,
+      "views": 108,
       "likes": 2,
       "stocks": 0
     },
@@ -366,7 +366,7 @@
       "title": "Amazon SQSとAWS Lambdaで学習記録のCSV出力をやってみましょう（初心者向けAWSハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/ed8cfb48ce8a06a8d0f7",
       "created_at": "2026-11-04T01:29:16+09:00",
-      "views": 196,
+      "views": 197,
       "likes": 1,
       "stocks": 0
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58123,
+      "views": 58124,
       "likes": 129,
       "stocks": 140
     },
@@ -825,7 +825,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8888,
+      "views": 8889,
       "likes": 17,
       "stocks": 11
     },
@@ -861,7 +861,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124183,
+      "views": 124184,
       "likes": 260,
       "stocks": 283
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37526,
+      "views": 37527,
       "likes": 12,
       "stocks": 14
     },
