@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:40:43.924Z",
+  "updated_at": "2026-12-26T19:00:55.743Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -240,7 +240,7 @@
       "title": "【Amazon Bedrock】プロンプトルーターで、問い合わせごとに答えるモデルを選ぶ仕組みを実装してみた",
       "url": "https://qiita.com/miruky/items/ad2d3afac7c0eba7a653",
       "created_at": "2026-11-23T11:05:55+09:00",
-      "views": 537,
+      "views": 538,
       "likes": 0,
       "stocks": 1
     },
@@ -276,7 +276,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 299,
+      "views": 300,
       "likes": 4,
       "stocks": 0
     },
@@ -330,7 +330,7 @@
       "title": "noreplyでノーモアクライ。返信もワンクリック解除も受け取れる通知メールをblastengineで作る",
       "url": "https://qiita.com/miruky/items/ac3fc2989ed65ee07989",
       "created_at": "2026-11-05T10:09:15+09:00",
-      "views": 159,
+      "views": 160,
       "likes": 0,
       "stocks": 0
     },
@@ -780,7 +780,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 136024,
+      "views": 136025,
       "likes": 498,
       "stocks": 402
     },
@@ -1140,7 +1140,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14598,
+      "views": 14599,
       "likes": 13,
       "stocks": 17
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182914,
+      "views": 182915,
       "likes": 555,
       "stocks": 566
     },
