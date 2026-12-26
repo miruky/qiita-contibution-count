@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:21:03.088Z",
+  "updated_at": "2026-12-26T16:40:27.871Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -384,7 +384,7 @@
       "title": "Amazon Cognitoで学習記録アプリのログイン機能作りをやってみましょう（初心者向けAWSハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/717f77f6cb3f221a3a3f",
       "created_at": "2026-11-04T01:29:14+09:00",
-      "views": 165,
+      "views": 166,
       "likes": 0,
       "stocks": 0
     },
@@ -663,7 +663,7 @@
       "title": "【Amazon CloudWatch】かんたんアラーム！メトリクスフィルターなしでログアラームを作ってみようのコーナー",
       "url": "https://qiita.com/miruky/items/79308b2813aaac07265c",
       "created_at": "2026-08-25T00:16:14+09:00",
-      "views": 534,
+      "views": 536,
       "likes": 0,
       "stocks": 0
     },
@@ -735,7 +735,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 52084,
+      "views": 52085,
       "likes": 61,
       "stocks": 78
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58121,
+      "views": 58122,
       "likes": 129,
       "stocks": 140
     },
@@ -798,7 +798,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126504,
+      "views": 126505,
       "likes": 202,
       "stocks": 150
     },
@@ -834,7 +834,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 120946,
+      "views": 120947,
       "likes": 533,
       "stocks": 464
     },
@@ -843,7 +843,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145590,
+      "views": 145591,
       "likes": 349,
       "stocks": 448
     },
@@ -951,7 +951,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 13018,
+      "views": 13019,
       "likes": 14,
       "stocks": 9
     },
@@ -1122,7 +1122,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22606,
+      "views": 22607,
       "likes": 68,
       "stocks": 69
     },
@@ -1194,7 +1194,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8657,
+      "views": 8658,
       "likes": 20,
       "stocks": 23
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37519,
+      "views": 37521,
       "likes": 12,
       "stocks": 14
     },
