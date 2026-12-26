@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:21:13.982Z",
+  "updated_at": "2026-12-26T10:40:33.357Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -51,7 +51,7 @@
       "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
       "created_at": "2026-11-24T01:25:10+09:00",
-      "views": 184,
+      "views": 185,
       "likes": 1,
       "stocks": 0
     },
@@ -231,7 +231,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 324,
+      "views": 326,
       "likes": 0,
       "stocks": 0
     },
@@ -258,7 +258,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2228,
+      "views": 2231,
       "likes": 1,
       "stocks": 1
     },
@@ -312,7 +312,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 615,
+      "views": 616,
       "likes": 1,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 627,
+      "views": 628,
       "likes": 2,
       "stocks": 0
     },
@@ -357,7 +357,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 103,
+      "views": 104,
       "likes": 2,
       "stocks": 0
     },
@@ -870,7 +870,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138778,
+      "views": 138779,
       "likes": 286,
       "stocks": 217
     },
@@ -933,7 +933,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14861,
+      "views": 14863,
       "likes": 33,
       "stocks": 37
     },
@@ -951,7 +951,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 13014,
+      "views": 13015,
       "likes": 14,
       "stocks": 9
     },
@@ -1185,7 +1185,7 @@
       "title": "Claude Codeで自作プラグインを開発する方法をまとめた",
       "url": "https://qiita.com/miruky/items/753395f62397c5ca6cbd",
       "created_at": "2026-03-18T13:55:57+09:00",
-      "views": 4032,
+      "views": 4033,
       "likes": 10,
       "stocks": 11
     },
@@ -1203,7 +1203,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 82378,
+      "views": 82379,
       "likes": 92,
       "stocks": 99
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37491,
+      "views": 37492,
       "likes": 12,
       "stocks": 14
     },
@@ -1428,7 +1428,7 @@
       "title": "【AWS End User Messaging SMS #4】SMSのサンドボックス解除申請と1$制限の緩和申請方法",
       "url": "https://qiita.com/miruky/items/dcc598438ede59bcd090",
       "created_at": "2026-02-24T18:55:33+09:00",
-      "views": 3216,
+      "views": 3217,
       "likes": 1,
       "stocks": 3
     },
