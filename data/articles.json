@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:00:49.231Z",
+  "updated_at": "2026-12-26T05:21:49.714Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -60,7 +60,7 @@
       "title": "Lambdaの関数がそのままMCPのツールに。Amazon Bedrock AgentCore GatewayとWeb Searchをエージェントに渡してみた（Bedrockハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/c48cea57a1104f5cda34",
       "created_at": "2026-11-24T01:18:54+09:00",
-      "views": 99,
+      "views": 100,
       "likes": 0,
       "stocks": 0
     },
@@ -258,7 +258,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2227,
+      "views": 2228,
       "likes": 1,
       "stocks": 1
     },
@@ -771,7 +771,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4732,
+      "views": 4734,
       "likes": 8,
       "stocks": 12
     },
@@ -897,7 +897,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105166,
+      "views": 105167,
       "likes": 158,
       "stocks": 193
     },
@@ -1014,7 +1014,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7685,
+      "views": 7686,
       "likes": 2,
       "stocks": 12
     },
@@ -1113,7 +1113,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5111,
+      "views": 5113,
       "likes": 22,
       "stocks": 15
     },
@@ -1122,7 +1122,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22600,
+      "views": 22601,
       "likes": 68,
       "stocks": 69
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37445,
+      "views": 37448,
       "likes": 12,
       "stocks": 14
     },
