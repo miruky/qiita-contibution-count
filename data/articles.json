@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:40:29.155Z",
+  "updated_at": "2026-12-27T19:00:44.462Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -312,7 +312,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 619,
+      "views": 620,
       "likes": 1,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 633,
+      "views": 634,
       "likes": 2,
       "stocks": 0
     },
@@ -438,7 +438,7 @@
       "title": "Amazon SQSとAWS Lambdaでメッセージの非同期処理をやってみましょう（初心者向けAWSハンズオン15日目）",
       "url": "https://qiita.com/miruky/items/312bae26bb18ed874235",
       "created_at": "2026-11-04T00:52:44+09:00",
-      "views": 167,
+      "views": 168,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "【AWS Step Functions】失敗したステップから再開できるRedriveをさっくりやってみます",
       "url": "https://qiita.com/miruky/items/91af1f34d4019cac3a8c",
       "created_at": "2026-08-15T22:07:54+09:00",
-      "views": 760,
+      "views": 761,
       "likes": 0,
       "stocks": 0
     },
@@ -870,7 +870,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138805,
+      "views": 138806,
       "likes": 286,
       "stocks": 217
     },
@@ -1194,7 +1194,7 @@
       "title": "【保存版】Claude Code Hooks全21イベントをまとめてみた ",
       "url": "https://qiita.com/miruky/items/e33ccda99281b40ad97b",
       "created_at": "2026-03-18T13:41:22+09:00",
-      "views": 8667,
+      "views": 8668,
       "likes": 20,
       "stocks": 23
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182953,
+      "views": 182954,
       "likes": 555,
       "stocks": 566
     },
