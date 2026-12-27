@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:21:07.155Z",
+  "updated_at": "2026-12-27T19:40:29.797Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -285,7 +285,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 569,
+      "views": 570,
       "likes": 4,
       "stocks": 1
     },
@@ -546,7 +546,7 @@
       "title": "Amazon VPCで自分専用のネットワーク作りをやってみましょう（初心者向けAWSハンズオン3日目）",
       "url": "https://qiita.com/miruky/items/95c46d7b0b99b28fde5d",
       "created_at": "2026-11-04T00:23:13+09:00",
-      "views": 200,
+      "views": 201,
       "likes": 0,
       "stocks": 0
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58151,
+      "views": 58152,
       "likes": 129,
       "stocks": 140
     },
@@ -978,7 +978,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30621,
+      "views": 30622,
       "likes": 59,
       "stocks": 55
     },
@@ -1086,7 +1086,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 46019,
+      "views": 46020,
       "likes": 169,
       "stocks": 188
     },
@@ -1284,7 +1284,7 @@
       "title": "コーディングが楽になったからこそ気をつけるべきセキュリティ",
       "url": "https://qiita.com/miruky/items/dfb3509ade7d4ad67b90",
       "created_at": "2026-03-11T23:53:12+09:00",
-      "views": 15585,
+      "views": 15586,
       "likes": 40,
       "stocks": 45
     },
