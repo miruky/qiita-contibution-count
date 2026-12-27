@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:22:51.484Z",
+  "updated_at": "2026-12-27T08:40:35.277Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -159,7 +159,7 @@
       "title": "「LambdaとIAMはどう関係する？」に強くなる？Amazon Neptune AnalyticsのGraphRAGをナレッジベースに入れてみた（Bedrockハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/06c540463cfe32bd4647",
       "created_at": "2026-11-23T21:44:49+09:00",
-      "views": 142,
+      "views": 143,
       "likes": 0,
       "stocks": 0
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58138,
+      "views": 58139,
       "likes": 129,
       "stocks": 140
     },
@@ -807,7 +807,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46941,
+      "views": 46942,
       "likes": 59,
       "stocks": 68
     },
@@ -852,7 +852,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98412,
+      "views": 98414,
       "likes": 215,
       "stocks": 236
     },
@@ -870,7 +870,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138793,
+      "views": 138794,
       "likes": 286,
       "stocks": 217
     },
@@ -897,7 +897,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105182,
+      "views": 105183,
       "likes": 158,
       "stocks": 193
     },
@@ -1068,7 +1068,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52170,
+      "views": 52171,
       "likes": 144,
       "stocks": 140
     },
@@ -1086,7 +1086,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 46014,
+      "views": 46015,
       "likes": 169,
       "stocks": 188
     },
@@ -1239,7 +1239,7 @@
       "title": "AIコーディングエージェントに「rm -rf」を実行させるまでの手法から対策法を考える",
       "url": "https://qiita.com/miruky/items/0aa2c4a7ec05fd1158ba",
       "created_at": "2026-03-15T21:20:23+09:00",
-      "views": 6062,
+      "views": 6063,
       "likes": 12,
       "stocks": 11
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182940,
+      "views": 182941,
       "likes": 555,
       "stocks": 566
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37598,
+      "views": 37601,
       "likes": 12,
       "stocks": 14
     },
