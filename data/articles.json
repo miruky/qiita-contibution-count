@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:40:44.095Z",
+  "updated_at": "2026-12-27T06:00:37.411Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -411,7 +411,7 @@
       "title": "AWS CloudFormationでテンプレートからの構築と更新をやってみましょう（初心者向けAWSハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e566f6215d72278da78f",
       "created_at": "2026-11-04T00:56:19+09:00",
-      "views": 129,
+      "views": 130,
       "likes": 0,
       "stocks": 0
     },
@@ -474,7 +474,7 @@
       "title": "Amazon API Gatewayで学習記録を返すAPI作りをやってみましょう（初心者向けAWSハンズオン11日目）",
       "url": "https://qiita.com/miruky/items/d9727cbb6b16e7f95868",
       "created_at": "2026-11-04T00:29:09+09:00",
-      "views": 151,
+      "views": 152,
       "likes": 0,
       "stocks": 0
     },
@@ -537,7 +537,7 @@
       "title": "Amazon EC2でLinuxサーバーの起動をやってみましょう（初心者向けAWSハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/9fe13dc8562f88145652",
       "created_at": "2026-11-04T00:23:14+09:00",
-      "views": 211,
+      "views": 212,
       "likes": 0,
       "stocks": 0
     },
@@ -627,7 +627,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 9136,
+      "views": 9137,
       "likes": 6,
       "stocks": 7
     },
@@ -771,7 +771,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4746,
+      "views": 4747,
       "likes": 8,
       "stocks": 12
     },
@@ -951,7 +951,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 13021,
+      "views": 13022,
       "likes": 14,
       "stocks": 9
     },
@@ -978,7 +978,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30606,
+      "views": 30607,
       "likes": 59,
       "stocks": 55
     },
@@ -1005,7 +1005,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5216,
+      "views": 5217,
       "likes": 3,
       "stocks": 8
     },
@@ -1041,7 +1041,7 @@
       "title": "【Amazon Lex #4】Amazon ConnectとLexを統合して音声ボットを構築してみる",
       "url": "https://qiita.com/miruky/items/1422e6dd8068a9ec6d82",
       "created_at": "2026-03-28T12:26:54+09:00",
-      "views": 1590,
+      "views": 1591,
       "likes": 0,
       "stocks": 4
     },
@@ -1059,7 +1059,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6717,
+      "views": 6718,
       "likes": 23,
       "stocks": 16
     },
@@ -1140,7 +1140,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14602,
+      "views": 14603,
       "likes": 13,
       "stocks": 17
     },
@@ -1230,7 +1230,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 63179,
+      "views": 63180,
       "likes": 235,
       "stocks": 236
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37580,
+      "views": 37581,
       "likes": 12,
       "stocks": 14
     },
