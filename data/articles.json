@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:00:44.462Z",
+  "updated_at": "2026-12-27T19:21:07.155Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -555,7 +555,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 206,
+      "views": 207,
       "likes": 1,
       "stocks": 0
     },
@@ -1113,7 +1113,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5138,
+      "views": 5139,
       "likes": 22,
       "stocks": 15
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 22041,
+      "views": 22042,
       "likes": 56,
       "stocks": 72
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37663,
+      "views": 37664,
       "likes": 12,
       "stocks": 14
     },
@@ -1302,7 +1302,7 @@
       "title": "【Amazon Lex #2】Lexボットでインテント・スロット・発話を設計してみよう",
       "url": "https://qiita.com/miruky/items/8ba48610f8c26b53ad14",
       "created_at": "2026-03-10T22:20:01+09:00",
-      "views": 1369,
+      "views": 1370,
       "likes": 0,
       "stocks": 4
     },
