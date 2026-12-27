@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:40:28.642Z",
+  "updated_at": "2026-12-27T23:00:43.480Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -159,7 +159,7 @@
       "title": "「LambdaとIAMはどう関係する？」に強くなる？Amazon Neptune AnalyticsのGraphRAGをナレッジベースに入れてみた（Bedrockハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/06c540463cfe32bd4647",
       "created_at": "2026-11-23T21:44:49+09:00",
-      "views": 145,
+      "views": 146,
       "likes": 0,
       "stocks": 0
     },
@@ -285,7 +285,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 570,
+      "views": 571,
       "likes": 4,
       "stocks": 1
     },
@@ -348,7 +348,7 @@
       "title": "Amazon CloudWatchで学習記録アプリの監視と障害復旧をやってみましょう（初心者向けAWSハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/6fca23002368d067671a",
       "created_at": "2026-11-04T01:29:22+09:00",
-      "views": 117,
+      "views": 119,
       "likes": 1,
       "stocks": 0
     },
@@ -357,7 +357,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 118,
+      "views": 119,
       "likes": 2,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "Amazon S3とAWS LambdaでCSVの自動集計をやってみましょう（初心者向けAWSハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/5968632e8a567090c148",
       "created_at": "2026-11-04T00:41:46+09:00",
-      "views": 156,
+      "views": 157,
       "likes": 0,
       "stocks": 0
     },
@@ -510,7 +510,7 @@
       "title": "AWS Lambdaで学習時間の計算をやってみましょう（初心者向けAWSハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/0be2e5943b1ef15922bb",
       "created_at": "2026-11-04T00:23:17+09:00",
-      "views": 193,
+      "views": 194,
       "likes": 0,
       "stocks": 0
     },
@@ -636,7 +636,7 @@
       "title": "Pythonの環境構築に出てくるpipとかvenvとか、最初は名前と役割が一致しない名脇役をまとめてみた",
       "url": "https://qiita.com/miruky/items/c4a7ffd2ecfa93b16dfe",
       "created_at": "2026-09-19T18:58:18+09:00",
-      "views": 581,
+      "views": 582,
       "likes": 0,
       "stocks": 4
     },
@@ -933,7 +933,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14867,
+      "views": 14869,
       "likes": 33,
       "stocks": 37
     },
@@ -1077,7 +1077,7 @@
       "title": "Anthropicの研究によれば、「AIコーディングツールは開発者を退化させている」らしい？",
       "url": "https://qiita.com/miruky/items/c4a4928e4d3862e35c7c",
       "created_at": "2026-03-26T09:05:50+09:00",
-      "views": 15637,
+      "views": 15638,
       "likes": 34,
       "stocks": 23
     },
@@ -1131,7 +1131,7 @@
       "title": "シンギュラリティとエンジニア 、我々はどう生きるべきかをネオサイバネティクスから考える",
       "url": "https://qiita.com/miruky/items/2023621da88f643d66e6",
       "created_at": "2026-03-23T00:03:11+09:00",
-      "views": 6084,
+      "views": 6085,
       "likes": 9,
       "stocks": 9
     },
@@ -1149,7 +1149,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47402,
+      "views": 47404,
       "likes": 109,
       "stocks": 97
     },
@@ -1158,7 +1158,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 22042,
+      "views": 22043,
       "likes": 56,
       "stocks": 72
     },
@@ -1248,7 +1248,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 12102,
+      "views": 12103,
       "likes": 19,
       "stocks": 23
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182957,
+      "views": 182958,
       "likes": 555,
       "stocks": 566
     },
@@ -1266,7 +1266,7 @@
       "title": "米国で話題のRAGのセキュリティ脅威についてまとめてみた",
       "url": "https://qiita.com/miruky/items/3c98999786c7dbd2b26a",
       "created_at": "2026-03-13T18:21:20+09:00",
-      "views": 35211,
+      "views": 35212,
       "likes": 59,
       "stocks": 55
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37666,
+      "views": 37668,
       "likes": 12,
       "stocks": 14
     },
