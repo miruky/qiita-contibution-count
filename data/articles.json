@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:40:36.755Z",
+  "updated_at": "2026-12-27T00:01:13.040Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -195,7 +195,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 167,
+      "views": 168,
       "likes": 0,
       "stocks": 0
     },
@@ -285,7 +285,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 552,
+      "views": 553,
       "likes": 4,
       "stocks": 1
     },
@@ -618,7 +618,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76385,
+      "views": 76387,
       "likes": 69,
       "stocks": 49
     },
@@ -627,7 +627,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 9135,
+      "views": 9136,
       "likes": 6,
       "stocks": 7
     },
@@ -861,7 +861,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124188,
+      "views": 124189,
       "likes": 260,
       "stocks": 283
     },
@@ -969,7 +969,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7764,
+      "views": 7765,
       "likes": 8,
       "stocks": 11
     },
@@ -1176,7 +1176,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6368,
+      "views": 6369,
       "likes": 10,
       "stocks": 10
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37551,
+      "views": 37553,
       "likes": 12,
       "stocks": 14
     },
