@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:40:36.749Z",
+  "updated_at": "2026-12-27T05:00:57.373Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -240,7 +240,7 @@
       "title": "【Amazon Bedrock】プロンプトルーターで、問い合わせごとに答えるモデルを選ぶ仕組みを実装してみた",
       "url": "https://qiita.com/miruky/items/ad2d3afac7c0eba7a653",
       "created_at": "2026-11-23T11:05:55+09:00",
-      "views": 539,
+      "views": 540,
       "likes": 0,
       "stocks": 1
     },
@@ -357,7 +357,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 108,
+      "views": 109,
       "likes": 2,
       "stocks": 0
     },
@@ -492,7 +492,7 @@
       "title": "Amazon DynamoDBで学習記録の保存と検索をやってみましょう（初心者向けAWSハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/edfdc7350071fa802df1",
       "created_at": "2026-11-04T00:23:20+09:00",
-      "views": 171,
+      "views": 172,
       "likes": 0,
       "stocks": 0
     },
@@ -672,7 +672,7 @@
       "title": "【Amazon API Gateway】ニッチかな？REST APIのレスポンスを少しずつ返すストリーミングをやってみる",
       "url": "https://qiita.com/miruky/items/cfc83f7774589a3d56c1",
       "created_at": "2026-08-19T23:30:45+09:00",
-      "views": 496,
+      "views": 497,
       "likes": 0,
       "stocks": 0
     },
@@ -717,7 +717,7 @@
       "title": "【Amazon S3】タグともメタデータとも違うS3 Annotationsを試してみる",
       "url": "https://qiita.com/miruky/items/3827190f928ed08c4b46",
       "created_at": "2026-08-01T17:40:00+09:00",
-      "views": 871,
+      "views": 872,
       "likes": 0,
       "stocks": 1
     },
@@ -762,7 +762,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58130,
+      "views": 58132,
       "likes": 129,
       "stocks": 140
     },
@@ -807,7 +807,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46932,
+      "views": 46933,
       "likes": 59,
       "stocks": 68
     },
@@ -843,9 +843,9 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145607,
-      "likes": 349,
-      "stocks": 448
+      "views": 145608,
+      "likes": 350,
+      "stocks": 449
     },
     {
       "id": "c2df4f23d73a8e05f37f",
@@ -897,7 +897,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105176,
+      "views": 105178,
       "likes": 158,
       "stocks": 193
     },
@@ -1014,7 +1014,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7692,
+      "views": 7693,
       "likes": 2,
       "stocks": 12
     },
@@ -1149,7 +1149,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47377,
+      "views": 47378,
       "likes": 109,
       "stocks": 97
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182926,
+      "views": 182928,
       "likes": 555,
       "stocks": 566
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37577,
+      "views": 37578,
       "likes": 12,
       "stocks": 14
     },
@@ -1446,7 +1446,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 11157,
+      "views": 11158,
       "likes": 9,
       "stocks": 11
     },
