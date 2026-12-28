@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T16:01:00.362Z",
+  "updated_at": "2026-12-28T16:22:24.993Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
       "title": "最近たまに聞くオントロジーって、結局何なのか？ナレッジグラフやRAGとの違いも図でまとめてみた",
       "url": "https://qiita.com/miruky/items/617d3d4a129f84a179e6",
       "created_at": "2026-12-28T22:32:27+09:00",
-      "views": 108,
+      "views": 115,
       "likes": 0,
       "stocks": 0
     },
@@ -24,7 +24,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 121,
+      "views": 122,
       "likes": 1,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 648,
+      "views": 649,
       "likes": 2,
       "stocks": 0
     },
@@ -609,7 +609,7 @@
       "title": "【徹底解説】API設計入門！仕組みやOpenAPI、リクエストとレスポンスまで確かめつつ学びましょう",
       "url": "https://qiita.com/miruky/items/6811f43accb10f41c97c",
       "created_at": "2026-10-12T17:35:37+09:00",
-      "views": 597,
+      "views": 599,
       "likes": 0,
       "stocks": 2
     },
@@ -789,7 +789,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 136061,
+      "views": 136062,
       "likes": 498,
       "stocks": 402
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 46974,
+      "views": 46977,
       "likes": 59,
       "stocks": 68
     },
@@ -834,7 +834,7 @@
       "title": "【AWS】非機能要件「ログの保持とアーカイブ」でCloudWatch LogsのS3エクスポートを担当したら、最も簡単だと思っていた方法が意外と面倒だった話",
       "url": "https://qiita.com/miruky/items/a161a98bd6e68b9c3224",
       "created_at": "2026-05-22T22:13:59+09:00",
-      "views": 8895,
+      "views": 8896,
       "likes": 17,
       "stocks": 11
     },
@@ -843,7 +843,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 121003,
+      "views": 121004,
       "likes": 534,
       "stocks": 465
     },
@@ -870,7 +870,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124249,
+      "views": 124250,
       "likes": 260,
       "stocks": 283
     },
@@ -1014,7 +1014,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5249,
+      "views": 5250,
       "likes": 3,
       "stocks": 8
     },
@@ -1122,7 +1122,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5155,
+      "views": 5156,
       "likes": 22,
       "stocks": 15
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37812,
+      "views": 37814,
       "likes": 12,
       "stocks": 14
     },
