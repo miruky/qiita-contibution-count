@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T17:00:41.187Z",
+  "updated_at": "2026-12-28T17:21:14.617Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
       "title": "最近たまに聞くオントロジーって、結局何なのか？ナレッジグラフやRAGとの違いも図でまとめてみた",
       "url": "https://qiita.com/miruky/items/617d3d4a129f84a179e6",
       "created_at": "2026-12-28T22:32:27+09:00",
-      "views": 127,
+      "views": 130,
       "likes": 0,
       "stocks": 0
     },
@@ -285,7 +285,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 323,
+      "views": 324,
       "likes": 4,
       "stocks": 0
     },
@@ -366,7 +366,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 130,
+      "views": 131,
       "likes": 2,
       "stocks": 0
     },
@@ -519,7 +519,7 @@
       "title": "AWS Lambdaで学習時間の計算をやってみましょう（初心者向けAWSハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/0be2e5943b1ef15922bb",
       "created_at": "2026-11-04T00:23:17+09:00",
-      "views": 200,
+      "views": 201,
       "likes": 0,
       "stocks": 0
     },
@@ -879,7 +879,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138841,
+      "views": 138842,
       "likes": 286,
       "stocks": 217
     },
@@ -987,7 +987,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30640,
+      "views": 30641,
       "likes": 59,
       "stocks": 55
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47450,
+      "views": 47451,
       "likes": 109,
       "stocks": 97
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37816,
+      "views": 37817,
       "likes": 12,
       "stocks": 14
     },
@@ -1455,7 +1455,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 11168,
+      "views": 11169,
       "likes": 9,
       "stocks": 11
     },
@@ -1482,7 +1482,7 @@
       "title": "【25卒AWS12冠】新卒1年目が6ヶ月でAWS12冠を達成した話",
       "url": "https://qiita.com/miruky/items/3e9c8ea48085c6e5f978",
       "created_at": "2026-02-22T11:47:45+09:00",
-      "views": 7892,
+      "views": 7894,
       "likes": 32,
       "stocks": 21
     }
