@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T20:21:51.226Z",
+  "updated_at": "2026-12-28T20:40:29.226Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
       "title": "最近たまに聞くオントロジーって、結局何なのか？ナレッジグラフやRAGとの違いも図でまとめてみた",
       "url": "https://qiita.com/miruky/items/617d3d4a129f84a179e6",
       "created_at": "2026-12-28T22:32:27+09:00",
-      "views": 153,
+      "views": 156,
       "likes": 0,
       "stocks": 0
     },
@@ -348,7 +348,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 650,
+      "views": 651,
       "likes": 2,
       "stocks": 0
     },
@@ -744,7 +744,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 52103,
+      "views": 52104,
       "likes": 61,
       "stocks": 78
     },
@@ -771,7 +771,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58158,
+      "views": 58159,
       "likes": 129,
       "stocks": 140
     },
@@ -879,7 +879,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138844,
+      "views": 138845,
       "likes": 286,
       "stocks": 217
     },
@@ -1131,7 +1131,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22635,
+      "views": 22636,
       "likes": 68,
       "stocks": 69
     },
@@ -1167,7 +1167,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 22061,
+      "views": 22062,
       "likes": 56,
       "stocks": 72
     },
@@ -1266,7 +1266,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 183003,
+      "views": 183004,
       "likes": 555,
       "stocks": 566
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37825,
+      "views": 37826,
       "likes": 12,
       "stocks": 14
     },
