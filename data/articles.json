@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:26:04.187Z",
+  "updated_at": "2026-12-28T03:42:05.195Z",
   "articles": [
     {
       "id": "84f899bacc92ec7a94af",
@@ -15,7 +15,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 115,
+      "views": 116,
       "likes": 1,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "グラフも描くし、ブラウザも動かす。Amazon Bedrock AgentCoreのCode InterpreterとBrowserを使わせてみた（Bedrockハンズオン22日目）",
       "url": "https://qiita.com/miruky/items/0c10eed52da75be1f2d0",
       "created_at": "2026-11-24T01:32:29+09:00",
-      "views": 126,
+      "views": 127,
       "likes": 2,
       "stocks": 0
     },
@@ -294,7 +294,7 @@
       "title": "年を越す前にやっておきたい、AWSアカウントの年末の大掃除7選",
       "url": "https://qiita.com/miruky/items/17a95ad2871ed3a1cd1d",
       "created_at": "2026-11-08T00:08:40+09:00",
-      "views": 140,
+      "views": 141,
       "likes": 1,
       "stocks": 0
     },
@@ -789,7 +789,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87619,
+      "views": 87620,
       "likes": 87,
       "stocks": 119
     },
@@ -897,7 +897,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105195,
+      "views": 105196,
       "likes": 158,
       "stocks": 193
     },
@@ -978,7 +978,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30630,
+      "views": 30631,
       "likes": 59,
       "stocks": 55
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 182971,
+      "views": 182972,
       "likes": 555,
       "stocks": 566
     },
@@ -1275,7 +1275,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37703,
+      "views": 37705,
       "likes": 12,
       "stocks": 14
     },
@@ -1374,7 +1374,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3681,
+      "views": 3682,
       "likes": 1,
       "stocks": 3
     },
@@ -1473,7 +1473,7 @@
       "title": "【25卒AWS12冠】新卒1年目が6ヶ月でAWS12冠を達成した話",
       "url": "https://qiita.com/miruky/items/3e9c8ea48085c6e5f978",
       "created_at": "2026-02-22T11:47:45+09:00",
-      "views": 7889,
+      "views": 7890,
       "likes": 32,
       "stocks": 21
     }
