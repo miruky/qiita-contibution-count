@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:40:34.282Z",
+  "updated_at": "2026-12-29T22:00:43.182Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -105,7 +105,7 @@
       "title": "設定を書くだけでエージェントが動く？Amazon Bedrock AgentCore harnessで学習コーチを作ってみた（Bedrockハンズオン16日目）",
       "url": "https://qiita.com/miruky/items/64e9753a718d962d07c4",
       "created_at": "2026-11-24T00:49:08+09:00",
-      "views": 144,
+      "views": 145,
       "likes": 0,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2294,
+      "views": 2295,
       "likes": 1,
       "stocks": 1
     },
@@ -465,7 +465,7 @@
       "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
       "created_at": "2026-11-04T00:41:43+09:00",
-      "views": 168,
+      "views": 169,
       "likes": 0,
       "stocks": 0
     },
@@ -744,7 +744,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 52134,
+      "views": 52135,
       "likes": 61,
       "stocks": 78
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47002,
+      "views": 47003,
       "likes": 59,
       "stocks": 68
     },
@@ -1473,7 +1473,7 @@
       "title": "【AWS End User Messaging SMS #1】SMS送信の新たな選択肢、AWS End User Messaging SMSとは？",
       "url": "https://qiita.com/miruky/items/9c38108e61062301630c",
       "created_at": "2026-02-22T18:10:25+09:00",
-      "views": 4759,
+      "views": 4760,
       "likes": 2,
       "stocks": 4
     },
