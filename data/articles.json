@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:22:22.648Z",
+  "updated_at": "2026-12-29T16:40:33.581Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -168,7 +168,7 @@
       "title": "「LambdaとIAMはどう関係する？」に強くなる？Amazon Neptune AnalyticsのGraphRAGをナレッジベースに入れてみた（Bedrockハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/06c540463cfe32bd4647",
       "created_at": "2026-11-23T21:44:49+09:00",
-      "views": 151,
+      "views": 152,
       "likes": 0,
       "stocks": 0
     },
@@ -987,7 +987,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30664,
+      "views": 30665,
       "likes": 59,
       "stocks": 55
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 82819,
+      "views": 82820,
       "likes": 92,
       "stocks": 99
     },
