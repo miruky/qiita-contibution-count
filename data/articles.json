@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:00:38.107Z",
+  "updated_at": "2026-12-29T19:21:31.706Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -60,7 +60,7 @@
       "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
       "created_at": "2026-11-24T01:25:10+09:00",
-      "views": 206,
+      "views": 207,
       "likes": 1,
       "stocks": 0
     },
@@ -375,7 +375,7 @@
       "title": "Amazon SQSとAWS Lambdaで学習記録のCSV出力をやってみましょう（初心者向けAWSハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/ed8cfb48ce8a06a8d0f7",
       "created_at": "2026-11-04T01:29:16+09:00",
-      "views": 215,
+      "views": 216,
       "likes": 1,
       "stocks": 0
     },
@@ -627,7 +627,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76460,
+      "views": 76461,
       "likes": 69,
       "stocks": 49
     },
@@ -870,7 +870,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124284,
+      "views": 124288,
       "likes": 260,
       "stocks": 283
     },
@@ -879,7 +879,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138867,
+      "views": 138868,
       "likes": 286,
       "stocks": 217
     },
@@ -942,7 +942,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14896,
+      "views": 14897,
       "likes": 33,
       "stocks": 37
     },
@@ -951,7 +951,7 @@
       "title": "【Amazon Lex #6】Amazon Connectを活用してLexの文字起こし精度を向上させてみる",
       "url": "https://qiita.com/miruky/items/634cc382e82ac00a65d8",
       "created_at": "2026-04-08T22:43:48+09:00",
-      "views": 2277,
+      "views": 2279,
       "likes": 2,
       "stocks": 2
     },
@@ -1257,7 +1257,7 @@
       "title": "【2026年最新版】Gemini CLIで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/3f091416cfbfbbff99eb",
       "created_at": "2026-03-14T22:34:59+09:00",
-      "views": 12117,
+      "views": 12118,
       "likes": 19,
       "stocks": 23
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 37968,
+      "views": 37969,
       "likes": 12,
       "stocks": 14
     },
@@ -1383,7 +1383,7 @@
       "title": "【Amazon Bedrock #1】AWSの生成AI基盤「Amazon Bedrock」とは？",
       "url": "https://qiita.com/miruky/items/95c4fcd338b6bcfb6a5e",
       "created_at": "2026-03-02T22:21:49+09:00",
-      "views": 3683,
+      "views": 3684,
       "likes": 1,
       "stocks": 3
     },
