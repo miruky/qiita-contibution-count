@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:00:57.812Z",
+  "updated_at": "2026-12-29T18:25:23.960Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -168,7 +168,7 @@
       "title": "「LambdaとIAMはどう関係する？」に強くなる？Amazon Neptune AnalyticsのGraphRAGをナレッジベースに入れてみた（Bedrockハンズオン9日目）",
       "url": "https://qiita.com/miruky/items/06c540463cfe32bd4647",
       "created_at": "2026-11-23T21:44:49+09:00",
-      "views": 152,
+      "views": 153,
       "likes": 0,
       "stocks": 0
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47000,
+      "views": 47001,
       "likes": 59,
       "stocks": 68
     },
@@ -861,7 +861,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98478,
+      "views": 98479,
       "likes": 215,
       "stocks": 236
     },
@@ -1455,7 +1455,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 11178,
+      "views": 11179,
       "likes": 9,
       "stocks": 11
     },
