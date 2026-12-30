@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:23:53.143Z",
+  "updated_at": "2026-12-30T04:40:38.368Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -42,7 +42,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 207,
+      "views": 208,
       "likes": 2,
       "stocks": 0
     },
@@ -141,7 +141,7 @@
       "title": "Bedrock Agentsが新しく始められなくなっていたので、Strands Agentsで学習ノートを調べるエージェントを作ってみた（Bedrockハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/4608b65d18f4bf777297",
       "created_at": "2026-11-23T21:44:52+09:00",
-      "views": 154,
+      "views": 155,
       "likes": 0,
       "stocks": 0
     },
@@ -636,7 +636,7 @@
       "title": "【まとめ】AI駆動系の◯◯エンジニアリングが多いので、ここらで一旦整理しましょう",
       "url": "https://qiita.com/miruky/items/4a8a7f456e68e9965a12",
       "created_at": "2026-09-22T20:42:26+09:00",
-      "views": 9167,
+      "views": 9168,
       "likes": 6,
       "stocks": 7
     },
@@ -807,7 +807,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126553,
+      "views": 126554,
       "likes": 202,
       "stocks": 150
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47007,
+      "views": 47008,
       "likes": 59,
       "stocks": 68
     },
@@ -843,7 +843,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 121035,
+      "views": 121036,
       "likes": 534,
       "stocks": 465
     },
@@ -987,7 +987,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30674,
+      "views": 30675,
       "likes": 59,
       "stocks": 55
     },
@@ -1077,7 +1077,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52211,
+      "views": 52212,
       "likes": 144,
       "stocks": 140
     },
@@ -1122,7 +1122,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5174,
+      "views": 5176,
       "likes": 22,
       "stocks": 15
     },
@@ -1131,7 +1131,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22662,
+      "views": 22663,
       "likes": 69,
       "stocks": 69
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 82868,
+      "views": 82871,
       "likes": 93,
       "stocks": 100
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38003,
+      "views": 38005,
       "likes": 12,
       "stocks": 14
     },
