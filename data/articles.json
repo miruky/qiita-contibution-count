@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T19:40:37.240Z",
+  "updated_at": "2026-12-30T20:00:53.334Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
       "title": "最近たまに聞くオントロジーって、結局何なのか？ナレッジグラフやRAGとの違いも図でまとめてみた",
       "url": "https://qiita.com/miruky/items/617d3d4a129f84a179e6",
       "created_at": "2026-12-28T22:32:27+09:00",
-      "views": 252,
+      "views": 253,
       "likes": 0,
       "stocks": 0
     },
@@ -123,7 +123,7 @@
       "title": "手書きのノートもスライドのPDFもナレッジベースへ。Amazon Bedrock Data AutomationとClaudeのパーサーで文字起こしを比べてみた（Bedrockハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/90656f3f2c660b4cc4be",
       "created_at": "2026-11-24T00:02:33+09:00",
-      "views": 146,
+      "views": 147,
       "likes": 1,
       "stocks": 0
     },
@@ -852,7 +852,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145716,
+      "views": 145718,
       "likes": 350,
       "stocks": 449
     },
@@ -1059,7 +1059,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 4070,
+      "views": 4071,
       "likes": 6,
       "stocks": 8
     },
@@ -1113,7 +1113,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 8205,
+      "views": 8206,
       "likes": 10,
       "stocks": 13
     },
