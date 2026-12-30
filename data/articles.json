@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:24:29.970Z",
+  "updated_at": "2026-12-30T18:40:45.958Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -213,7 +213,7 @@
       "title": "指示文をコードに埋め込まずに済む？Amazon BedrockのPrompt Managementとプロンプトキャッシュ（Bedrockハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/7c9f42e130bc1cd30138",
       "created_at": "2026-11-23T17:56:04+09:00",
-      "views": 168,
+      "views": 169,
       "likes": 0,
       "stocks": 0
     },
@@ -285,7 +285,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 336,
+      "views": 337,
       "likes": 4,
       "stocks": 0
     },
@@ -321,7 +321,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 643,
+      "views": 644,
       "likes": 1,
       "stocks": 0
     },
@@ -339,7 +339,7 @@
       "title": "noreplyでノーモアクライ。返信もワンクリック解除も受け取れる通知メールをblastengineで作る",
       "url": "https://qiita.com/miruky/items/ac3fc2989ed65ee07989",
       "created_at": "2026-11-05T10:09:15+09:00",
-      "views": 177,
+      "views": 178,
       "likes": 0,
       "stocks": 0
     },
@@ -744,7 +744,7 @@
       "title": "【徹底解説】文系でもわかる！機械学習に入門しよう",
       "url": "https://qiita.com/miruky/items/42b892805eb1d754109c",
       "created_at": "2026-07-18T17:14:07+09:00",
-      "views": 52146,
+      "views": 52147,
       "likes": 61,
       "stocks": 78
     },
@@ -789,7 +789,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 136106,
+      "views": 136107,
       "likes": 498,
       "stocks": 402
     },
@@ -843,7 +843,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 121043,
+      "views": 121044,
       "likes": 534,
       "stocks": 465
     },
@@ -879,7 +879,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138889,
+      "views": 138890,
       "likes": 286,
       "stocks": 217
     },
@@ -1059,7 +1059,7 @@
       "title": "AWSが100万基のNvidia GPUを調達したようです！",
       "url": "https://qiita.com/miruky/items/23180d8c4706ca03e4f8",
       "created_at": "2026-03-28T00:02:38+09:00",
-      "views": 4069,
+      "views": 4070,
       "likes": 6,
       "stocks": 8
     },
@@ -1239,7 +1239,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 63251,
+      "views": 63252,
       "likes": 235,
       "stocks": 237
     },
@@ -1266,7 +1266,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 183078,
+      "views": 183079,
       "likes": 555,
       "stocks": 566
     },
@@ -1374,7 +1374,7 @@
       "title": "【Amazon Bedrock #2】Claudeをプレイグラウンドで試してみよう",
       "url": "https://qiita.com/miruky/items/eafdc2ea5b9738f9152a",
       "created_at": "2026-03-03T21:32:27+09:00",
-      "views": 3316,
+      "views": 3317,
       "likes": 0,
       "stocks": 4
     },
@@ -1428,7 +1428,7 @@
       "title": "【Amazon Connect #1】AIコンタクトセンターを構築できるサービス、Amazon Connectとは？",
       "url": "https://qiita.com/miruky/items/73b021d6ad5c83124665",
       "created_at": "2026-02-24T21:50:13+09:00",
-      "views": 2771,
+      "views": 2772,
       "likes": 2,
       "stocks": 4
     },
@@ -1455,7 +1455,7 @@
       "title": "【2026年版】AWS CLIを使いこなす！インストールから実務で使うコマンドまで",
       "url": "https://qiita.com/miruky/items/98ff03f55c2cf90ec337",
       "created_at": "2026-02-23T12:59:43+09:00",
-      "views": 11181,
+      "views": 11188,
       "likes": 9,
       "stocks": 11
     },
