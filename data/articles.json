@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:40:42.085Z",
+  "updated_at": "2026-12-30T16:00:43.295Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -456,7 +456,7 @@
       "title": "Amazon S3とAWS LambdaでCSVの自動集計をやってみましょう（初心者向けAWSハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/5968632e8a567090c148",
       "created_at": "2026-11-04T00:41:46+09:00",
-      "views": 165,
+      "views": 166,
       "likes": 0,
       "stocks": 0
     },
@@ -717,7 +717,7 @@
       "title": "今更だけど、DynamoDBの設計の勘所をサクッとまとめてみた",
       "url": "https://qiita.com/miruky/items/c7beb2fbed6492d195d1",
       "created_at": "2026-08-08T17:58:27+09:00",
-      "views": 10649,
+      "views": 10650,
       "likes": 9,
       "stocks": 15
     },
@@ -771,7 +771,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58203,
+      "views": 58204,
       "likes": 129,
       "stocks": 140
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47020,
+      "views": 47021,
       "likes": 59,
       "stocks": 68
     },
@@ -879,7 +879,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138887,
+      "views": 138888,
       "likes": 286,
       "stocks": 217
     },
@@ -1077,7 +1077,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52221,
+      "views": 52222,
       "likes": 144,
       "stocks": 140
     },
@@ -1149,7 +1149,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14666,
+      "views": 14667,
       "likes": 13,
       "stocks": 17
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 82939,
+      "views": 82942,
       "likes": 93,
       "stocks": 100
     },
@@ -1266,7 +1266,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 183072,
+      "views": 183074,
       "likes": 555,
       "stocks": 566
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38062,
+      "views": 38067,
       "likes": 12,
       "stocks": 14
     },
