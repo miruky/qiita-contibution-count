@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:23:09.781Z",
+  "updated_at": "2026-12-31T18:40:24.380Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -78,7 +78,7 @@
       "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
       "created_at": "2026-11-24T01:11:36+09:00",
-      "views": 109,
+      "views": 110,
       "likes": 0,
       "stocks": 0
     },
@@ -276,7 +276,7 @@
       "title": "【やさしく】CORSについて理解する",
       "url": "https://qiita.com/miruky/items/09cdd3d53bc9e96e92ce",
       "created_at": "2026-11-09T23:04:54+09:00",
-      "views": 542,
+      "views": 543,
       "likes": 0,
       "stocks": 1
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38192,
+      "views": 38194,
       "likes": 12,
       "stocks": 14
     },
@@ -1464,7 +1464,7 @@
       "title": "【AWS End User Messaging SMS #2】AWSマネジメントコンソール or Lambdaで手軽にSMS送信テストをする方法",
       "url": "https://qiita.com/miruky/items/307b2c740a38ebf970f0",
       "created_at": "2026-02-23T11:13:56+09:00",
-      "views": 1464,
+      "views": 1465,
       "likes": 0,
       "stocks": 4
     },
