@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:40:35.302Z",
+  "updated_at": "2026-12-31T22:00:42.528Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -204,7 +204,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 179,
+      "views": 184,
       "likes": 0,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2312,
+      "views": 2313,
       "likes": 1,
       "stocks": 1
     },
@@ -348,7 +348,7 @@
       "title": "1,800秒の壁の向こう側へさぁいこう！Lambdaが30分まで動く今、それでも引っ越したい長い処理の行き先を、仕組みから選ぶ",
       "url": "https://qiita.com/miruky/items/b597f42229d6835e5d04",
       "created_at": "2026-11-05T10:09:13+09:00",
-      "views": 684,
+      "views": 685,
       "likes": 2,
       "stocks": 0
     },
@@ -492,7 +492,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 204,
+      "views": 205,
       "likes": 0,
       "stocks": 0
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47040,
+      "views": 47041,
       "likes": 59,
       "stocks": 68
     },
@@ -870,7 +870,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124346,
+      "views": 124347,
       "likes": 260,
       "stocks": 283
     },
@@ -879,7 +879,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138913,
+      "views": 138914,
       "likes": 286,
       "stocks": 217
     },
@@ -1239,7 +1239,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 63266,
+      "views": 63267,
       "likes": 235,
       "stocks": 237
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38206,
+      "views": 38207,
       "likes": 12,
       "stocks": 14
     },
