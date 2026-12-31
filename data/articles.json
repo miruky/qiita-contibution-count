@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:40:34.405Z",
+  "updated_at": "2026-12-31T21:00:40.850Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -204,7 +204,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 178,
+      "views": 179,
       "likes": 0,
       "stocks": 0
     },
@@ -285,7 +285,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 347,
+      "views": 348,
       "likes": 4,
       "stocks": 0
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38204,
+      "views": 38205,
       "likes": 12,
       "stocks": 14
     },
