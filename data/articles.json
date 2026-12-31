@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:00:43.437Z",
+  "updated_at": "2026-12-31T19:21:15.824Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -294,7 +294,7 @@
       "title": "【New Relic】深夜3時のアラート対応をWorkflow Automationにお任せしてみたら、睡眠時間が守られそうな件について",
       "url": "https://qiita.com/miruky/items/58d6e2e961812cd224e2",
       "created_at": "2026-11-08T16:46:08+09:00",
-      "views": 622,
+      "views": 623,
       "likes": 4,
       "stocks": 1
     },
@@ -789,7 +789,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 136126,
+      "views": 136127,
       "likes": 499,
       "stocks": 402
     },
@@ -807,7 +807,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126571,
+      "views": 126572,
       "likes": 202,
       "stocks": 150
     },
@@ -870,7 +870,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124345,
+      "views": 124346,
       "likes": 260,
       "stocks": 283
     },
@@ -879,7 +879,7 @@
       "title": "【こわい】Google APIキーの脆弱性により13時間で約900万円請求される事案が発生！ Firebase×Geminiで今すぐやるべきセキュリティ対策",
       "url": "https://qiita.com/miruky/items/fde2d0747358cd7870d7",
       "created_at": "2026-04-17T19:29:09+09:00",
-      "views": 138911,
+      "views": 138913,
       "likes": 286,
       "stocks": 217
     },
@@ -1194,7 +1194,7 @@
       "title": "Claude Codeで自作プラグインを開発する方法をまとめた",
       "url": "https://qiita.com/miruky/items/753395f62397c5ca6cbd",
       "created_at": "2026-03-18T13:55:57+09:00",
-      "views": 4049,
+      "views": 4050,
       "likes": 10,
       "stocks": 11
     },
@@ -1266,7 +1266,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 183118,
+      "views": 183119,
       "likes": 555,
       "stocks": 566
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38195,
+      "views": 38200,
       "likes": 12,
       "stocks": 14
     },
@@ -1347,7 +1347,7 @@
       "title": "【Amazon Bedrock #5】生成AIの安全性を担保するガードレール設計とは",
       "url": "https://qiita.com/miruky/items/a8e0d38e393f79e53d27",
       "created_at": "2026-03-08T11:46:22+09:00",
-      "views": 2311,
+      "views": 2312,
       "likes": 2,
       "stocks": 8
     },
@@ -1410,7 +1410,7 @@
       "title": "【Amazon Connect #3】自然言語×Bedrockナレッジベース（RAG）を用いた本格的なAIコンタクトセンターを構築してみる",
       "url": "https://qiita.com/miruky/items/63bf639c3f1e1356bccb",
       "created_at": "2026-02-26T18:38:56+09:00",
-      "views": 2477,
+      "views": 2478,
       "likes": 0,
       "stocks": 3
     },
