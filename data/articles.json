@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:00:40.850Z",
+  "updated_at": "2026-12-31T21:21:25.590Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -213,7 +213,7 @@
       "title": "指示文をコードに埋め込まずに済む？Amazon BedrockのPrompt Managementとプロンプトキャッシュ（Bedrockハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/7c9f42e130bc1cd30138",
       "created_at": "2026-11-23T17:56:04+09:00",
-      "views": 174,
+      "views": 181,
       "likes": 0,
       "stocks": 0
     },
@@ -231,7 +231,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 257,
+      "views": 258,
       "likes": 0,
       "stocks": 0
     },
@@ -249,7 +249,7 @@
       "title": "【Amazon Bedrock】プロンプトルーターで、問い合わせごとに答えるモデルを選ぶ仕組みを実装してみた",
       "url": "https://qiita.com/miruky/items/ad2d3afac7c0eba7a653",
       "created_at": "2026-11-23T11:05:55+09:00",
-      "views": 561,
+      "views": 562,
       "likes": 0,
       "stocks": 1
     },
@@ -285,7 +285,7 @@
       "title": "【New Relic】データが増えるほど遅くなるSQL、障害になる前に気づけますか？Performance Risks InboxとDatabase 360で先回りしてみた",
       "url": "https://qiita.com/miruky/items/a7c99a7c3cfd1e6af98f",
       "created_at": "2026-11-08T23:51:06+09:00",
-      "views": 348,
+      "views": 349,
       "likes": 4,
       "stocks": 0
     },
@@ -366,7 +366,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 147,
+      "views": 148,
       "likes": 2,
       "stocks": 0
     },
@@ -510,7 +510,7 @@
       "title": "Amazon CloudWatch LogsでLambdaのエラー調査をやってみましょう（初心者向けAWSハンズオン8日目）",
       "url": "https://qiita.com/miruky/items/89f38a3fcb9a3c7dda32",
       "created_at": "2026-11-04T00:23:19+09:00",
-      "views": 189,
+      "views": 190,
       "likes": 0,
       "stocks": 0
     },
@@ -528,7 +528,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 184,
+      "views": 185,
       "likes": 0,
       "stocks": 0
     },
@@ -654,7 +654,7 @@
       "title": "【AWS Step Functions】Step Functions？ステートマシン？全体像から実際のハンズオンまで一気に理解しましょう",
       "url": "https://qiita.com/miruky/items/3d61654687017d44bf48",
       "created_at": "2026-09-11T13:16:28+09:00",
-      "views": 1222,
+      "views": 1223,
       "likes": 0,
       "stocks": 0
     },
@@ -717,7 +717,7 @@
       "title": "今更だけど、DynamoDBの設計の勘所をサクッとまとめてみた",
       "url": "https://qiita.com/miruky/items/c7beb2fbed6492d195d1",
       "created_at": "2026-08-08T17:58:27+09:00",
-      "views": 10654,
+      "views": 10655,
       "likes": 9,
       "stocks": 15
     },
@@ -1014,7 +1014,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5284,
+      "views": 5285,
       "likes": 3,
       "stocks": 8
     },
@@ -1113,7 +1113,7 @@
       "title": "【AWS全冠】今こそ振り返ろう！AWS主要100サービスの概要まとめ",
       "url": "https://qiita.com/miruky/items/a68b605e44c25d8287a6",
       "created_at": "2026-03-25T00:06:46+09:00",
-      "views": 8210,
+      "views": 8211,
       "likes": 10,
       "stocks": 13
     },
@@ -1167,7 +1167,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 22098,
+      "views": 22099,
       "likes": 56,
       "stocks": 72
     },
@@ -1230,7 +1230,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2728,
+      "views": 2730,
       "likes": 9,
       "stocks": 9
     },
@@ -1401,7 +1401,7 @@
       "title": "【Amazon Connect #4】Bedrock Converse API（Claude Sonnet 4.6使用）で通話をAIがリアルタイム分析するシステムを構築してみる",
       "url": "https://qiita.com/miruky/items/8d0a72a36d8d3cda7233",
       "created_at": "2026-02-27T19:50:38+09:00",
-      "views": 2098,
+      "views": 2099,
       "likes": 0,
       "stocks": 4
     },
