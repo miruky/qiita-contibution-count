@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:00:35.202Z",
+  "updated_at": "2026-12-31T13:22:12.166Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -186,7 +186,7 @@
       "title": "自分の学習ノートをAIに調べさせたい。Amazon Bedrock Knowledge BasesとS3 Vectorsで作って、答えの出どころまで確かめてみた（Bedrockハンズオン7日目）",
       "url": "https://qiita.com/miruky/items/6576d8026c09e5a54501",
       "created_at": "2026-11-23T21:44:47+09:00",
-      "views": 188,
+      "views": 189,
       "likes": 0,
       "stocks": 0
     },
@@ -366,7 +366,7 @@
       "title": "Amazon DynamoDBで学習記録の二重登録防止をやってみましょう（初心者向けAWSハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/3b1bd420ddee211e07e8",
       "created_at": "2026-11-04T01:29:17+09:00",
-      "views": 146,
+      "views": 147,
       "likes": 2,
       "stocks": 0
     },
@@ -573,7 +573,7 @@
       "title": "Amazon S3でファイルの保存とダウンロードをやってみましょう（初心者向けAWSハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e6c54b274f62e12e86ed",
       "created_at": "2026-11-04T00:22:31+09:00",
-      "views": 278,
+      "views": 279,
       "likes": 0,
       "stocks": 0
     },
@@ -861,7 +861,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98514,
+      "views": 98515,
       "likes": 215,
       "stocks": 236
     },
@@ -915,7 +915,7 @@
       "title": "MCP vs Skills論争に決着をつける試み。AIエージェントの「拡張手段」を実装・設計・セキュリティで徹底比較する",
       "url": "https://qiita.com/miruky/items/32314a0d9eb8c154dc95",
       "created_at": "2026-04-11T00:49:30+09:00",
-      "views": 20115,
+      "views": 20116,
       "likes": 21,
       "stocks": 21
     },
@@ -987,7 +987,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30689,
+      "views": 30690,
       "likes": 59,
       "stocks": 55
     },
@@ -996,7 +996,7 @@
       "title": "【コマンド集】LPIC-3 303 Security 試験対策まとめ！全トピック解説（V3.0対応）",
       "url": "https://qiita.com/miruky/items/ee4286cb7d9d79a321e0",
       "created_at": "2026-04-04T00:06:11+09:00",
-      "views": 2925,
+      "views": 2926,
       "likes": 2,
       "stocks": 7
     },
@@ -1005,7 +1005,7 @@
       "title": "【コマンド集】LPIC-3 300 Mixed Environments 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/2a033c5632753719f8af",
       "created_at": "2026-04-04T00:05:51+09:00",
-      "views": 2721,
+      "views": 2723,
       "likes": 1,
       "stocks": 7
     },
@@ -1095,7 +1095,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 46102,
+      "views": 46103,
       "likes": 169,
       "stocks": 189
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47602,
+      "views": 47604,
       "likes": 109,
       "stocks": 97
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 83035,
+      "views": 83036,
       "likes": 94,
       "stocks": 100
     },
@@ -1266,7 +1266,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 183107,
+      "views": 183108,
       "likes": 555,
       "stocks": 566
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38168,
+      "views": 38170,
       "likes": 12,
       "stocks": 14
     },
