@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:40:38.864Z",
+  "updated_at": "2026-12-31T20:00:40.654Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -24,7 +24,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 147,
+      "views": 148,
       "likes": 1,
       "stocks": 0
     },
@@ -96,7 +96,7 @@
       "title": "手元で動いたエージェントをクラウドへ。Amazon Bedrock AgentCore RuntimeにStrandsのエージェントを載せてみた（Bedrockハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/539b7f84fcdaf33b4974",
       "created_at": "2026-11-24T00:57:23+09:00",
-      "views": 159,
+      "views": 160,
       "likes": 0,
       "stocks": 0
     },
@@ -204,7 +204,7 @@
       "title": "「本番の問題を教えて」には答えない学習コーチへ。Amazon Bedrock Guardrailsで越えない線を引いてみた（Bedrockハンズオン5日目）",
       "url": "https://qiita.com/miruky/items/d5336ae05585d8c857ef",
       "created_at": "2026-11-23T17:56:05+09:00",
-      "views": 177,
+      "views": 178,
       "likes": 0,
       "stocks": 0
     },
@@ -231,7 +231,7 @@
       "title": "ConverseとかResponsesとかChat Completionsとか、Amazon BedrockのAPIの選び方をOpenAIのコードから移す場面まで比べてみた（Bedrockハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/417db7780913a4fe9ed5",
       "created_at": "2026-11-23T13:22:50+09:00",
-      "views": 253,
+      "views": 255,
       "likes": 0,
       "stocks": 0
     },
@@ -447,7 +447,7 @@
       "title": "Amazon SQSとAWS Lambdaでメッセージの非同期処理をやってみましょう（初心者向けAWSハンズオン15日目）",
       "url": "https://qiita.com/miruky/items/312bae26bb18ed874235",
       "created_at": "2026-11-04T00:52:44+09:00",
-      "views": 182,
+      "views": 183,
       "likes": 0,
       "stocks": 0
     },
@@ -456,7 +456,7 @@
       "title": "Amazon S3とAWS LambdaでCSVの自動集計をやってみましょう（初心者向けAWSハンズオン14日目）",
       "url": "https://qiita.com/miruky/items/5968632e8a567090c148",
       "created_at": "2026-11-04T00:41:46+09:00",
-      "views": 170,
+      "views": 171,
       "likes": 0,
       "stocks": 0
     },
@@ -1014,7 +1014,7 @@
       "title": "【コマンド集】LPIC-2 試験対策まとめ！鬼門のレベル2を全トピック解説",
       "url": "https://qiita.com/miruky/items/57c159ba408fc586b193",
       "created_at": "2026-04-03T23:55:51+09:00",
-      "views": 5283,
+      "views": 5284,
       "likes": 3,
       "stocks": 8
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47611,
+      "views": 47612,
       "likes": 109,
       "stocks": 97
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38203,
+      "views": 38204,
       "likes": 12,
       "stocks": 14
     },
@@ -1401,7 +1401,7 @@
       "title": "【Amazon Connect #4】Bedrock Converse API（Claude Sonnet 4.6使用）で通話をAIがリアルタイム分析するシステムを構築してみる",
       "url": "https://qiita.com/miruky/items/8d0a72a36d8d3cda7233",
       "created_at": "2026-02-27T19:50:38+09:00",
-      "views": 2097,
+      "views": 2098,
       "likes": 0,
       "stocks": 4
     },
