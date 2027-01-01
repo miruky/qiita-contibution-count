@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:00:45.911Z",
+  "updated_at": "2027-01-01T23:21:03.972Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -24,7 +24,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 158,
+      "views": 159,
       "likes": 1,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "学習コーチの答えは何点？Amazon Bedrock AgentCore Evaluationsで50回分を採点し、オンライン評価も回してみた（Bedrockハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/99a58be57d0778cbaac2",
       "created_at": "2026-11-24T01:48:06+09:00",
-      "views": 170,
+      "views": 171,
       "likes": 1,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 229,
+      "views": 230,
       "likes": 2,
       "stocks": 0
     },
@@ -51,7 +51,7 @@
       "title": "グラフも描くし、ブラウザも動かす。Amazon Bedrock AgentCoreのCode InterpreterとBrowserを使わせてみた（Bedrockハンズオン22日目）",
       "url": "https://qiita.com/miruky/items/0c10eed52da75be1f2d0",
       "created_at": "2026-11-24T01:32:29+09:00",
-      "views": 168,
+      "views": 170,
       "likes": 2,
       "stocks": 0
     },
@@ -267,7 +267,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2314,
+      "views": 2315,
       "likes": 1,
       "stocks": 1
     },
@@ -564,7 +564,7 @@
       "title": "Amazon S3でファイルの世代管理と復元をやってみましょう（初心者向けAWSハンズオン2日目）",
       "url": "https://qiita.com/miruky/items/0afb81721964cfba2b6d",
       "created_at": "2026-11-04T00:23:12+09:00",
-      "views": 218,
+      "views": 219,
       "likes": 1,
       "stocks": 0
     },
@@ -627,7 +627,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76534,
+      "views": 76535,
       "likes": 70,
       "stocks": 49
     },
@@ -798,7 +798,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87713,
+      "views": 87714,
       "likes": 87,
       "stocks": 119
     },
@@ -942,7 +942,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14936,
+      "views": 14938,
       "likes": 33,
       "stocks": 37
     },
@@ -978,7 +978,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7813,
+      "views": 7815,
       "likes": 8,
       "stocks": 11
     },
@@ -1023,7 +1023,7 @@
       "title": "【コマンド集】LPIC-1 試験対策まとめ！全トピック解説",
       "url": "https://qiita.com/miruky/items/e9212c7f16dbd4f374ff",
       "created_at": "2026-04-03T23:54:47+09:00",
-      "views": 7813,
+      "views": 7814,
       "likes": 2,
       "stocks": 12
     },
@@ -1068,7 +1068,7 @@
       "title": "ほぼ2年目エンジニア、AWSとAIに「全振り」した365日からAI時代の新米エンジニアの歩き方を考える",
       "url": "https://qiita.com/miruky/items/14008906c3772c3305a5",
       "created_at": "2026-03-27T18:57:10+09:00",
-      "views": 6755,
+      "views": 6756,
       "likes": 23,
       "stocks": 16
     },
@@ -1077,7 +1077,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52288,
+      "views": 52289,
       "likes": 144,
       "stocks": 140
     },
@@ -1221,7 +1221,7 @@
       "title": "【AWS×Qiita】サーバーレスで自分だけのQiita記事ダッシュボードを作ってみる",
       "url": "https://qiita.com/miruky/items/9e227ca1ba5008fb0520",
       "created_at": "2026-03-17T22:18:28+09:00",
-      "views": 1155,
+      "views": 1157,
       "likes": 7,
       "stocks": 7
     },
@@ -1230,7 +1230,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2732,
+      "views": 2733,
       "likes": 9,
       "stocks": 9
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38314,
+      "views": 38316,
       "likes": 12,
       "stocks": 15
     },
