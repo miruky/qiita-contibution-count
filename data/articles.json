@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:40:23.970Z",
+  "updated_at": "2027-01-01T23:00:45.911Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -24,7 +24,7 @@
       "title": "24日間で作ったものを1人の学習コーチに。Amazon Bedrock AgentCoreで組み上げて、50回の相談から失敗を探してみた（Bedrockハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/b0e90f7b04a05481adb4",
       "created_at": "2026-11-24T01:56:40+09:00",
-      "views": 152,
+      "views": 158,
       "likes": 1,
       "stocks": 0
     },
@@ -33,7 +33,7 @@
       "title": "学習コーチの答えは何点？Amazon Bedrock AgentCore Evaluationsで50回分を採点し、オンライン評価も回してみた（Bedrockハンズオン24日目）",
       "url": "https://qiita.com/miruky/items/99a58be57d0778cbaac2",
       "created_at": "2026-11-24T01:48:06+09:00",
-      "views": 164,
+      "views": 170,
       "likes": 1,
       "stocks": 0
     },
@@ -42,7 +42,7 @@
       "title": "渡したツールを全部使わせていい？Amazon Bedrock AgentCore PolicyのCedarでエージェントの手を縛ってみた（Bedrockハンズオン23日目）",
       "url": "https://qiita.com/miruky/items/49af3c2946536e02d782",
       "created_at": "2026-11-24T01:40:29+09:00",
-      "views": 222,
+      "views": 229,
       "likes": 2,
       "stocks": 0
     },
@@ -51,7 +51,7 @@
       "title": "グラフも描くし、ブラウザも動かす。Amazon Bedrock AgentCoreのCode InterpreterとBrowserを使わせてみた（Bedrockハンズオン22日目）",
       "url": "https://qiita.com/miruky/items/0c10eed52da75be1f2d0",
       "created_at": "2026-11-24T01:32:29+09:00",
-      "views": 161,
+      "views": 168,
       "likes": 2,
       "stocks": 0
     },
@@ -60,7 +60,7 @@
       "title": "このエージェント、誰が使っている？Amazon Bedrock AgentCore IdentityとCognitoでログインした本人だけに使わせてみた（Bedrockハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/d8c7631b04530e0b82f5",
       "created_at": "2026-11-24T01:25:10+09:00",
-      "views": 239,
+      "views": 240,
       "likes": 1,
       "stocks": 0
     },
@@ -69,7 +69,7 @@
       "title": "Lambdaの関数がそのままMCPのツールに。Amazon Bedrock AgentCore GatewayとWeb Searchをエージェントに渡してみた（Bedrockハンズオン20日目）",
       "url": "https://qiita.com/miruky/items/c48cea57a1104f5cda34",
       "created_at": "2026-11-24T01:18:54+09:00",
-      "views": 127,
+      "views": 128,
       "likes": 0,
       "stocks": 0
     },
@@ -78,7 +78,7 @@
       "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
       "created_at": "2026-11-24T01:11:36+09:00",
-      "views": 123,
+      "views": 127,
       "likes": 0,
       "stocks": 0
     },
@@ -87,7 +87,7 @@
       "title": "microVMでは収まらないエージェントは？Amazon Bedrock AgentCore runtime instancesでEC2の上に載せてみた（Bedrockハンズオン18日目）",
       "url": "https://qiita.com/miruky/items/7dc858453f27f7da125f",
       "created_at": "2026-11-24T01:04:37+09:00",
-      "views": 152,
+      "views": 155,
       "likes": 0,
       "stocks": 0
     },
@@ -96,7 +96,7 @@
       "title": "手元で動いたエージェントをクラウドへ。Amazon Bedrock AgentCore RuntimeにStrandsのエージェントを載せてみた（Bedrockハンズオン17日目）",
       "url": "https://qiita.com/miruky/items/539b7f84fcdaf33b4974",
       "created_at": "2026-11-24T00:57:23+09:00",
-      "views": 171,
+      "views": 175,
       "likes": 0,
       "stocks": 0
     },
@@ -141,7 +141,7 @@
       "title": "Bedrock Agentsが新しく始められなくなっていたので、Strands Agentsで学習ノートを調べるエージェントを作ってみた（Bedrockハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/4608b65d18f4bf777297",
       "created_at": "2026-11-23T21:44:52+09:00",
-      "views": 176,
+      "views": 177,
       "likes": 0,
       "stocks": 0
     },
@@ -195,7 +195,7 @@
       "title": "それっぽいけど根拠のない答えを、Amazon Bedrock Guardrailsのコンテキストグラウンディングチェックで止めてみた（Bedrockハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/f9e7dcc091f3f610b80d",
       "created_at": "2026-11-23T17:56:06+09:00",
-      "views": 164,
+      "views": 165,
       "likes": 0,
       "stocks": 0
     },
@@ -492,7 +492,7 @@
       "title": "AWS LambdaとAmazon DynamoDBで学習記録の自動登録をやってみましょう（初心者向けAWSハンズオン10日目）",
       "url": "https://qiita.com/miruky/items/0962e7d470597b501910",
       "created_at": "2026-11-04T00:23:21+09:00",
-      "views": 205,
+      "views": 206,
       "likes": 0,
       "stocks": 0
     },
@@ -627,7 +627,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76533,
+      "views": 76534,
       "likes": 70,
       "stocks": 49
     },
@@ -807,7 +807,7 @@
       "title": "週末なにしてますか？忙しいですか？非IT業界の友達に「燃える」が通じなかったので、IT業界の謎用語を教えてもらってもいいですか？",
       "url": "https://qiita.com/miruky/items/2d4fcb9ed4bee7ee25fe",
       "created_at": "2026-06-09T17:51:01+09:00",
-      "views": 126577,
+      "views": 126578,
       "likes": 202,
       "stocks": 150
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47062,
+      "views": 47063,
       "likes": 59,
       "stocks": 68
     },
@@ -861,7 +861,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98541,
+      "views": 98542,
       "likes": 215,
       "stocks": 236
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47659,
+      "views": 47661,
       "likes": 109,
       "stocks": 97
     },
@@ -1266,7 +1266,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 183170,
+      "views": 183173,
       "likes": 555,
       "stocks": 566
     },
@@ -1311,7 +1311,7 @@
       "title": "【Amazon Lex #2】Lexボットでインテント・スロット・発話を設計してみよう",
       "url": "https://qiita.com/miruky/items/8ba48610f8c26b53ad14",
       "created_at": "2026-03-10T22:20:01+09:00",
-      "views": 1379,
+      "views": 1380,
       "likes": 0,
       "stocks": 4
     },
