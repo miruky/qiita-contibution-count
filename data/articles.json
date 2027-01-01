@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:40:28.542Z",
+  "updated_at": "2027-01-01T22:01:05.507Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -213,7 +213,7 @@
       "title": "指示文をコードに埋め込まずに済む？Amazon BedrockのPrompt Managementとプロンプトキャッシュ（Bedrockハンズオン4日目）",
       "url": "https://qiita.com/miruky/items/7c9f42e130bc1cd30138",
       "created_at": "2026-11-23T17:56:04+09:00",
-      "views": 188,
+      "views": 189,
       "likes": 0,
       "stocks": 0
     },
@@ -681,7 +681,7 @@
       "title": "【Amazon API Gateway】ニッチかな？REST APIのレスポンスを少しずつ返すストリーミングをやってみる",
       "url": "https://qiita.com/miruky/items/cfc83f7774589a3d56c1",
       "created_at": "2026-08-19T23:30:45+09:00",
-      "views": 521,
+      "views": 522,
       "likes": 0,
       "stocks": 0
     },
@@ -852,7 +852,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145763,
+      "views": 145764,
       "likes": 350,
       "stocks": 449
     },
@@ -861,7 +861,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98534,
+      "views": 98541,
       "likes": 215,
       "stocks": 236
     },
@@ -870,7 +870,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124372,
+      "views": 124373,
       "likes": 260,
       "stocks": 283
     },
@@ -906,7 +906,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105276,
+      "views": 105277,
       "likes": 158,
       "stocks": 193
     },
@@ -1077,7 +1077,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52286,
+      "views": 52287,
       "likes": 144,
       "stocks": 140
     },
@@ -1167,7 +1167,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 22119,
+      "views": 22120,
       "likes": 56,
       "stocks": 72
     },
@@ -1230,7 +1230,7 @@
       "title": "MCPサーバーを自作して、Claude CodeにDBを直接触らせてみよっと",
       "url": "https://qiita.com/miruky/items/ea9c7e6d882502cbbf7c",
       "created_at": "2026-03-17T18:50:45+09:00",
-      "views": 2731,
+      "views": 2732,
       "likes": 9,
       "stocks": 9
     },
