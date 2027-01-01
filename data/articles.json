@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:00:57.360Z",
+  "updated_at": "2027-01-01T19:21:53.039Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -240,7 +240,7 @@
       "title": "モデル一覧に並んでいるのに呼べない？Amazon Bedrockを使い始める前に確かめたい3つの条件（Bedrockハンズオン1日目）",
       "url": "https://qiita.com/miruky/items/e7778d122cfdf59b97f3",
       "created_at": "2026-11-23T12:35:21+09:00",
-      "views": 364,
+      "views": 365,
       "likes": 0,
       "stocks": 0
     },
@@ -330,7 +330,7 @@
       "title": "Claude Codeに、脆弱性発見の昇段審査を受けてもらった。初段から十段まで",
       "url": "https://qiita.com/miruky/items/790ce2a40d1614215b5d",
       "created_at": "2026-11-05T10:14:11+09:00",
-      "views": 576,
+      "views": 577,
       "likes": 0,
       "stocks": 1
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47060,
+      "views": 47061,
       "likes": 59,
       "stocks": 68
     },
@@ -852,7 +852,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145760,
+      "views": 145761,
       "likes": 350,
       "stocks": 449
     },
@@ -1131,7 +1131,7 @@
       "title": "ポートフォリオ用の綺麗なGitHubリポジトリの作り方 ―すぐに使えるテンプレート付き",
       "url": "https://qiita.com/miruky/items/726d9210cc8666866f86",
       "created_at": "2026-03-24T09:40:53+09:00",
-      "views": 22691,
+      "views": 22692,
       "likes": 69,
       "stocks": 69
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38309,
+      "views": 38311,
       "likes": 12,
       "stocks": 15
     },
