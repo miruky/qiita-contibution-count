@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:40:33.323Z",
+  "updated_at": "2027-01-01T15:00:34.691Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -357,7 +357,7 @@
       "title": "Amazon CloudWatchで学習記録アプリの監視と障害復旧をやってみましょう（初心者向けAWSハンズオン25日目）",
       "url": "https://qiita.com/miruky/items/6fca23002368d067671a",
       "created_at": "2026-11-04T01:29:22+09:00",
-      "views": 159,
+      "views": 160,
       "likes": 1,
       "stocks": 0
     },
@@ -942,7 +942,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14931,
+      "views": 14932,
       "likes": 33,
       "stocks": 37
     },
@@ -978,7 +978,7 @@
       "title": "【今さら聞けない】OpenClawについて詳しくまとめてみた",
       "url": "https://qiita.com/miruky/items/65eeae6512345ac74346",
       "created_at": "2026-04-05T14:09:19+09:00",
-      "views": 7808,
+      "views": 7810,
       "likes": 8,
       "stocks": 11
     },
@@ -1122,7 +1122,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5208,
+      "views": 5209,
       "likes": 23,
       "stocks": 15
     },
@@ -1149,7 +1149,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14703,
+      "views": 14707,
       "likes": 13,
       "stocks": 17
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47646,
+      "views": 47647,
       "likes": 109,
       "stocks": 97
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38291,
+      "views": 38297,
       "likes": 12,
       "stocks": 15
     },
