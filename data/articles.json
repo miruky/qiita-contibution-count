@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:26:08.087Z",
+  "updated_at": "2027-01-01T03:40:40.268Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -321,7 +321,7 @@
       "title": "長いPRの真ん中、ついスクロールが速くなりませんか？AIレビューは5,000行のどこまで見ているのか、CodeRabbitで測ってみた",
       "url": "https://qiita.com/miruky/items/6b81690a0b0e1dd3d8e9",
       "created_at": "2026-11-05T16:42:33+09:00",
-      "views": 652,
+      "views": 653,
       "likes": 1,
       "stocks": 0
     },
@@ -609,7 +609,7 @@
       "title": "【徹底解説】API設計入門！仕組みやOpenAPI、リクエストとレスポンスまで確かめつつ学びましょう",
       "url": "https://qiita.com/miruky/items/6811f43accb10f41c97c",
       "created_at": "2026-10-12T17:35:37+09:00",
-      "views": 618,
+      "views": 619,
       "likes": 0,
       "stocks": 2
     },
@@ -627,7 +627,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76512,
+      "views": 76513,
       "likes": 70,
       "stocks": 49
     },
@@ -789,7 +789,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 136132,
+      "views": 136133,
       "likes": 499,
       "stocks": 402
     },
@@ -870,7 +870,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124353,
+      "views": 124354,
       "likes": 260,
       "stocks": 283
     },
@@ -1122,7 +1122,7 @@
       "title": "AI時代にプログラミングを学ぶ意味と効果的な学習ステップ",
       "url": "https://qiita.com/miruky/items/3b0f8c6c0d509862b5d7",
       "created_at": "2026-03-25T00:06:34+09:00",
-      "views": 5201,
+      "views": 5202,
       "likes": 23,
       "stocks": 15
     },
