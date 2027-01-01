@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:00:40.520Z",
+  "updated_at": "2027-01-01T18:23:04.931Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -627,7 +627,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76532,
+      "views": 76533,
       "likes": 70,
       "stocks": 49
     },
@@ -843,7 +843,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 121085,
+      "views": 121086,
       "likes": 534,
       "stocks": 466
     },
@@ -897,7 +897,7 @@
       "title": "【Amazon Comprehend #1】Comprehendって何？自然言語処理サービスの全体像をつかんでみる",
       "url": "https://qiita.com/miruky/items/ca38f86cf1f0011936d3",
       "created_at": "2026-04-13T18:47:07+09:00",
-      "views": 3253,
+      "views": 3254,
       "likes": 1,
       "stocks": 3
     },
@@ -1347,7 +1347,7 @@
       "title": "【Amazon Bedrock #5】生成AIの安全性を担保するガードレール設計とは",
       "url": "https://qiita.com/miruky/items/a8e0d38e393f79e53d27",
       "created_at": "2026-03-08T11:46:22+09:00",
-      "views": 2312,
+      "views": 2313,
       "likes": 2,
       "stocks": 8
     },
