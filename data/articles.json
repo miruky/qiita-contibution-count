@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:41:02.927Z",
+  "updated_at": "2027-01-01T03:00:49.443Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -195,7 +195,7 @@
       "title": "それっぽいけど根拠のない答えを、Amazon Bedrock Guardrailsのコンテキストグラウンディングチェックで止めてみた（Bedrockハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/f9e7dcc091f3f610b80d",
       "created_at": "2026-11-23T17:56:06+09:00",
-      "views": 160,
+      "views": 161,
       "likes": 0,
       "stocks": 0
     },
@@ -771,7 +771,7 @@
       "title": "【読書の夏？】各分野のおすすめ技術書を75冊まとめてみた",
       "url": "https://qiita.com/miruky/items/8b3e5908a24952c10783",
       "created_at": "2026-06-29T17:14:41+09:00",
-      "views": 58218,
+      "views": 58219,
       "likes": 130,
       "stocks": 140
     },
@@ -789,7 +789,7 @@
       "title": "ReactとかNext.jsとか、あたかも言語みたいな顔でこちらを見てくるJavaScript周辺技術をまとめてみた",
       "url": "https://qiita.com/miruky/items/b892d9ff73495ca4b68d",
       "created_at": "2026-06-16T23:46:52+09:00",
-      "views": 136129,
+      "views": 136130,
       "likes": 499,
       "stocks": 402
     },
@@ -798,7 +798,7 @@
       "title": "【解説】実際の値をもとに、ベクトル化などのRAGの仕組みを根本から理解しましょう",
       "url": "https://qiita.com/miruky/items/c3d6277ff99afb214b19",
       "created_at": "2026-06-13T23:05:19+09:00",
-      "views": 87696,
+      "views": 87697,
       "likes": 87,
       "stocks": 119
     },
@@ -942,7 +942,7 @@
       "title": "GitHub Copilotのドキュメントを全部読んだので、本当に使えるカスタマイズだけ10個まとめた",
       "url": "https://qiita.com/miruky/items/26dfbc0ee7492ed12ba6",
       "created_at": "2026-04-09T19:28:07+09:00",
-      "views": 14919,
+      "views": 14920,
       "likes": 33,
       "stocks": 37
     },
@@ -987,7 +987,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30694,
+      "views": 30695,
       "likes": 59,
       "stocks": 55
     },
@@ -1095,7 +1095,7 @@
       "title": "Claude Codeの5つの習熟レベル。CLAUDE.mdで止まっている人が知らないSkills・Hooks・Orchestrationの世界について",
       "url": "https://qiita.com/miruky/items/43a6828c806a9ebcfdd1",
       "created_at": "2026-03-26T00:01:52+09:00",
-      "views": 46109,
+      "views": 46110,
       "likes": 169,
       "stocks": 189
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47625,
+      "views": 47626,
       "likes": 109,
       "stocks": 97
     },
@@ -1167,7 +1167,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 22100,
+      "views": 22101,
       "likes": 56,
       "stocks": 72
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38226,
+      "views": 38230,
       "likes": 12,
       "stocks": 14
     },
