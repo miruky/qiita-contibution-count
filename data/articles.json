@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:40:29.934Z",
+  "updated_at": "2027-01-02T14:00:34.796Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -627,7 +627,7 @@
       "title": "【被害者は語る】タイムズカー660万件情報漏えいはなぜ起きたのかの矮小な考察",
       "url": "https://qiita.com/miruky/items/6577a57b9b62c8f97e11",
       "created_at": "2026-09-30T01:00:06+09:00",
-      "views": 76543,
+      "views": 76544,
       "likes": 70,
       "stocks": 49
     },
@@ -816,7 +816,7 @@
       "title": "ちょっと気になったので、決済サービス各社はカード情報をどう守っているのか調べてみた",
       "url": "https://qiita.com/miruky/items/b9d9dd83f33b4c837d63",
       "created_at": "2026-06-01T17:16:46+09:00",
-      "views": 47076,
+      "views": 47079,
       "likes": 59,
       "stocks": 68
     },
@@ -870,7 +870,7 @@
       "title": "【徹底解説】DBスペシャリストなりぞこないが教える、データベースの教科書（設計もあるよ）",
       "url": "https://qiita.com/miruky/items/f67bd754c1f7a5116a7c",
       "created_at": "2026-04-21T17:12:46+09:00",
-      "views": 124380,
+      "views": 124381,
       "likes": 260,
       "stocks": 283
     },
@@ -987,7 +987,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30725,
+      "views": 30726,
       "likes": 59,
       "stocks": 55
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47697,
+      "views": 47698,
       "likes": 109,
       "stocks": 97
     },
@@ -1185,7 +1185,7 @@
       "title": "AWSのAIエージェント、Kiro CLIで開発を加速させよう",
       "url": "https://qiita.com/miruky/items/145fa2461daf6ded64e1",
       "created_at": "2026-03-20T00:01:54+09:00",
-      "views": 6383,
+      "views": 6384,
       "likes": 10,
       "stocks": 10
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 83277,
+      "views": 83280,
       "likes": 94,
       "stocks": 100
     },
@@ -1239,7 +1239,7 @@
       "title": "Claude Code 知らないと損するコマンド・時短術 20選",
       "url": "https://qiita.com/miruky/items/48ede59ebe33b4b774ac",
       "created_at": "2026-03-16T13:00:11+09:00",
-      "views": 63284,
+      "views": 63290,
       "likes": 235,
       "stocks": 237
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38405,
+      "views": 38407,
       "likes": 12,
       "stocks": 15
     },
