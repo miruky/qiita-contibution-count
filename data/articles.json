@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:40:28.884Z",
+  "updated_at": "2027-01-02T17:00:37.997Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -78,7 +78,7 @@
       "title": "前回の苦手を覚えている先生にしたい。Amazon Bedrock AgentCore Memoryで会話の記憶を持たせてみた（Bedrockハンズオン19日目）",
       "url": "https://qiita.com/miruky/items/e4ff765d0bc799e698e5",
       "created_at": "2026-11-24T01:11:36+09:00",
-      "views": 135,
+      "views": 136,
       "likes": 0,
       "stocks": 0
     },
@@ -393,7 +393,7 @@
       "title": "Amazon Cognitoで学習記録アプリのログイン機能作りをやってみましょう（初心者向けAWSハンズオン21日目）",
       "url": "https://qiita.com/miruky/items/717f77f6cb3f221a3a3f",
       "created_at": "2026-11-04T01:29:14+09:00",
-      "views": 260,
+      "views": 261,
       "likes": 0,
       "stocks": 0
     },
@@ -465,7 +465,7 @@
       "title": "Amazon EventBridge Schedulerで決まった時刻の自動実行をやってみましょう（初心者向けAWSハンズオン13日目）",
       "url": "https://qiita.com/miruky/items/f9a20b184b7b92509baa",
       "created_at": "2026-11-04T00:41:43+09:00",
-      "views": 177,
+      "views": 178,
       "likes": 0,
       "stocks": 0
     },
@@ -528,7 +528,7 @@
       "title": "Amazon EC2でWebページの公開をやってみましょう（初心者向けAWSハンズオン6日目）",
       "url": "https://qiita.com/miruky/items/0fa0881234e320058308",
       "created_at": "2026-11-04T00:23:16+09:00",
-      "views": 185,
+      "views": 186,
       "likes": 0,
       "stocks": 0
     },
@@ -960,7 +960,7 @@
       "title": "Claude Mythos（ミトス）？謎のプロジェクト、Project Glasswingについても調べました",
       "url": "https://qiita.com/miruky/items/6b5def7306d78cca4991",
       "created_at": "2026-04-08T22:43:07+09:00",
-      "views": 13058,
+      "views": 13059,
       "likes": 14,
       "stocks": 9
     },
@@ -1077,7 +1077,7 @@
       "title": "DDoS攻撃でAWS請求が200万円に！S3・CloudFrontで絶対やるべきコスト爆発防止策 6選",
       "url": "https://qiita.com/miruky/items/b996e374c91923141178",
       "created_at": "2026-03-27T00:01:05+09:00",
-      "views": 52309,
+      "views": 52310,
       "likes": 144,
       "stocks": 140
     },
@@ -1149,7 +1149,7 @@
       "title": "OpenCode vs Claude Code、ファイ！！ OSSコーディングエージェントの実力を検証してみた",
       "url": "https://qiita.com/miruky/items/293ad0d3bc4d0cc41b08",
       "created_at": "2026-03-22T00:04:45+09:00",
-      "views": 14722,
+      "views": 14723,
       "likes": 13,
       "stocks": 17
     },
@@ -1347,7 +1347,7 @@
       "title": "【Amazon Bedrock #5】生成AIの安全性を担保するガードレール設計とは",
       "url": "https://qiita.com/miruky/items/a8e0d38e393f79e53d27",
       "created_at": "2026-03-08T11:46:22+09:00",
-      "views": 2313,
+      "views": 2314,
       "likes": 2,
       "stocks": 8
     },
