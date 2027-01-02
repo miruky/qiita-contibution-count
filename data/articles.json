@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:40:25.159Z",
+  "updated_at": "2027-01-02T04:00:39.118Z",
   "articles": [
     {
       "id": "617d3d4a129f84a179e6",
@@ -267,7 +267,7 @@
       "title": "【AWS Emulator】AWS公式のローカルエミュレーターで、本格的なサーバーレスはどこまで動く？motoやFlociなど5つのOSSとも比べてみた",
       "url": "https://qiita.com/miruky/items/2b78a6f7b1e3ec8fe80d",
       "created_at": "2026-11-12T22:34:31+09:00",
-      "views": 2316,
+      "views": 2317,
       "likes": 1,
       "stocks": 1
     },
@@ -780,7 +780,7 @@
       "title": "【AWS Codeシリーズ】CI／CDの基礎から本番運用まで一気に整理して、AWS Codeシリーズをまとめてみた",
       "url": "https://qiita.com/miruky/items/da1e35453251e70222e5",
       "created_at": "2026-06-27T15:56:31+09:00",
-      "views": 4772,
+      "views": 4773,
       "likes": 8,
       "stocks": 12
     },
@@ -843,7 +843,7 @@
       "title": "【エンジニアの教養】なぜかエンジニア界隈で有名な◯◯の法則的なやつをまとめてみた",
       "url": "https://qiita.com/miruky/items/cef8169b4a10cdd790b5",
       "created_at": "2026-05-11T17:19:23+09:00",
-      "views": 121094,
+      "views": 121096,
       "likes": 534,
       "stocks": 466
     },
@@ -852,7 +852,7 @@
       "title": "【徹底解説】セキュリティスペシャリストが教える、セキュアプログラミングの教科書",
       "url": "https://qiita.com/miruky/items/6fbb0c0e55835ea79e4d",
       "created_at": "2026-05-05T21:08:08+09:00",
-      "views": 145765,
+      "views": 145768,
       "likes": 350,
       "stocks": 449
     },
@@ -861,7 +861,7 @@
       "title": "GWも勉強したい方向けに、よくオススメされる技術書をカテゴリ別にまとめてみた",
       "url": "https://qiita.com/miruky/items/c2df4f23d73a8e05f37f",
       "created_at": "2026-04-27T18:00:30+09:00",
-      "views": 98542,
+      "views": 98543,
       "likes": 215,
       "stocks": 236
     },
@@ -906,7 +906,7 @@
       "title": "【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選",
       "url": "https://qiita.com/miruky/items/fcab851c5351f79b481d",
       "created_at": "2026-04-11T13:53:43+09:00",
-      "views": 105277,
+      "views": 105278,
       "likes": 158,
       "stocks": 193
     },
@@ -987,7 +987,7 @@
       "title": "Googleが提唱したDESIGN.mdとは？Claude CodeとDESIGN.mdでデモサイトをいくつか作ってみた",
       "url": "https://qiita.com/miruky/items/a6312c14e6352376ec00",
       "created_at": "2026-04-04T20:24:53+09:00",
-      "views": 30721,
+      "views": 30722,
       "likes": 59,
       "stocks": 55
     },
@@ -1158,7 +1158,7 @@
       "title": "ハーネスエンジニアリングとは何か ── コンテキストエンジニアリングの次のパラダイム",
       "url": "https://qiita.com/miruky/items/155f3b5a0dcde72fcd10",
       "created_at": "2026-03-21T18:19:07+09:00",
-      "views": 47666,
+      "views": 47668,
       "likes": 109,
       "stocks": 97
     },
@@ -1167,7 +1167,7 @@
       "title": "【2026年最新版】Claude Code Skills実践テクニック 10選",
       "url": "https://qiita.com/miruky/items/3ebe56edd76f7cddfd47",
       "created_at": "2026-03-21T00:18:37+09:00",
-      "views": 22122,
+      "views": 22123,
       "likes": 56,
       "stocks": 72
     },
@@ -1212,7 +1212,7 @@
       "title": "【2026年最新版】ローカルLLM（Ollama）で完全オフラインAI開発環境を作る",
       "url": "https://qiita.com/miruky/items/026aeee6b59f78df5e9d",
       "created_at": "2026-03-18T12:12:26+09:00",
-      "views": 83195,
+      "views": 83198,
       "likes": 94,
       "stocks": 100
     },
@@ -1266,7 +1266,7 @@
       "title": "【2026年最新版】Claude Codeで行うべきセキュリティ設定 10選",
       "url": "https://qiita.com/miruky/items/51db293a7a7d0d277a5d",
       "created_at": "2026-03-14T22:06:20+09:00",
-      "views": 183178,
+      "views": 183179,
       "likes": 555,
       "stocks": 566
     },
@@ -1284,7 +1284,7 @@
       "title": "【2026年最新版】結局最強のAIコーディングツールは？色々と比較して考えてみる",
       "url": "https://qiita.com/miruky/items/b200c3e6112a833cffd4",
       "created_at": "2026-03-12T22:16:44+09:00",
-      "views": 38345,
+      "views": 38347,
       "likes": 12,
       "stocks": 15
     },
@@ -1473,7 +1473,7 @@
       "title": "【AWS End User Messaging SMS #1】SMS送信の新たな選択肢、AWS End User Messaging SMSとは？",
       "url": "https://qiita.com/miruky/items/9c38108e61062301630c",
       "created_at": "2026-02-22T18:10:25+09:00",
-      "views": 4774,
+      "views": 4775,
       "likes": 2,
       "stocks": 4
     },
